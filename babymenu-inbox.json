@@ -2,24 +2,108 @@
  "msgs": {
   "ar": [
    {
-    "t": "عنوان ٣",
-    "b": "نص ٣",
-    "at": "2026-12-16T22:54:53.298Z"
+    "t": "حطي إيدك على قلبك يا ماما 🌙🤍",
+    "b": "قبل ما تنامي، حطي إيدك على قلبك وقولي لنفسك: «أنا عملت اللي أقدر عليه النهارده».. وده كفاية وزيادة 🤍 إنتي طول اليوم بتطبطبي على غيرك، الليلة دي دورك تطبطبي على نفسك. نامي مرتاحة، ربنا يريّح قلبك ويحفظلك ضناكي 💛",
+    "at": "2026-12-16T22:36:46.000Z"
    },
    {
-    "t": "عنوان ١",
-    "b": "نص",
-    "at": "2026-12-16T22:54:47.947Z",
-    "r": "#/fun"
+    "t": "عندك ٥ دقايق يا ماما؟ 🧸💛",
+    "b": "افتحي بيبي منيو وخدي طفلك في حضنك 🤗 لعبة صغيرة، حدوتة قبل النوم، أو فكرة سناك حلوة لبكرة.. ٥ دقايق بس معاكي بتفرق معاه جدًا، وبتفضل ذكرى حلوة ليكم إنتوا الاتنين 💛",
+    "r": "#/fun",
+    "at": "2026-12-16T20:26:01.000Z"
    }
   ],
   "en": [
    {
-    "t": "T2",
-    "b": "B2",
-    "at": "2026-12-16T22:54:50.665Z"
+    "t": "Hand on your heart, Mama 🌙🤍",
+    "b": "Before you sleep, place your hand on your heart and tell yourself: “I did the best I could today.” And that is more than enough 🤍 You spend all day comforting everyone else; tonight it’s your turn to be gentle with yourself. Rest easy, Mama 💛",
+    "at": "2026-12-16T22:36:46.000Z"
+   },
+   {
+    "t": "Got 5 minutes, Mama? 🧸💛",
+    "b": "Open Baby Menu and pull your little one close 🤗 A quick game, a bedtime story, or a yummy snack idea for tomorrow… just 5 minutes with you means so much to them, and it becomes a sweet memory for you both 💛",
+    "r": "#/fun",
+    "at": "2026-12-16T20:26:01.000Z"
+   }
+  ],
+  "tr": [
+   {
+    "t": "Elini kalbine koy anne 🌙🤍",
+    "b": "Uyumadan önce elini kalbine koy ve kendine şunu söyle: “Bugün elimden geleni yaptım.” Ve bu fazlasıyla yeterli 🤍 Bütün gün herkesi teselli ediyorsun; bu gece sıra sende, kendine şefkat göster. Huzurla uyu anne 💛",
+    "at": "2026-12-16T22:36:46.000Z"
+   },
+   {
+    "t": "5 dakikan var mı anne? 🧸💛",
+    "b": "Baby Menu'yü aç ve bebeğine sarıl 🤗 Küçük bir oyun, uyku öncesi bir masal ya da yarın için lezzetli bir atıştırmalık fikri… seninle geçen sadece 5 dakika onun için çok değerli ve ikiniz için tatlı bir anı olur 💛",
+    "r": "#/fun",
+    "at": "2026-12-16T20:26:01.000Z"
+   }
+  ],
+  "de": [
+   {
+    "t": "Hand aufs Herz, Mama 🌙🤍",
+    "b": "Bevor du schläfst, leg deine Hand aufs Herz und sag dir: „Ich habe heute mein Bestes gegeben.“ Und das ist mehr als genug 🤍 Den ganzen Tag tröstest du alle anderen – heute Nacht bist du dran, sanft zu dir selbst zu sein. Schlaf gut, Mama 💛",
+    "at": "2026-12-16T22:36:46.000Z"
+   },
+   {
+    "t": "Hast du 5 Minuten, Mama? 🧸💛",
+    "b": "Öffne Baby Menu und kuschel dich mit deinem Kleinen zusammen 🤗 Ein kleines Spiel, eine Gutenachtgeschichte oder eine leckere Snack-Idee für morgen… nur 5 Minuten mit dir bedeuten ihm so viel und werden zu einer schönen Erinnerung für euch beide 💛",
+    "r": "#/fun",
+    "at": "2026-12-16T20:26:01.000Z"
+   }
+  ],
+  "fr": [
+   {
+    "t": "La main sur le cœur, maman 🌙🤍",
+    "b": "Avant de dormir, pose ta main sur ton cœur et dis-toi : « J’ai fait de mon mieux aujourd’hui. » Et c’est largement suffisant 🤍 Toute la journée, tu réconfortes les autres ; ce soir, c’est ton tour d’être douce avec toi-même. Dors bien, maman 💛",
+    "at": "2026-12-16T22:36:46.000Z"
+   },
+   {
+    "t": "Tu as 5 minutes, maman ? 🧸💛",
+    "b": "Ouvre Baby Menu et serre ton petit contre toi 🤗 Un petit jeu, une histoire du soir ou une idée de goûter pour demain… seulement 5 minutes avec toi comptent énormément pour lui, et deviennent un joli souvenir pour vous deux 💛",
+    "r": "#/fun",
+    "at": "2026-12-16T20:26:01.000Z"
+   }
+  ],
+  "pt": [
+   {
+    "t": "Mão no coração, mamãe 🌙🤍",
+    "b": "Antes de dormir, coloque a mão no coração e diga a si mesma: “Hoje eu fiz o melhor que pude.” E isso é mais do que suficiente 🤍 O dia todo você acolhe todo mundo; esta noite é a sua vez de ser gentil consigo mesma. Durma em paz, mamãe 💛",
+    "at": "2026-12-16T22:36:46.000Z"
+   },
+   {
+    "t": "Tem 5 minutinhos, mamãe? 🧸💛",
+    "b": "Abra o Baby Menu e pegue seu pequeno no colo 🤗 Um joguinho, uma história para dormir ou uma ideia de lanche gostoso para amanhã… só 5 minutos com você significam muito para ele, e viram uma lembrança doce para vocês dois 💛",
+    "r": "#/fun",
+    "at": "2026-12-16T20:26:01.000Z"
+   }
+  ],
+  "zh": [
+   {
+    "t": "妈妈，把手放在心上 🌙🤍",
+    "b": "睡前，把手放在心口，对自己说：“今天我已经尽力了。”这已经足够了 🤍 你一整天都在安慰别人，今晚轮到你温柔地对待自己。好好休息，妈妈 💛",
+    "at": "2026-12-16T22:36:46.000Z"
+   },
+   {
+    "t": "妈妈，有5分钟吗？🧸💛",
+    "b": "打开宝宝菜单，把宝宝抱进怀里 🤗 一个小游戏、一个睡前故事，或者一个明天的美味小零食点子……只要陪他5分钟，对他来说就意义非凡，也会成为你们俩甜蜜的回忆 💛",
+    "r": "#/fun",
+    "at": "2026-12-16T20:26:01.000Z"
+   }
+  ],
+  "nl": [
+   {
+    "t": "Hand op je hart, mama 🌙🤍",
+    "b": "Leg voor het slapengaan je hand op je hart en zeg tegen jezelf: “Ik heb vandaag mijn best gedaan.” En dat is meer dan genoeg 🤍 De hele dag troost je iedereen; vannacht ben jij aan de beurt om lief voor jezelf te zijn. Slaap lekker, mama 💛",
+    "at": "2026-12-16T22:36:46.000Z"
+   },
+   {
+    "t": "Heb je 5 minuutjes, mama? 🧸💛",
+    "b": "Open Baby Menu en neem je kleintje lekker dicht bij je 🤗 Een spelletje, een verhaaltje voor het slapengaan of een lekker snackidee voor morgen… maar 5 minuten met jou betekenen zoveel voor je kleintje, en worden een fijne herinnering voor jullie allebei 💛",
+    "r": "#/fun",
+    "at": "2026-12-16T20:26:01.000Z"
    }
   ]
  },
- "updated": "2026-12-16T22:54:53.298Z"
+ "updated": "2026-12-16T22:36:46.000Z"
 }
