@@ -1,11 +1,11 @@
 {
   "comment": "تحديث OTA لجذور — scripts/ota-publish.sh",
-  "version": 2,
-  "url": "https://nader1414518.github.io/juthoor-ota/2.zip",
-  "checksum": "2b79b4f567d663c63282b1f27a54e66c5c7fc84c5a96cad0c9e9ce561c8d3ab6",
+  "version": 3,
+  "url": "https://nader1414518.github.io/juthoor-ota/3.zip",
+  "checksum": "0f355e85be8ad5f9d3aa2f6242e5de01a5fcd4224cafccabc5a22dfbb18828e2",
   "minNative": {
     "ios": 2,
     "android": 2
   },
-  "published": "2026-12-17T05:29:12+00:00"
+  "published": "2026-12-17T05:47:10+00:00"
 }
