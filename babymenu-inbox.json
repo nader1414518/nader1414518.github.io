@@ -210,6 +210,11 @@
   ],
   "fr": [
    {
+    "t": "Les tétées de nuit sont une histoire d'amour, maman 🌙🍼",
+    "b": "Sa petite main qui tient ton doigt, ses yeux qui se ferment dans tes bras... un jour, ces moments te manqueront 🤍 Ces nuits blanches sont une étape, et elles passeront. En ce moment, tu lui donnes à la fois nourriture et sécurité. Glisse un coussin derrière ton dos et garde un verre d'eau à portée de main 💛",
+    "at": "2026-12-19T03:07:42.894Z"
+   },
+   {
     "t": "Ta voix est son son préféré, maman 🌙🤍",
     "b": "Dans le calme de cette nuit, pendant que tu le berces et l'apaises de ta voix... sache que ta tendresse le rassure plus que tout au monde 🤍 Bois un peu d'eau, et dès qu'il s'endort, repose-toi aussi 💛",
     "at": "2026-12-18T23:09:31.210Z"
@@ -253,12 +258,6 @@
     "t": "La main sur le cœur, maman 🌙🤍",
     "b": "Avant de dormir, pose ta main sur ton cœur et dis-toi : « J’ai fait de mon mieux aujourd’hui. » Et c’est largement suffisant 🤍 Toute la journée, tu réconfortes les autres ; ce soir, c’est ton tour d’être douce avec toi-même. Dors bien, maman 💛",
     "at": "2026-12-16T22:36:46.000Z"
-   },
-   {
-    "t": "Tu as 5 minutes, maman ? 🧸💛",
-    "b": "Ouvre Baby Menu et serre ton petit contre toi 🤗 Un petit jeu, une histoire du soir ou une idée de goûter pour demain… seulement 5 minutes avec toi comptent énormément pour lui, et deviennent un joli souvenir pour vous deux 💛",
-    "r": "#/fun",
-    "at": "2026-12-16T20:26:01.000Z"
    }
   ],
   "pt": [
@@ -421,5 +420,5 @@
    }
   ]
  },
- "updated": "2026-12-19T03:07:39.408Z"
+ "updated": "2026-12-19T03:07:42.894Z"
 }
