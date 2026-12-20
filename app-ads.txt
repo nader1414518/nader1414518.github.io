@@ -9,3 +9,5 @@ pubmatic.com, 161593, RESELLER, 5d62403b186f2ace
 rubiconproject.com, 11006, RESELLER, 0bfd66d529a55807
 video.unrulymedia.com, 586616193, RESELLER
 smartadserver.com, 4111, RESELLER
+vungle.com, 6b27c25cdcb2a039ca7132ba, DIRECT, c107d686becd2d77
+liftoff.ai, 6b27c25cdcb2a039ca7132ba, DIRECT, c107d686becd2d77
