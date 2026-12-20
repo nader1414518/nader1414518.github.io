@@ -215,6 +215,12 @@
   ],
   "fr": [
    {
+    "t": "Et toi, comment vas-tu aujourd'hui, maman ? 🤍",
+    "b": "On demande toujours des nouvelles du bébé : il a mangé ? il a dormi ? Mais aujourd'hui, c'est de toi qu'on veut des nouvelles 🤍 Tu as mangé ? Bu un peu d'eau ? Pu te reposer, même un peu ? Si la journée a été lourde, c'est tout à fait normal... parle à quelqu'un que tu aimes, ou prends 5 minutes de calme rien que pour toi. Tu comptes tout autant 💛",
+    "at": "2026-12-20T19:41:54.276Z",
+    "r": "#/care/mom"
+   },
+   {
     "t": "Bonjour.. et le thé est encore chaud cette fois ☕🌤️",
     "b": "Petite mission du jour : boire ton thé ou ton café pendant qu’il est chaud 😄 Et regarder ton petit se réveiller.. ce sourire, ces cheveux en bataille, cette petite main qui te cherche, c’est le plus doux des matins 🤍 Belle journée, légère et calme, maman 🌸",
     "at": "2026-12-20T06:56:07.677Z"
@@ -258,11 +264,6 @@
     "t": "Bonjour, maman chérie 🌼☀️",
     "b": "Avant que la journée commence, souviens-toi d'une belle chose que tu as faite hier 🤍 Peut-être une bouchée de plus, peut-être un vrai fou rire, peut-être juste une longue journée traversée malgré la fatigue. Ce ne sont pas des petites choses, ce sont des victoires. Tu fais mieux que tu ne le crois 💛",
     "at": "2026-12-18T06:15:11.454Z"
-   },
-   {
-    "t": "Réchauffe-toi comme tu le réchauffes, maman 🧣🤍",
-    "b": "Cette nuit, tu as vérifié sa couverture encore et encore, et que ses petits pieds étaient au chaud 🤍 Et toi ? Mets des chaussettes, une couverture sur tes épaules, et prépare-toi quelque chose de chaud. Tu n’es pas seule, beaucoup de mamans sont réveillées avec toi dans ce froid. Ces nuits passeront, et c’est ton câlin qui restera dans son cœur 💛",
-    "at": "2026-12-18T01:14:09.003Z"
    }
   ],
   "pt": [
@@ -422,5 +423,5 @@
    }
   ]
  },
- "updated": "2026-12-20T19:41:50.459Z"
+ "updated": "2026-12-20T19:41:54.276Z"
 }
