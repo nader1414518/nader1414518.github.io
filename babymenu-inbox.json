@@ -56,6 +56,11 @@
   ],
   "en": [
    {
+    "t": "Baby Menu is now on your home screen 📱💛",
+    "b": "New! Put today's meal, your baby's sleep timer or the daily tip right on your home screen, even with your baby's photo 🥰\nHow: long-press an empty spot on the home screen → \"Edit\" or \"+\" (iPhone) or \"Widgets\" (Android) → choose Baby Menu (بيبي منيو).\nCan't find it? Update the app from the store and open it once 🌷",
+    "at": "2026-12-21T21:27:25.937Z"
+   },
+   {
     "t": "Your body did something amazing, Mama 🤍",
     "b": "It carried your baby for months, stayed up through the nights, and holds them all day without complaining 🤍 So when you look in the mirror today, don't be harsh on it... the tired eyes and the marks are a love story, not a flaw. Eat well, drink water, and give it some rest, the way you give everyone else rest. Wishing you health and blessings 🌷",
     "at": "2026-12-21T18:07:52.597Z"
@@ -101,11 +106,6 @@
     "t": "Good morning, Mama, full of light and good energy ☀️💪",
     "b": "Today is a fresh page, and you're the one writing it 🤍 Take a deep breath and smile at yourself in the mirror... you're stronger and more capable than you think, and your little one is lucky to have you. Let's start the day with one small step and a happy heart 🌼",
     "at": "2026-12-19T10:20:11.723Z"
-   },
-   {
-    "t": "Night feeds are a love story, Mama 🌙🍼",
-    "b": "Their tiny hand holding your finger, their eyes closing in your arms... one day you'll miss these moments 🤍 These sleepless nights are a season, and they will pass. Right now you're giving them food and safety all at once. Put a pillow behind your back and keep a glass of water close 💛",
-    "at": "2026-12-19T03:07:32.473Z"
    }
   ],
   "tr": [
@@ -433,5 +433,5 @@
    }
   ]
  },
- "updated": "2026-12-21T21:27:21.508Z"
+ "updated": "2026-12-21T21:27:25.937Z"
 }
