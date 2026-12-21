@@ -218,6 +218,11 @@
   ],
   "fr": [
    {
+    "t": "Baby Menu sur ton écran d'accueil 📱💛",
+    "b": "Nouveau ! Le repas du jour, le minuteur de sommeil de bébé ou le conseil du jour directement sur ton écran d'accueil, avec la photo de ton bébé 🥰\nComment : appui long sur un espace vide → « Modifier » ou « + » (iPhone) ou « Widgets » (Android) → choisis Baby Menu (بيبي منيو).\nTu ne le trouves pas ? Mets l'app à jour depuis le store et ouvre-la une fois 🌷",
+    "at": "2026-12-21T21:27:37.609Z"
+   },
+   {
     "t": "Ton corps a fait quelque chose d'extraordinaire, maman 🤍",
     "b": "Il a porté ton bébé pendant des mois, a veillé des nuits entières et le porte toute la journée sans se plaindre 🤍 Alors quand tu te regardes dans le miroir aujourd'hui, ne sois pas dure avec lui... les yeux fatigués et les marques sont une histoire d'amour, pas un défaut. Mange bien, bois de l'eau et accorde-lui du repos, comme tu en accordes à tout le monde. Plein de santé et de douceur à toi 🌷",
     "at": "2026-12-21T18:08:04.766Z"
@@ -263,11 +268,6 @@
     "t": "Bonjour maman, plein de lumière et de bonne énergie ☀️💪",
     "b": "Aujourd'hui est une nouvelle page, et c'est toi qui l'écris 🤍 Respire profondément et souris-toi dans le miroir... tu es plus forte et plus capable que tu ne le crois, et ton enfant a de la chance de t'avoir. Commençons la journée par un petit pas et un cœur joyeux 🌼",
     "at": "2026-12-19T10:20:22.431Z"
-   },
-   {
-    "t": "Les tétées de nuit sont une histoire d'amour, maman 🌙🍼",
-    "b": "Sa petite main qui tient ton doigt, ses yeux qui se ferment dans tes bras... un jour, ces moments te manqueront 🤍 Ces nuits blanches sont une étape, et elles passeront. En ce moment, tu lui donnes à la fois nourriture et sécurité. Glisse un coussin derrière ton dos et garde un verre d'eau à portée de main 💛",
-    "at": "2026-12-19T03:07:42.894Z"
    }
   ],
   "pt": [
@@ -433,5 +433,5 @@
    }
   ]
  },
- "updated": "2026-12-21T21:27:33.947Z"
+ "updated": "2026-12-21T21:27:37.609Z"
 }
