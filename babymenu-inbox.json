@@ -218,6 +218,11 @@
   ],
   "fr": [
    {
+    "t": "Bonjour ensoleillé, maman ☀️🌼",
+    "b": "Aujourd'hui, prends ton petit et trouvez un peu de soleil, sur le balcon ou près de la fenêtre, juste dix minutes ☀️ Le doux soleil du matin fait du bien à vous deux et change toute l'humeur. Et choisis une petite chose rien que pour toi aujourd'hui : une chanson que tu aimes en cuisinant, ou un appel à quelqu'un qui te fait sourire. Tu mérites une belle journée 🤍 Belle journée calme et pleine de douceur 🌷",
+    "at": "2026-12-22T05:41:34.249Z"
+   },
+   {
     "t": "Baby Menu sur ton écran d'accueil 📱💛",
     "b": "Nouveau ! Le repas du jour, le minuteur de sommeil de bébé ou le conseil du jour directement sur ton écran d'accueil, avec la photo de ton bébé 🥰\nComment : appui long sur un espace vide → « Modifier » ou « + » (iPhone) ou « Widgets » (Android) → choisis Baby Menu (بيبي منيو).\nTu ne le trouves pas ? Mets l'app à jour depuis le store et ouvre-la une fois 🌷",
     "at": "2026-12-21T21:27:37.609Z"
@@ -263,11 +268,6 @@
     "t": "Ton enfant n'a pas besoin d'une maman parfaite.. il a besoin de toi 🤍",
     "b": "Si aujourd'hui a été difficile, si tu as perdu patience, si tu étais épuisée ou que tu as eu l'impression de ne pas être à la hauteur... ça ne fait pas de toi une mauvaise maman. Ça montre que tu es humaine et que tu portes une lourde charge avec amour 🤍 Ton enfant ne se souviendra pas si la maison était rangée, mais de tes câlins, de ton rire et de la sécurité qu'il ressentait près de toi. Tu es assez, bien plus qu'assez 💪💛",
     "at": "2026-12-19T18:12:11.998Z"
-   },
-   {
-    "t": "Bonjour maman, plein de lumière et de bonne énergie ☀️💪",
-    "b": "Aujourd'hui est une nouvelle page, et c'est toi qui l'écris 🤍 Respire profondément et souris-toi dans le miroir... tu es plus forte et plus capable que tu ne le crois, et ton enfant a de la chance de t'avoir. Commençons la journée par un petit pas et un cœur joyeux 🌼",
-    "at": "2026-12-19T10:20:22.431Z"
    }
   ],
   "pt": [
@@ -433,5 +433,5 @@
    }
   ]
  },
- "updated": "2026-12-22T05:41:30.487Z"
+ "updated": "2026-12-22T05:41:34.249Z"
 }
