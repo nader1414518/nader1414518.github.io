@@ -1,12 +1,12 @@
 {
   "comment": "تحديث OTA لبيبي منيو — بيتعمل بـ scripts/ota-publish.sh",
-  "version": 394,
-  "url": "https://nader1414518.github.io/babymenu-ota/394.zip",
-  "checksum": "2b1d4f1cef70890d4b2ea516c398edadf4f0352fa3f8caa327014023ff5edd34",
+  "version": 395,
+  "url": "https://nader1414518.github.io/babymenu-ota/395.zip",
+  "checksum": "ac53525541584326ce5f6e1d9d11c98c7e46ed1e6eeb465aab25c72f14bb21d7",
   "minNative": {
     "android": 17,
     "ios": 17
   },
   "immediate": true,
-  "published": "2026-12-22T19:05:38+00:00"
+  "published": "2026-12-22T20:00:16+00:00"
 }
