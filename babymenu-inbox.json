@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "شكرًا على الحاجات اللي محدش شافها يا ماما 🌷🤍",
+    "b": "الكوباية اللي بردت قبل ما تشربيها، واللقمة اللي سبتيها عشانه، والمرة العاشرة اللي قمتي فيها النهارده… يمكن محدش قالك شكرًا، فإحنا بنقولهالك: شكرًا يا ماما 🤍 تعبك باين في ضحكة طفلك. خدي دقيقتين ليكي دلوقتي، تستاهليهم 🌷",
+    "at": "2026-12-23T16:00:08.430Z"
+   },
+   {
     "t": "افتحي أول صورة ليكم يا ماما 📸🤍",
     "b": "خدي دقيقة من زحمة اليوم، وبصّي على أول صورة ليكي مع طفلك 📸 فاكرة كنتي قلقانة إزاي وبتسألي نفسك هعرف ولا لأ؟ بصّي وصلتوا لفين سوا 🤍 اتعلمتي حاجات كتير وإنتي مش واخدة بالك. ربنا يخليكم لبعض ويهوّن عليكي بقية يومك 🤲💛",
     "at": "2026-12-23T11:42:04.561Z"
@@ -45,14 +50,14 @@
     "t": "بيبي منيو بقى على شاشة موبايلك 📱💛",
     "b": "جديد! حطّي أكلة النهارده، عدّاد نوم طفلك أو نصيحة اليوم على الشاشة الرئيسية، وكمان بصورة طفلك 🥰\nالطريقة: دوسي دوسة طويلة على مكان فاضي في الشاشة ← «تعديل» أو «+» (آيفون) أو «الأدوات/Widgets» (أندرويد) ← اختاري «بيبي منيو».\nلو مش لاقياه، حدّثي التطبيق من المتجر وافتحيه مرة 🌷",
     "at": "2026-12-21T21:27:21.508Z"
-   },
-   {
-    "t": "جسمك عمل حاجة عظيمة يا ماما 🤍",
-    "b": "شال طفلك شهور، وسهر عليه ليالي، وشايله طول اليوم من غير ما يشتكي 🤍 فلما تبصّي في المراية النهارده، متقسيش عليه.. التعب اللي في عينك والعلامات اللي فيه حكاية حب مش عيب. كلي كويس، اشربي مية، وريّحيه شوية زي ما بتريّحي الكل. ربنا يديكي الصحة ويبارك فيكي وفي ولادك 🌷",
-    "at": "2026-12-21T18:07:46.862Z"
    }
   ],
   "en": [
+   {
+    "t": "Thank you for everything no one saw, mama 🌷🤍",
+    "b": "The drink that went cold, the bite you left for your little one, the tenth time you got up today… Maybe no one said thank you, so we will: thank you, mama 🤍 Your effort shows in your child's smile. Take two minutes for yourself now, you deserve them 🌷",
+    "at": "2026-12-23T16:00:08.430Z"
+   },
    {
     "t": "Open your very first photo together 📸🤍",
     "b": "Take one minute out of this busy day and look at the first photo of you and your little one 📸 Remember how unsure you felt back then? Look how far you've come together 🤍 You've learned so much without even noticing. Wishing you a gentle rest of the day 💛",
@@ -97,14 +102,14 @@
     "t": "Baby Menu is now on your home screen 📱💛",
     "b": "New! Put today's meal, your baby's sleep timer or the daily tip right on your home screen, even with your baby's photo 🥰\nHow: long-press an empty spot on the home screen → \"Edit\" or \"+\" (iPhone) or \"Widgets\" (Android) → choose Baby Menu (بيبي منيو).\nCan't find it? Update the app from the store and open it once 🌷",
     "at": "2026-12-21T21:27:25.937Z"
-   },
-   {
-    "t": "Your body did something amazing, Mama 🤍",
-    "b": "It carried your baby for months, stayed up through the nights, and holds them all day without complaining 🤍 So when you look in the mirror today, don't be harsh on it... the tired eyes and the marks are a love story, not a flaw. Eat well, drink water, and give it some rest, the way you give everyone else rest. Wishing you health and blessings 🌷",
-    "at": "2026-12-21T18:07:52.597Z"
    }
   ],
   "tr": [
+   {
+    "t": "Kimsenin görmediği her şey için teşekkürler anne 🌷🤍",
+    "b": "Soğuyan çayın, onun için bıraktığın lokma, bugün onuncu kez ayağa kalkışın… Belki kimse teşekkür etmedi, biz edelim: teşekkürler anne 🤍 Emeğin çocuğunun gülüşünde görünüyor. Şimdi kendine iki dakika ayır, bunu hak ediyorsun 🌷",
+    "at": "2026-12-23T16:00:08.430Z"
+   },
    {
     "t": "Birlikte ilk fotoğrafınızı aç anneciğim 📸🤍",
     "b": "Bu yoğun günde bir dakika dur ve yavrunla ilk fotoğrafınıza bak 📸 O zaman ne kadar endişeliydin, hatırlıyor musun? Bak birlikte nereye geldiniz 🤍 Fark etmeden ne çok şey öğrendin. Günün geri kalanı sana kolay gelsin 💛",
@@ -149,14 +154,14 @@
     "t": "Günaydın, güçlü ve sevgi dolu anne 🌺☀️",
     "b": "Uykusuz geceye ve yorgunluğa rağmen bugün de kalktın, bu tek başına büyük bir başarı 🌺 Günün mükemmel olması gerekmiyor... bir sarılma, bir lokma ve bir kahkaha yeter. Bu sefer kahveni sıcakken iç ☕ Biz yanındayız ve Baby Menu'deki her anne sana diyor ki: sen bunu yaparsın. Bereketli bir gün dileriz 🤍",
     "at": "2026-12-21T06:47:44.817Z"
-   },
-   {
-    "t": "Bugün de güzelce bitti, anneciğim 🌙🤍",
-    "b": "Bitmeyen işleri yarına bırak... bulaşıklar ve çamaşırlar bir yere kaçmıyor 🤍 Önemli olan, şu an bir minik huzurla ve sıcacık uyuyor, çünkü sen bütün gün yanındaydın. Gözlerini kapat, derin bir nefes al ve bugün için şükret. Yarın yepyeni bir sayfa ve sen sandığından çok daha iyisin. İyi geceler, güzel anne 💛",
-    "at": "2026-12-20T22:07:55.182Z"
    }
   ],
   "de": [
+   {
+    "t": "Danke für alles, was niemand gesehen hat, Mama 🌷🤍",
+    "b": "Der kalt gewordene Tee, der Bissen, den du deinem Kind gelassen hast, das zehnte Mal Aufstehen heute… Vielleicht hat niemand Danke gesagt, also sagen wir es: Danke, Mama 🤍 Deine Mühe sieht man im Lächeln deines Kindes. Nimm dir jetzt zwei Minuten für dich 🌷",
+    "at": "2026-12-23T16:00:08.430Z"
+   },
    {
     "t": "Öffne euer allererstes Foto, liebe Mama 📸🤍",
     "b": "Nimm dir mitten im Trubel eine Minute und schau dir das erste Foto von dir und deinem Kind an 📸 Weißt du noch, wie unsicher du warst? Sieh, wie weit ihr zusammen gekommen seid 🤍 Du hast so viel gelernt, ganz nebenbei. Hab noch einen sanften Tag 💛",
@@ -201,14 +206,14 @@
     "t": "Guten Morgen, starke und liebevolle Mama 🌺☀️",
     "b": "Du bist heute trotz kurzer Nacht und Müdigkeit aufgestanden, und das allein ist schon ein großer Erfolg 🌺 Der Tag muss nicht perfekt sein... eine Umarmung, ein Happen und ein Lachen reichen. Und trink deinen Kaffee diesmal, solange er heiß ist ☕ Wir sind bei dir, und jede Mama in Baby Menu sagt dir: Du schaffst das. Hab einen gesegneten Tag 🤍",
     "at": "2026-12-21T06:47:48.999Z"
-   },
-   {
-    "t": "Der Tag ist geschafft, Mama 🌙🤍",
-    "b": "Lass das Unerledigte für morgen... Geschirr und Wäsche laufen nicht weg 🤍 Wichtig ist: Ein kleiner Mensch schläft jetzt sicher und warm, weil du den ganzen Tag für ihn da warst. Schließ die Augen, atme tief durch und sei dankbar für heute. Morgen ist eine neue Seite, und du machst das besser, als du denkst. Gute Nacht, liebe Mama 💛",
-    "at": "2026-12-20T22:07:58.755Z"
    }
   ],
   "fr": [
+   {
+    "t": "Merci pour tout ce que personne n'a vu, maman 🌷🤍",
+    "b": "La boisson devenue froide, la bouchée laissée pour ton enfant, la dixième fois où tu t'es levée aujourd'hui… Personne ne t'a peut-être dit merci, alors nous le disons : merci, maman 🤍 Tes efforts se voient dans son sourire. Prends deux minutes pour toi, tu les mérites 🌷",
+    "at": "2026-12-23T16:00:08.430Z"
+   },
    {
     "t": "Regarde votre toute première photo, maman 📸🤍",
     "b": "Prends une minute dans cette journée chargée et regarde la première photo de toi avec ton enfant 📸 Tu te souviens de tes doutes ? Regarde tout le chemin parcouru ensemble 🤍 Tu as tant appris sans même t'en rendre compte. Douce fin de journée à toi 💛",
@@ -253,14 +258,14 @@
     "t": "Bonjour, maman forte et pleine d'amour 🌺☀️",
     "b": "Tu t'es levée aujourd'hui malgré la nuit courte et la fatigue, et c'est déjà une grande victoire 🌺 La journée n'a pas besoin d'être parfaite... un câlin, une bouchée et un rire suffisent. Et cette fois, bois ton café pendant qu'il est chaud ☕ Nous sommes avec toi, et chaque maman de Baby Menu te dit : tu vas y arriver. Belle journée à toi 🤍",
     "at": "2026-12-21T06:47:52.636Z"
-   },
-   {
-    "t": "La journée est finie, et tu as été formidable, maman 🌙🤍",
-    "b": "Laisse ce qui n'est pas fini pour demain... la vaisselle et le linge ne vont pas s'envoler 🤍 L'essentiel, c'est qu'un petit dort en ce moment au chaud et en sécurité, parce que tu étais là toute la journée. Ferme les yeux, respire profondément et dis merci pour aujourd'hui. Demain est une nouvelle page, et tu fais mieux que tu ne le crois. Bonne nuit, maman 💛",
-    "at": "2026-12-20T22:08:02.098Z"
    }
   ],
   "pt": [
+   {
+    "t": "Obrigada por tudo o que ninguém viu, mamãe 🌷🤍",
+    "b": "A bebida que esfriou, o pedacinho que você deixou para o seu filho, a décima vez que se levantou hoje… Talvez ninguém tenha agradecido, então nós agradecemos: obrigada, mamãe 🤍 Seu esforço aparece no sorriso dele. Tire dois minutos para você agora, você merece 🌷",
+    "at": "2026-12-23T16:00:08.430Z"
+   },
    {
     "t": "Abre a vossa primeira foto, mamã 📸🤍",
     "b": "Tira um minuto deste dia cheio e olha para a primeira foto tua com o teu bebé 📸 Lembras-te das dúvidas que tinhas? Vê até onde já chegaram juntos 🤍 Aprendeste tanto sem dares por isso. Que o resto do dia te seja leve 💛",
@@ -305,14 +310,14 @@
     "t": "Bom dia, mamãe forte e cheia de amor 🌺☀️",
     "b": "Você levantou hoje apesar da noite mal dormida e do cansaço, e isso já é uma grande conquista 🌺 O dia não precisa ser perfeito... um abraço, uma colherada e uma risada bastam. E dessa vez, tome seu café ainda quente ☕ Estamos com você, e cada mãe no Baby Menu te diz: você consegue. Tenha um dia abençoado 🤍",
     "at": "2026-12-21T06:47:56.620Z"
-   },
-   {
-    "t": "O dia acabou, e você foi incrível, mamãe 🌙🤍",
-    "b": "Deixe o que não terminou para amanhã... a louça e a roupa não vão fugir 🤍 O que importa é que tem um pequeno dormindo agora, seguro e quentinho, porque você esteve ao lado dele o dia todo. Feche os olhos, respire fundo e agradeça pelo dia de hoje. Amanhã é uma página nova, e você está indo melhor do que imagina. Boa noite, mamãe querida 💛",
-    "at": "2026-12-20T22:08:05.711Z"
    }
   ],
   "zh": [
+   {
+    "t": "妈妈，谢谢你做的那些没人看见的事 🌷🤍",
+    "b": "那杯放凉了的水，那口留给孩子的饭，今天第十次起身……也许没有人对你说谢谢，那就让我们来说：谢谢你，妈妈 🤍 你的付出，都写在孩子的笑容里。现在给自己两分钟吧，你值得 🌷",
+    "at": "2026-12-23T16:00:08.430Z"
+   },
    {
     "t": "打开你们的第一张合照吧，妈妈 📸🤍",
     "b": "在忙碌的一天里停一分钟，看看你和宝宝的第一张合照 📸 还记得那时的你有多忐忑吗？看看你们一起走了多远 🤍 不知不觉中，你已经学会了这么多。愿你接下来的时光轻松一点 💛",
@@ -357,14 +362,14 @@
     "t": "早安，坚强又温柔的妈妈 🌺☀️",
     "b": "尽管昨夜没睡好、身体很累，你今天还是起来了，这本身就是了不起的成就 🌺 今天不必完美……一个拥抱、一口饭、一个笑容就足够了。这次记得趁热喝咖啡 ☕ 我们陪着你，宝宝菜单里的每一位妈妈都想对你说：你可以的。祝你今天顺顺利利 🤍",
     "at": "2026-12-21T06:48:01.304Z"
-   },
-   {
-    "t": "今天平安结束了，妈妈 🌙🤍",
-    "b": "没做完的事就留到明天吧……碗和衣服不会跑掉的 🤍 重要的是，此刻有个小宝贝正安心又温暖地睡着，因为你一整天都陪在他身边。闭上眼睛，深呼吸，为今天感恩。明天是新的一页，你比自己想象的做得更好。晚安，最好的妈妈 💛",
-    "at": "2026-12-20T22:08:09.066Z"
    }
   ],
   "nl": [
+   {
+    "t": "Bedankt voor alles wat niemand zag, mama 🌷🤍",
+    "b": "De thee die koud werd, het hapje dat je voor je kindje liet liggen, de tiende keer dat je vandaag opstond… Misschien zei niemand dankjewel, dus zeggen wij het: dankjewel, mama 🤍 Je ziet jouw inzet terug in de lach van je kindje. Neem nu twee minuten voor jezelf 🌷",
+    "at": "2026-12-23T16:00:08.430Z"
+   },
    {
     "t": "Open jullie allereerste foto, lieve mama 📸🤍",
     "b": "Neem midden in deze drukke dag één minuut en bekijk de eerste foto van jou en je kindje 📸 Weet je nog hoe onzeker je was? Kijk hoe ver jullie samen zijn gekomen 🤍 Je hebt zoveel geleerd zonder het te merken. Nog een zachte dag gewenst 💛",
@@ -409,13 +414,8 @@
     "t": "Goedemorgen, sterke en liefdevolle mama 🌺☀️",
     "b": "Je bent vandaag opgestaan ondanks de korte nacht en de vermoeidheid, en dat alleen is al een grote overwinning 🌺 De dag hoeft niet perfect te zijn... een knuffel, een hapje en een lach zijn genoeg. En drink je koffie deze keer terwijl hij nog warm is ☕ We zijn bij je, en elke mama in Baby Menu zegt tegen je: jij kunt dit. Een gezegende dag gewenst 🤍",
     "at": "2026-12-21T06:48:05.074Z"
-   },
-   {
-    "t": "De dag zit erop, en je deed het goed, mama 🌙🤍",
-    "b": "Laat wat niet af is liggen tot morgen... de afwas en de was lopen niet weg 🤍 Wat telt: er slaapt nu een kleintje veilig en warm, omdat jij er de hele dag voor hem was. Sluit je ogen, haal diep adem en wees dankbaar voor vandaag. Morgen is een nieuwe bladzijde, en je doet het beter dan je denkt. Slaap lekker, lieve mama 💛",
-    "at": "2026-12-20T22:08:12.780Z"
    }
   ]
  },
- "updated": "2026-12-23T11:42:04.561Z"
+ "updated": "2026-12-23T16:00:08.430Z"
 }
