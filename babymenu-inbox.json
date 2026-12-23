@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "افتحي أول صورة ليكم يا ماما 📸🤍",
+    "b": "خدي دقيقة من زحمة اليوم، وبصّي على أول صورة ليكي مع طفلك 📸 فاكرة كنتي قلقانة إزاي وبتسألي نفسك هعرف ولا لأ؟ بصّي وصلتوا لفين سوا 🤍 اتعلمتي حاجات كتير وإنتي مش واخدة بالك. ربنا يخليكم لبعض ويهوّن عليكي بقية يومك 🤲💛",
+    "at": "2026-12-23T11:42:04.561Z"
+   },
+   {
     "t": "صباح الكلمة الحلوة يا ماما 🌷☀️",
     "b": "كل يوم بتقولي لطفلك «شاطر» و«برافو عليك» على أصغر حاجة. النهارده قولي لنفسك واحدة زيها: «برافو عليا، أنا بعمل اللي أقدر عليه» 🤍 طفلك بيتعلم منك إزاي يحب نفسه، ولما يشوفك حنينة على نفسك هيكبر حنين على نفسه وعلى اللي حواليه 🌸 يومك جميل زيك، ربنا يملاه راحة وبركة ويفرّحك بولادك 🤲",
     "at": "2026-12-23T08:24:57.662Z"
@@ -45,14 +50,14 @@
     "t": "جسمك عمل حاجة عظيمة يا ماما 🤍",
     "b": "شال طفلك شهور، وسهر عليه ليالي، وشايله طول اليوم من غير ما يشتكي 🤍 فلما تبصّي في المراية النهارده، متقسيش عليه.. التعب اللي في عينك والعلامات اللي فيه حكاية حب مش عيب. كلي كويس، اشربي مية، وريّحيه شوية زي ما بتريّحي الكل. ربنا يديكي الصحة ويبارك فيكي وفي ولادك 🌷",
     "at": "2026-12-21T18:07:46.862Z"
-   },
-   {
-    "t": "صباح القوة والحب يا ماما 🌺☀️",
-    "b": "قومتي النهارده رغم السهر والتعب، وده لوحده إنجاز كبير 🌺 مش لازم اليوم يبقى كامل.. كفاية حضن ولقمة وضحكة. والمرة دي اشربي قهوتك وهي سخنة ☕ إحنا معاكي، وكل أم في بيبي منيو بتقولك: إنتي قدّها. ربنا يبارك في يومك ويحفظلك ولادك 🤍",
-    "at": "2026-12-21T06:47:36.856Z"
    }
   ],
   "en": [
+   {
+    "t": "Open your very first photo together 📸🤍",
+    "b": "Take one minute out of this busy day and look at the first photo of you and your little one 📸 Remember how unsure you felt back then? Look how far you've come together 🤍 You've learned so much without even noticing. Wishing you a gentle rest of the day 💛",
+    "at": "2026-12-23T11:42:04.561Z"
+   },
    {
     "t": "Good morning, here's a kind word for you, Mama 🌷☀️",
     "b": "Every day you tell your little one “well done” for the smallest things. Today, say one to yourself: “Well done, me. I'm doing what I can” 🤍 Your child learns self-love by watching you. When they see you being gentle with yourself, they grow up gentle with themselves and others 🌸 May your day be calm, blessed and full of joy with your little ones 🤲",
@@ -97,14 +102,14 @@
     "t": "Your body did something amazing, Mama 🤍",
     "b": "It carried your baby for months, stayed up through the nights, and holds them all day without complaining 🤍 So when you look in the mirror today, don't be harsh on it... the tired eyes and the marks are a love story, not a flaw. Eat well, drink water, and give it some rest, the way you give everyone else rest. Wishing you health and blessings 🌷",
     "at": "2026-12-21T18:07:52.597Z"
-   },
-   {
-    "t": "Good morning, strong and loving Mama 🌺☀️",
-    "b": "You got up today despite the late night and the tiredness, and that alone is a big win 🌺 The day doesn't have to be perfect... a hug, a bite and a laugh are enough. And this time, drink your coffee while it's still hot ☕ We're with you, and every mom in Baby Menu is telling you: you've got this. Wishing you a blessed day 🤍",
-    "at": "2026-12-21T06:47:40.946Z"
    }
   ],
   "tr": [
+   {
+    "t": "Birlikte ilk fotoğrafınızı aç anneciğim 📸🤍",
+    "b": "Bu yoğun günde bir dakika dur ve yavrunla ilk fotoğrafınıza bak 📸 O zaman ne kadar endişeliydin, hatırlıyor musun? Bak birlikte nereye geldiniz 🤍 Fark etmeden ne çok şey öğrendin. Günün geri kalanı sana kolay gelsin 💛",
+    "at": "2026-12-23T11:42:04.561Z"
+   },
    {
     "t": "Günaydın anne, bu güzel söz sana 🌷☀️",
     "b": "Her gün yavruna en küçük şey için bile “aferin” diyorsun. Bugün bir tane de kendine söyle: “Aferin bana, elimden geleni yapıyorum” 🤍 Çocuğun kendini sevmeyi seni izleyerek öğrenir. Kendine şefkatli davrandığını gördükçe, kendine ve çevresine şefkatli büyür 🌸 Günün huzurlu, bereketli ve yavrularınla neşeli geçsin 🤲",
@@ -149,15 +154,14 @@
     "t": "Bugün de güzelce bitti, anneciğim 🌙🤍",
     "b": "Bitmeyen işleri yarına bırak... bulaşıklar ve çamaşırlar bir yere kaçmıyor 🤍 Önemli olan, şu an bir minik huzurla ve sıcacık uyuyor, çünkü sen bütün gün yanındaydın. Gözlerini kapat, derin bir nefes al ve bugün için şükret. Yarın yepyeni bir sayfa ve sen sandığından çok daha iyisin. İyi geceler, güzel anne 💛",
     "at": "2026-12-20T22:07:55.182Z"
-   },
-   {
-    "t": "⏳ Yeni: internetsiz ve reklamsız süre",
-    "b": "7 kısa reklam izle, 15 dakika boyunca internetsiz ve reklamsız kullan; 14 reklam = 30 dakika 🎉 Araba yolculuğunda, seyahatte ya da internet kesildiğinde minik rahatça oynasın. Düğme ana sayfada \"Reklamsız\" düğmesinin yanında ⏳",
-    "at": "2026-12-20T20:56:29.461Z",
-    "r": "#/"
    }
   ],
   "de": [
+   {
+    "t": "Öffne euer allererstes Foto, liebe Mama 📸🤍",
+    "b": "Nimm dir mitten im Trubel eine Minute und schau dir das erste Foto von dir und deinem Kind an 📸 Weißt du noch, wie unsicher du warst? Sieh, wie weit ihr zusammen gekommen seid 🤍 Du hast so viel gelernt, ganz nebenbei. Hab noch einen sanften Tag 💛",
+    "at": "2026-12-23T11:42:04.561Z"
+   },
    {
     "t": "Guten Morgen, ein liebes Wort für dich, Mama 🌷☀️",
     "b": "Jeden Tag sagst du deinem Kind schon bei Kleinigkeiten „Gut gemacht“. Sag es heute auch einmal zu dir selbst: „Gut gemacht, ich tue, was ich kann“ 🤍 Dein Kind lernt von dir, sich selbst zu mögen. Wenn es sieht, wie liebevoll du mit dir umgehst, wird es auch mit sich und anderen liebevoll sein 🌸 Hab einen ruhigen, schönen Tag voller Freude mit deinen Kleinen 🤲",
@@ -202,15 +206,14 @@
     "t": "Der Tag ist geschafft, Mama 🌙🤍",
     "b": "Lass das Unerledigte für morgen... Geschirr und Wäsche laufen nicht weg 🤍 Wichtig ist: Ein kleiner Mensch schläft jetzt sicher und warm, weil du den ganzen Tag für ihn da warst. Schließ die Augen, atme tief durch und sei dankbar für heute. Morgen ist eine neue Seite, und du machst das besser, als du denkst. Gute Nacht, liebe Mama 💛",
     "at": "2026-12-20T22:07:58.755Z"
-   },
-   {
-    "t": "⏳ Neu: Zeit ohne Internet und Werbung",
-    "b": "Schau 7 kurze Werbespots und nutze die App 15 Minuten ohne Internet und ohne Werbung, oder 14 Spots für 30 Minuten 🎉 Ideal für Autofahrten, Reisen oder wenn das WLAN weg ist, damit dein Kleines in Ruhe spielen kann. Den Button findest du auf der Startseite neben \"Ohne Werbung\" ⏳",
-    "at": "2026-12-20T20:56:32.812Z",
-    "r": "#/"
    }
   ],
   "fr": [
+   {
+    "t": "Regarde votre toute première photo, maman 📸🤍",
+    "b": "Prends une minute dans cette journée chargée et regarde la première photo de toi avec ton enfant 📸 Tu te souviens de tes doutes ? Regarde tout le chemin parcouru ensemble 🤍 Tu as tant appris sans même t'en rendre compte. Douce fin de journée à toi 💛",
+    "at": "2026-12-23T11:42:04.561Z"
+   },
    {
     "t": "Bonjour maman, un mot doux pour toi 🌷☀️",
     "b": "Chaque jour, tu dis « bravo » à ton enfant pour la moindre petite chose. Aujourd'hui, dis-le aussi à toi-même : « Bravo à moi, je fais ce que je peux » 🤍 Ton enfant apprend à s'aimer en te regardant. En te voyant douce avec toi-même, il grandira doux avec lui-même et avec les autres 🌸 Que ta journée soit calme, belle et pleine de joie avec tes petits 🤲",
@@ -255,15 +258,14 @@
     "t": "La journée est finie, et tu as été formidable, maman 🌙🤍",
     "b": "Laisse ce qui n'est pas fini pour demain... la vaisselle et le linge ne vont pas s'envoler 🤍 L'essentiel, c'est qu'un petit dort en ce moment au chaud et en sécurité, parce que tu étais là toute la journée. Ferme les yeux, respire profondément et dis merci pour aujourd'hui. Demain est une nouvelle page, et tu fais mieux que tu ne le crois. Bonne nuit, maman 💛",
     "at": "2026-12-20T22:08:02.098Z"
-   },
-   {
-    "t": "⏳ Nouveau : du temps sans internet ni pub",
-    "b": "Regarde 7 courtes pubs et profite de 15 minutes sans internet et sans pub, ou 14 pubs pour 30 minutes 🎉 Parfait en voiture, en voyage ou quand le Wi-Fi coupe : ton petit joue tranquille. Le bouton est sur l'accueil, à côté de « Sans pub » ⏳",
-    "at": "2026-12-20T20:56:36.284Z",
-    "r": "#/"
    }
   ],
   "pt": [
+   {
+    "t": "Abre a vossa primeira foto, mamã 📸🤍",
+    "b": "Tira um minuto deste dia cheio e olha para a primeira foto tua com o teu bebé 📸 Lembras-te das dúvidas que tinhas? Vê até onde já chegaram juntos 🤍 Aprendeste tanto sem dares por isso. Que o resto do dia te seja leve 💛",
+    "at": "2026-12-23T11:42:04.561Z"
+   },
    {
     "t": "Bom dia, mamãe, uma palavra de carinho para você 🌷☀️",
     "b": "Todo dia você diz “muito bem” ao seu filho até pelas menores coisas. Hoje, diga isso a você também: “Muito bem, estou fazendo o que posso” 🤍 Seu filho aprende a gostar de si mesmo olhando para você. Ao ver você sendo gentil consigo mesma, ele cresce gentil com ele e com os outros 🌸 Que seu dia seja calmo, abençoado e cheio de alegria com seus pequenos 🤲",
@@ -308,15 +310,14 @@
     "t": "O dia acabou, e você foi incrível, mamãe 🌙🤍",
     "b": "Deixe o que não terminou para amanhã... a louça e a roupa não vão fugir 🤍 O que importa é que tem um pequeno dormindo agora, seguro e quentinho, porque você esteve ao lado dele o dia todo. Feche os olhos, respire fundo e agradeça pelo dia de hoje. Amanhã é uma página nova, e você está indo melhor do que imagina. Boa noite, mamãe querida 💛",
     "at": "2026-12-20T22:08:05.711Z"
-   },
-   {
-    "t": "⏳ Novo: tempo sem internet e sem anúncios",
-    "b": "Assista 7 anúncios curtinhos e ganhe 15 minutos sem internet e sem anúncios, ou 14 anúncios para 30 minutos 🎉 Ótimo no carro, em viagens ou quando a internet cai, pro seu pequeno brincar em paz. O botão fica na tela inicial, ao lado de \"Sem anúncios\" ⏳",
-    "at": "2026-12-20T20:56:39.699Z",
-    "r": "#/"
    }
   ],
   "zh": [
+   {
+    "t": "打开你们的第一张合照吧，妈妈 📸🤍",
+    "b": "在忙碌的一天里停一分钟，看看你和宝宝的第一张合照 📸 还记得那时的你有多忐忑吗？看看你们一起走了多远 🤍 不知不觉中，你已经学会了这么多。愿你接下来的时光轻松一点 💛",
+    "at": "2026-12-23T11:42:04.561Z"
+   },
    {
     "t": "早安妈妈，送你一句温柔的话 🌷☀️",
     "b": "每天，哪怕是很小的事，你都会对孩子说“真棒”。今天也对自己说一句吧：“我也很棒，我已经尽力了” 🤍 孩子是看着你学会爱自己的。看到你温柔地对待自己，他长大后也会温柔地对待自己和身边的人 🌸 愿你今天平静顺心，和孩子们一起充满欢乐 🤲",
@@ -361,15 +362,14 @@
     "t": "今天平安结束了，妈妈 🌙🤍",
     "b": "没做完的事就留到明天吧……碗和衣服不会跑掉的 🤍 重要的是，此刻有个小宝贝正安心又温暖地睡着，因为你一整天都陪在他身边。闭上眼睛，深呼吸，为今天感恩。明天是新的一页，你比自己想象的做得更好。晚安，最好的妈妈 💛",
     "at": "2026-12-20T22:08:09.066Z"
-   },
-   {
-    "t": "⏳ 新功能：无网无广告时间",
-    "b": "看7个短广告，就能享受15分钟无需网络、没有广告；看14个 = 30分钟 🎉 坐车、旅行或断网时都很方便，宝宝可以安心玩。按钮在首页“无广告”旁边 ⏳",
-    "at": "2026-12-20T20:56:43.080Z",
-    "r": "#/"
    }
   ],
   "nl": [
+   {
+    "t": "Open jullie allereerste foto, lieve mama 📸🤍",
+    "b": "Neem midden in deze drukke dag één minuut en bekijk de eerste foto van jou en je kindje 📸 Weet je nog hoe onzeker je was? Kijk hoe ver jullie samen zijn gekomen 🤍 Je hebt zoveel geleerd zonder het te merken. Nog een zachte dag gewenst 💛",
+    "at": "2026-12-23T11:42:04.561Z"
+   },
    {
     "t": "Goedemorgen mama, een lief woord voor jou 🌷☀️",
     "b": "Elke dag zeg je ‘goed zo’ tegen je kindje, zelfs voor het kleinste. Zeg het vandaag ook eens tegen jezelf: ‘Goed zo, ik doe wat ik kan’ 🤍 Je kind leert van jou om van zichzelf te houden. Als het ziet hoe lief je voor jezelf bent, wordt het ook lief voor zichzelf en voor anderen 🌸 Een rustige, mooie dag vol vreugde met je kleintjes 🤲",
@@ -414,14 +414,8 @@
     "t": "De dag zit erop, en je deed het goed, mama 🌙🤍",
     "b": "Laat wat niet af is liggen tot morgen... de afwas en de was lopen niet weg 🤍 Wat telt: er slaapt nu een kleintje veilig en warm, omdat jij er de hele dag voor hem was. Sluit je ogen, haal diep adem en wees dankbaar voor vandaag. Morgen is een nieuwe bladzijde, en je doet het beter dan je denkt. Slaap lekker, lieve mama 💛",
     "at": "2026-12-20T22:08:12.780Z"
-   },
-   {
-    "t": "⏳ Nieuw: tijd zonder internet en zonder reclame",
-    "b": "Bekijk 7 korte advertenties en krijg 15 minuten zonder internet en zonder reclame, of 14 voor 30 minuten 🎉 Handig in de auto, op reis of als de wifi wegvalt, zodat je kleintje rustig kan spelen. De knop staat op de startpagina naast \"Zonder reclame\" ⏳",
-    "at": "2026-12-20T20:56:46.464Z",
-    "r": "#/"
    }
   ]
  },
- "updated": "2026-12-23T08:24:57.678Z"
+ "updated": "2026-12-23T11:42:04.561Z"
 }
