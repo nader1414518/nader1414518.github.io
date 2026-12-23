@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "الليلة تقيلة شوية؟ إحنا معاكي يا ماما 🌙🤍",
+    "b": "لو طفلك مش راضي ينام وإنتي خلاص تعبتي، ده مش تقصير منك، دي ليلة صعبة وهتعدّي 🤍 لو حسيتي إنك محتاجة دقيقتين، حطيه في سريره في أمان، اشربي شوية مية وخدي نفس طويل، وارجعيله بحضنك الحلو 🌷 ولو الدموع نزلت عادي، حتى أقوى أم بتتعب. ربنا يهوّن عليكي ويرزقك نومة هادية إنتي وهو 🤲",
+    "at": "2026-12-23T01:33:39.141Z"
+   },
+   {
     "t": "قبل ما تنامي… افتكري لحظة حلوة يا ماما 🌙💛",
     "b": "اليوم كان طويل، بس أكيد كان فيه لحظة صغيرة حلوة: ضحكة من قلبه، إيد صغيرة مسكت صباعك، أو نظرة ليكي كإنك كل الدنيا 🤍 غمّضي عينك وافتكريها، وخليها آخر حاجة تنامي عليها. تعب النهارده هيعدّي، واللحظة دي هي اللي هتفضل 🌷 تصبحي على خير، ربنا يريّح قلبك وجسمك ويحفظ لك ولادك 🤲",
     "at": "2026-12-22T22:23:21.651Z"
@@ -45,15 +50,14 @@
     "t": "اليوم خلص على خير يا ماما 🌙🤍",
     "b": "سيبي الحاجات اللي ما خلصتش لبكرة.. المواعين والغسيل مش هيهربوا 🤍 المهم إن في طفل نايم دلوقتي مطمّن ودافي عشان إنتي كنتي جنبه طول اليوم. غمّضي عينيكي، خدي نفس عميق، وقولي الحمد لله على النهارده. بكرة صفحة جديدة، وإنتي أحسن مما تتخيلي. تصبحي على خير يا أحلى ماما 💛",
     "at": "2026-12-20T22:07:47.168Z"
-   },
-   {
-    "t": "⏳ جديد: وقت من غير نت ولا إعلانات",
-    "b": "اتفرجي على ٧ إعلانات قصيرة وخدي ربع ساعة كاملة من غير نت ولا إعلانات، أو ١٤ إعلان = نص ساعة 🎉 مفيد في العربية والسفر ولما النت يقطع، والبيبي يلعب براحته. هتلاقي الزرار في الرئيسية جنب «من غير إعلانات» ⏳",
-    "at": "2026-12-20T20:56:22.744Z",
-    "r": "#/"
    }
   ],
   "en": [
+   {
+    "t": "Is tonight a heavy one? We're with you, Mama 🌙🤍",
+    "b": "If your little one won't sleep and you have nothing left, you are not failing. It's a hard night, and it will pass 🤍 If you need two minutes, lay your baby safely in the crib, sip some water, take a long breath, then come back with your lovely hug 🌷 And if tears come, that's okay. Even the strongest moms get tired. May the night be gentle and bring you both a peaceful sleep 🤲",
+    "at": "2026-12-23T01:33:39.141Z"
+   },
    {
     "t": "Before you sleep, hold one sweet moment, Mama 🌙💛",
     "b": "It was a long day, but there was surely one small lovely moment: a belly laugh, a tiny hand holding your finger, a look as if you were the whole world 🤍 Close your eyes, remember it, and let it be the last thing you think of tonight. The tiredness will pass; that moment stays 🌷 Good night, and may your heart and body rest and your little ones stay safe 🤲",
@@ -98,12 +102,6 @@
     "t": "Today is done, and you did well, Mama 🌙🤍",
     "b": "Leave the unfinished things for tomorrow... the dishes and laundry aren't going anywhere 🤍 What matters is that a little one is sleeping safe and warm right now, because you were there all day. Close your eyes, take a deep breath, and be thankful for today. Tomorrow is a fresh page, and you're doing better than you think. Good night, wonderful Mama 💛",
     "at": "2026-12-20T22:07:51.830Z"
-   },
-   {
-    "t": "⏳ New: time with no internet or ads",
-    "b": "Watch 7 short ads and get a full 15 minutes with no internet and no ads, or 14 ads for 30 minutes 🎉 Perfect for car rides, trips, or when the Wi-Fi drops, so your little one can play in peace. Find the button on the home page next to \"No ads\" ⏳",
-    "at": "2026-12-20T20:56:26.184Z",
-    "r": "#/"
    }
   ],
   "tr": [
@@ -431,5 +429,5 @@
    }
   ]
  },
- "updated": "2026-12-22T22:53:17.679Z"
+ "updated": "2026-12-23T01:33:39.158Z"
 }
