@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "صباح الكلمة الحلوة يا ماما 🌷☀️",
+    "b": "كل يوم بتقولي لطفلك «شاطر» و«برافو عليك» على أصغر حاجة. النهارده قولي لنفسك واحدة زيها: «برافو عليا، أنا بعمل اللي أقدر عليه» 🤍 طفلك بيتعلم منك إزاي يحب نفسه، ولما يشوفك حنينة على نفسك هيكبر حنين على نفسه وعلى اللي حواليه 🌸 يومك جميل زيك، ربنا يملاه راحة وبركة ويفرّحك بولادك 🤲",
+    "at": "2026-12-23T08:24:57.662Z"
+   },
+   {
     "t": "الليلة تقيلة شوية؟ إحنا معاكي يا ماما 🌙🤍",
     "b": "لو طفلك مش راضي ينام وإنتي خلاص تعبتي، ده مش تقصير منك، دي ليلة صعبة وهتعدّي 🤍 لو حسيتي إنك محتاجة دقيقتين، حطيه في سريره في أمان، اشربي شوية مية وخدي نفس طويل، وارجعيله بحضنك الحلو 🌷 ولو الدموع نزلت عادي، حتى أقوى أم بتتعب. ربنا يهوّن عليكي ويرزقك نومة هادية إنتي وهو 🤲",
     "at": "2026-12-23T01:33:39.141Z"
@@ -45,14 +50,14 @@
     "t": "صباح القوة والحب يا ماما 🌺☀️",
     "b": "قومتي النهارده رغم السهر والتعب، وده لوحده إنجاز كبير 🌺 مش لازم اليوم يبقى كامل.. كفاية حضن ولقمة وضحكة. والمرة دي اشربي قهوتك وهي سخنة ☕ إحنا معاكي، وكل أم في بيبي منيو بتقولك: إنتي قدّها. ربنا يبارك في يومك ويحفظلك ولادك 🤍",
     "at": "2026-12-21T06:47:36.856Z"
-   },
-   {
-    "t": "اليوم خلص على خير يا ماما 🌙🤍",
-    "b": "سيبي الحاجات اللي ما خلصتش لبكرة.. المواعين والغسيل مش هيهربوا 🤍 المهم إن في طفل نايم دلوقتي مطمّن ودافي عشان إنتي كنتي جنبه طول اليوم. غمّضي عينيكي، خدي نفس عميق، وقولي الحمد لله على النهارده. بكرة صفحة جديدة، وإنتي أحسن مما تتخيلي. تصبحي على خير يا أحلى ماما 💛",
-    "at": "2026-12-20T22:07:47.168Z"
    }
   ],
   "en": [
+   {
+    "t": "Good morning, here's a kind word for you, Mama 🌷☀️",
+    "b": "Every day you tell your little one “well done” for the smallest things. Today, say one to yourself: “Well done, me. I'm doing what I can” 🤍 Your child learns self-love by watching you. When they see you being gentle with yourself, they grow up gentle with themselves and others 🌸 May your day be calm, blessed and full of joy with your little ones 🤲",
+    "at": "2026-12-23T08:24:57.662Z"
+   },
    {
     "t": "Is tonight a heavy one? We're with you, Mama 🌙🤍",
     "b": "If your little one won't sleep and you have nothing left, you are not failing. It's a hard night, and it will pass 🤍 If you need two minutes, lay your baby safely in the crib, sip some water, take a long breath, then come back with your lovely hug 🌷 And if tears come, that's okay. Even the strongest moms get tired. May the night be gentle and bring you both a peaceful sleep 🤲",
@@ -97,14 +102,14 @@
     "t": "Good morning, strong and loving Mama 🌺☀️",
     "b": "You got up today despite the late night and the tiredness, and that alone is a big win 🌺 The day doesn't have to be perfect... a hug, a bite and a laugh are enough. And this time, drink your coffee while it's still hot ☕ We're with you, and every mom in Baby Menu is telling you: you've got this. Wishing you a blessed day 🤍",
     "at": "2026-12-21T06:47:40.946Z"
-   },
-   {
-    "t": "Today is done, and you did well, Mama 🌙🤍",
-    "b": "Leave the unfinished things for tomorrow... the dishes and laundry aren't going anywhere 🤍 What matters is that a little one is sleeping safe and warm right now, because you were there all day. Close your eyes, take a deep breath, and be thankful for today. Tomorrow is a fresh page, and you're doing better than you think. Good night, wonderful Mama 💛",
-    "at": "2026-12-20T22:07:51.830Z"
    }
   ],
   "tr": [
+   {
+    "t": "Günaydın anne, bu güzel söz sana 🌷☀️",
+    "b": "Her gün yavruna en küçük şey için bile “aferin” diyorsun. Bugün bir tane de kendine söyle: “Aferin bana, elimden geleni yapıyorum” 🤍 Çocuğun kendini sevmeyi seni izleyerek öğrenir. Kendine şefkatli davrandığını gördükçe, kendine ve çevresine şefkatli büyür 🌸 Günün huzurlu, bereketli ve yavrularınla neşeli geçsin 🤲",
+    "at": "2026-12-23T08:24:57.662Z"
+   },
    {
     "t": "Uyumadan önce güzel bir anı hatırla anne 🌙💛",
     "b": "Uzun bir gündü ama mutlaka küçük, güzel bir an vardı: içten bir kahkaha, parmağını tutan minik bir el, sanki bütün dünya senmişsin gibi bir bakış 🤍 Gözlerini kapat, onu hatırla ve bu gece son düşündüğün o olsun. Yorgunluk geçer, o an kalır 🌷 İyi geceler; kalbin ve bedenin dinlensin, yavruların korunsun 🤲",
@@ -150,15 +155,14 @@
     "b": "7 kısa reklam izle, 15 dakika boyunca internetsiz ve reklamsız kullan; 14 reklam = 30 dakika 🎉 Araba yolculuğunda, seyahatte ya da internet kesildiğinde minik rahatça oynasın. Düğme ana sayfada \"Reklamsız\" düğmesinin yanında ⏳",
     "at": "2026-12-20T20:56:29.461Z",
     "r": "#/"
-   },
-   {
-    "t": "Sen bugün nasılsın, anneciğim? 🤍",
-    "b": "Hep bebeği soruyoruz: yedi mi? uyudu mu? Ama bugün seni merak ediyoruz 🤍 Sen yemek yedin mi? Su içtin mi? Biraz da olsa dinlenebildin mi? Bugün ağır geçtiyse hiç sorun değil... sevdiğin biriyle konuş ya da sadece kendine 5 sakin dakika ayır. Sen de onun kadar önemlisin 💛",
-    "at": "2026-12-20T19:41:46.768Z",
-    "r": "#/care/mom"
    }
   ],
   "de": [
+   {
+    "t": "Guten Morgen, ein liebes Wort für dich, Mama 🌷☀️",
+    "b": "Jeden Tag sagst du deinem Kind schon bei Kleinigkeiten „Gut gemacht“. Sag es heute auch einmal zu dir selbst: „Gut gemacht, ich tue, was ich kann“ 🤍 Dein Kind lernt von dir, sich selbst zu mögen. Wenn es sieht, wie liebevoll du mit dir umgehst, wird es auch mit sich und anderen liebevoll sein 🌸 Hab einen ruhigen, schönen Tag voller Freude mit deinen Kleinen 🤲",
+    "at": "2026-12-23T08:24:57.662Z"
+   },
    {
     "t": "Vor dem Schlafen: ein schöner Moment, Mama 🌙💛",
     "b": "Es war ein langer Tag, aber sicher gab es einen kleinen schönen Moment: ein herzhaftes Lachen, eine winzige Hand um deinen Finger, ein Blick, als wärst du die ganze Welt 🤍 Schließ die Augen, denk daran und lass es das Letzte sein, woran du heute denkst. Die Müdigkeit vergeht, dieser Moment bleibt 🌷 Gute Nacht, mögen Herz und Körper ruhen und deine Kinder behütet sein 🤲",
@@ -204,15 +208,14 @@
     "b": "Schau 7 kurze Werbespots und nutze die App 15 Minuten ohne Internet und ohne Werbung, oder 14 Spots für 30 Minuten 🎉 Ideal für Autofahrten, Reisen oder wenn das WLAN weg ist, damit dein Kleines in Ruhe spielen kann. Den Button findest du auf der Startseite neben \"Ohne Werbung\" ⏳",
     "at": "2026-12-20T20:56:32.812Z",
     "r": "#/"
-   },
-   {
-    "t": "Wie geht es DIR heute, Mama? 🤍",
-    "b": "Wir fragen immer nach dem Baby: Hat es gegessen? Hat es geschlafen? Heute wollen wir nach dir fragen 🤍 Hast du gegessen? Wasser getrunken? Dich ein bisschen ausgeruht? Wenn der Tag schwer war, ist das völlig okay... sprich mit jemandem, den du liebst, oder nimm dir 5 ruhige Minuten nur für dich. Du bist genauso wichtig 💛",
-    "at": "2026-12-20T19:41:50.459Z",
-    "r": "#/care/mom"
    }
   ],
   "fr": [
+   {
+    "t": "Bonjour maman, un mot doux pour toi 🌷☀️",
+    "b": "Chaque jour, tu dis « bravo » à ton enfant pour la moindre petite chose. Aujourd'hui, dis-le aussi à toi-même : « Bravo à moi, je fais ce que je peux » 🤍 Ton enfant apprend à s'aimer en te regardant. En te voyant douce avec toi-même, il grandira doux avec lui-même et avec les autres 🌸 Que ta journée soit calme, belle et pleine de joie avec tes petits 🤲",
+    "at": "2026-12-23T08:24:57.662Z"
+   },
    {
     "t": "Avant de dormir, garde un joli moment, maman 🌙💛",
     "b": "La journée a été longue, mais il y a sûrement eu un petit moment tout doux : un grand éclat de rire, une petite main autour de ton doigt, un regard comme si tu étais le monde entier 🤍 Ferme les yeux, repense à ce moment et laisse-le être ta dernière pensée ce soir. La fatigue passera, ce moment restera 🌷 Bonne nuit, que ton cœur et ton corps se reposent et que tes enfants soient protégés 🤲",
@@ -258,15 +261,14 @@
     "b": "Regarde 7 courtes pubs et profite de 15 minutes sans internet et sans pub, ou 14 pubs pour 30 minutes 🎉 Parfait en voiture, en voyage ou quand le Wi-Fi coupe : ton petit joue tranquille. Le bouton est sur l'accueil, à côté de « Sans pub » ⏳",
     "at": "2026-12-20T20:56:36.284Z",
     "r": "#/"
-   },
-   {
-    "t": "Et toi, comment vas-tu aujourd'hui, maman ? 🤍",
-    "b": "On demande toujours des nouvelles du bébé : il a mangé ? il a dormi ? Mais aujourd'hui, c'est de toi qu'on veut des nouvelles 🤍 Tu as mangé ? Bu un peu d'eau ? Pu te reposer, même un peu ? Si la journée a été lourde, c'est tout à fait normal... parle à quelqu'un que tu aimes, ou prends 5 minutes de calme rien que pour toi. Tu comptes tout autant 💛",
-    "at": "2026-12-20T19:41:54.276Z",
-    "r": "#/care/mom"
    }
   ],
   "pt": [
+   {
+    "t": "Bom dia, mamãe, uma palavra de carinho para você 🌷☀️",
+    "b": "Todo dia você diz “muito bem” ao seu filho até pelas menores coisas. Hoje, diga isso a você também: “Muito bem, estou fazendo o que posso” 🤍 Seu filho aprende a gostar de si mesmo olhando para você. Ao ver você sendo gentil consigo mesma, ele cresce gentil com ele e com os outros 🌸 Que seu dia seja calmo, abençoado e cheio de alegria com seus pequenos 🤲",
+    "at": "2026-12-23T08:24:57.662Z"
+   },
    {
     "t": "Antes de dormir, guarde um momento doce, mamãe 🌙💛",
     "b": "O dia foi longo, mas com certeza teve um momentinho lindo: uma gargalhada gostosa, uma mãozinha segurando seu dedo, um olhar como se você fosse o mundo inteiro 🤍 Feche os olhos, lembre dele e deixe que seja o último pensamento da noite. O cansaço passa, esse momento fica 🌷 Boa noite, que seu coração e seu corpo descansem e seus filhos fiquem protegidos 🤲",
@@ -312,15 +314,14 @@
     "b": "Assista 7 anúncios curtinhos e ganhe 15 minutos sem internet e sem anúncios, ou 14 anúncios para 30 minutos 🎉 Ótimo no carro, em viagens ou quando a internet cai, pro seu pequeno brincar em paz. O botão fica na tela inicial, ao lado de \"Sem anúncios\" ⏳",
     "at": "2026-12-20T20:56:39.699Z",
     "r": "#/"
-   },
-   {
-    "t": "E você, como está hoje, mamãe? 🤍",
-    "b": "A gente sempre pergunta do bebê: comeu? dormiu? Mas hoje queremos saber de você 🤍 Você comeu? Bebeu água? Descansou, nem que um pouquinho? Se o dia foi pesado, tudo bem... converse com alguém que você ama, ou tire 5 minutos tranquilos só pra você. Você importa tanto quanto ele 💛",
-    "at": "2026-12-20T19:41:58.417Z",
-    "r": "#/care/mom"
    }
   ],
   "zh": [
+   {
+    "t": "早安妈妈，送你一句温柔的话 🌷☀️",
+    "b": "每天，哪怕是很小的事，你都会对孩子说“真棒”。今天也对自己说一句吧：“我也很棒，我已经尽力了” 🤍 孩子是看着你学会爱自己的。看到你温柔地对待自己，他长大后也会温柔地对待自己和身边的人 🌸 愿你今天平静顺心，和孩子们一起充满欢乐 🤲",
+    "at": "2026-12-23T08:24:57.662Z"
+   },
    {
     "t": "睡前想一个甜蜜瞬间吧，妈妈 🌙💛",
     "b": "今天很漫长，但一定有一个小小的美好瞬间：他开怀大笑、小手握住你的手指，或者看着你，仿佛你就是他的全世界 🤍 闭上眼睛想一想，让它成为今晚入睡前最后的念头。疲惫会过去，这个瞬间会留下 🌷 晚安，愿你身心都得到休息，愿孩子们平安 🤲",
@@ -366,15 +367,14 @@
     "b": "看7个短广告，就能享受15分钟无需网络、没有广告；看14个 = 30分钟 🎉 坐车、旅行或断网时都很方便，宝宝可以安心玩。按钮在首页“无广告”旁边 ⏳",
     "at": "2026-12-20T20:56:43.080Z",
     "r": "#/"
-   },
-   {
-    "t": "妈妈，你今天还好吗？🤍",
-    "b": "我们总是问宝宝：吃了吗？睡了吗？但今天我们想问问你 🤍 你吃饭了吗？喝水了吗？哪怕休息了一小会儿吗？如果今天很累，完全没关系……和你爱的人聊聊，或者留给自己安静的5分钟。你和宝宝一样重要 💛",
-    "at": "2026-12-20T19:42:02.258Z",
-    "r": "#/care/mom"
    }
   ],
   "nl": [
+   {
+    "t": "Goedemorgen mama, een lief woord voor jou 🌷☀️",
+    "b": "Elke dag zeg je ‘goed zo’ tegen je kindje, zelfs voor het kleinste. Zeg het vandaag ook eens tegen jezelf: ‘Goed zo, ik doe wat ik kan’ 🤍 Je kind leert van jou om van zichzelf te houden. Als het ziet hoe lief je voor jezelf bent, wordt het ook lief voor zichzelf en voor anderen 🌸 Een rustige, mooie dag vol vreugde met je kleintjes 🤲",
+    "at": "2026-12-23T08:24:57.662Z"
+   },
    {
     "t": "Voor het slapen: bewaar één lief moment, mama 🌙💛",
     "b": "Het was een lange dag, maar er was vast een klein mooi moment: een schaterlach, een klein handje om je vinger, een blik alsof jij de hele wereld bent 🤍 Doe je ogen dicht, denk eraan en laat het je laatste gedachte van vanavond zijn. De moeheid gaat voorbij, dat moment blijft 🌷 Welterusten, dat je hart en lichaam mogen rusten en je kindjes veilig zijn 🤲",
@@ -420,14 +420,8 @@
     "b": "Bekijk 7 korte advertenties en krijg 15 minuten zonder internet en zonder reclame, of 14 voor 30 minuten 🎉 Handig in de auto, op reis of als de wifi wegvalt, zodat je kleintje rustig kan spelen. De knop staat op de startpagina naast \"Zonder reclame\" ⏳",
     "at": "2026-12-20T20:56:46.464Z",
     "r": "#/"
-   },
-   {
-    "t": "Hoe gaat het met JOU vandaag, mama? 🤍",
-    "b": "We vragen altijd naar de baby: heeft hij gegeten? geslapen? Maar vandaag willen we weten hoe het met jou gaat 🤍 Heb jij gegeten? Water gedronken? Even uitgerust, al is het maar kort? Was het een zware dag, dan is dat helemaal oké... praat met iemand van wie je houdt, of neem 5 rustige minuten voor jezelf. Jij bent net zo belangrijk 💛",
-    "at": "2026-12-20T19:42:06.048Z",
-    "r": "#/care/mom"
    }
   ]
  },
- "updated": "2026-12-23T01:33:39.158Z"
+ "updated": "2026-12-23T08:24:57.678Z"
 }
