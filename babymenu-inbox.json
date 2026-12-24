@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "شبابيك كتير منوّرة زيك دلوقتي يا ماما 🌃🤍",
+    "b": "البيت هادي والدنيا نايمة، وإنتي لسه صاحية… بس إنتي مش لوحدك 🤍 في اللحظة دي أمهات كتير زيك: واحدة بترضّع، وواحدة بتهدهد، وواحدة قاعدة تاخد نفسها بعد يوم طويل. كلكم بتعملوا نفس الحاجة العظيمة في هدوء 🌷 سيبي الباقي لبكرة، وغمّضي عينيكي أول ما تقدري. ربنا يطمّن قلبك ويرزقك نومة هادية إنتي وطفلك 🤲",
+    "at": "2026-12-24T23:03:18.890Z"
+   },
+   {
     "t": "فضّي دماغك على ورقة قبل النوم يا ماما 📝🌙",
     "b": "جسمك على السرير بس دماغك لسه شغالة: هنطبخ إيه؟ الهدوم؟ ناقص إيه في البيت؟ 🤍 اكتبي اللي شاغلك على ورقة صغيرة وسيبيها برّه الأوضة. الورقة هتفتكر مكانك، وإنتي مش مطلوب منك تشيلي كل حاجة في دماغك طول الليل 🌙 ربنا يريّح بالك ويرزقك نومة هادية 🤲",
     "at": "2026-12-23T20:22:00.034Z"
@@ -45,14 +50,14 @@
     "t": "صباح الشمس الحلوة يا ماما ☀️🌼",
     "b": "النهارده خدي طفلك ودوّروا على شوية شمس، في البلكونة أو جنب الشباك عشر دقايق بس ☀️ الشمس الهادية الصبح حلوة ليه وليكي، وبتغيّر المود كله. واختاري حاجة صغيرة ليكي إنتي النهارده: أغنية بتحبيها وإنتي بتطبخي، أو مكالمة لحد بيفرّحك. إنتي تستاهلي يوم حلو 🤍 ربنا يجعله يوم هادي ومليان خير ليكي ولولادك 🌷",
     "at": "2026-12-22T05:41:17.367Z"
-   },
-   {
-    "t": "حارسة أحلامه يا ماما 🌙🤍",
-    "b": "البيت كله نايم، وإنتي لوحدك صاحية عشانه.. بتهزّيه، بترضّعيه، وبتبصّي عليه تطمني إنه بيتنفس كويس 🤍 الساعات دي محدش بيشوفها، بس هي السبب إنه نايم في أمان. أول ما يغمّض، سيبي الموبايل وغمّضي إنتي كمان. ربنا يقوّيكي ويريّح قلبك ويبارك لك فيه 🌙",
-    "at": "2026-12-22T01:35:46.854Z"
    }
   ],
   "en": [
+   {
+    "t": "So many windows are glowing with yours, Mama 🌃🤍",
+    "b": "The house is quiet, the world is asleep, and you are still up... but you are not alone 🤍 Right now many moms are awake like you: one is feeding, one is rocking, one is catching her breath after a long day. You are all doing the same great thing, quietly 🌷 Leave the rest for tomorrow and close your eyes as soon as you can. We wish you and your little one a calm, sweet sleep 🤲",
+    "at": "2026-12-24T23:03:18.890Z"
+   },
    {
     "t": "Let a piece of paper remember for you, mama 📝🌙",
     "b": "Your body is in bed but your mind is still busy: meals, laundry, what's running out? 🤍 Jot it all down on a small piece of paper and leave it outside the bedroom. The paper will remember, so you don't have to carry it all night 🌙 May your mind be at ease and your sleep be gentle 🤲",
@@ -97,11 +102,6 @@
     "t": "Good sunny morning, Mama ☀️🌼",
     "b": "Today, take your little one and find a bit of sunshine, on the balcony or by the window, just ten minutes ☀️ Gentle morning sun is lovely for both of you and lifts the whole mood. And pick one small thing just for you today: a song you love while you cook, or a call to someone who makes you smile. You deserve a lovely day 🤍 Wishing you a calm day full of good things 🌷",
     "at": "2026-12-22T05:41:21.770Z"
-   },
-   {
-    "t": "Guardian of their dreams, Mama 🌙🤍",
-    "b": "The whole house is asleep, and you're the only one awake for them... rocking, feeding, checking they're breathing fine 🤍 Nobody sees these hours, but they're the reason your little one sleeps safe. As soon as they close their eyes, put the phone down and close yours too. Sending you strength and a calm heart 🌙",
-    "at": "2026-12-22T01:35:51.802Z"
    }
   ],
   "tr": [
@@ -417,5 +417,5 @@
    }
   ]
  },
- "updated": "2026-12-23T20:22:00.034Z"
+ "updated": "2026-12-24T23:03:18.908Z"
 }
