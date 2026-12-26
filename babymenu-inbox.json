@@ -2,6 +2,12 @@
  "msgs": {
   "ar": [
    {
+    "t": "هديتك مستنياكي يا ماما 🎁❤️",
+    "b": "٣ أيام بريميوم مجانًا، ومن غير ما تدفعي أي حاجة ❤️\nمن غير إعلانات، والتطبيق يشتغل من غير نت، وألعاب بوبو وحكايات قبل النوم كلها مفتوحة لطفلك 🧸🌙\nلو لسه ماجربتيهاش، افتحي التطبيق ودوسي على زرار بريميوم 👑 فوق في الرئيسية، وبعدها «جرّبيه ٣ أيام مجانًا». جربيها النهارده وافرحوا بيها سوا ❤️",
+    "at": "2026-12-26T18:14:25.756Z",
+    "r": "#/"
+   },
+   {
     "t": "اتعشّيتي واقفة برضه النهارده؟ 🍽️🤍",
     "b": "لقمة وإنتي بتجري وراه، ولقمة من اللي سابه في طبقه، وتقولي «أنا أكلت» 😄 الليلة دي يا ماما حطي لنفسك طبق لوحدك، واقعدي وكُليه على مهلك. إنتي كمان تستاهلي حد ياخد باله منك 🤍 ربنا يديكي الصحة ويباركلك في لمّتكم.",
     "at": "2026-12-26T16:33:29.327Z"
@@ -46,14 +52,15 @@
     "t": "شبابيك كتير منوّرة زيك دلوقتي يا ماما 🌃🤍",
     "b": "البيت هادي والدنيا نايمة، وإنتي لسه صاحية… بس إنتي مش لوحدك 🤍 في اللحظة دي أمهات كتير زيك: واحدة بترضّع، وواحدة بتهدهد، وواحدة قاعدة تاخد نفسها بعد يوم طويل. كلكم بتعملوا نفس الحاجة العظيمة في هدوء 🌷 سيبي الباقي لبكرة، وغمّضي عينيكي أول ما تقدري. ربنا يطمّن قلبك ويرزقك نومة هادية إنتي وطفلك 🤲",
     "at": "2026-12-24T23:03:18.890Z"
-   },
-   {
-    "t": "فضّي دماغك على ورقة قبل النوم يا ماما 📝🌙",
-    "b": "جسمك على السرير بس دماغك لسه شغالة: هنطبخ إيه؟ الهدوم؟ ناقص إيه في البيت؟ 🤍 اكتبي اللي شاغلك على ورقة صغيرة وسيبيها برّه الأوضة. الورقة هتفتكر مكانك، وإنتي مش مطلوب منك تشيلي كل حاجة في دماغك طول الليل 🌙 ربنا يريّح بالك ويرزقك نومة هادية 🤲",
-    "at": "2026-12-23T20:22:00.034Z"
    }
   ],
   "en": [
+   {
+    "t": "Your gift is waiting, Mama 🎁❤️",
+    "b": "3 days of Premium for free, with nothing to pay ❤️\nNo ads, the app works offline, and all of Bobo’s games and bedtime stories are open for your little one 🧸🌙\nIf you haven’t tried it yet, open the app, tap the Premium button 👑 at the top of the home page, then “Try it free for 3 days”. Enjoy it together today ❤️",
+    "at": "2026-12-26T18:14:25.756Z",
+    "r": "#/"
+   },
    {
     "t": "Did you eat dinner standing up again? 🍽️🤍",
     "b": "One bite while running after your little one, one bite from the leftovers, and you call it a meal 😄 Tonight, Mama, make a plate just for you, sit down and take your time. You deserve care too 🤍 Wishing you a calm and cozy evening.",
@@ -99,14 +106,15 @@
     "t": "So many windows are glowing with yours, Mama 🌃🤍",
     "b": "The house is quiet, the world is asleep, and you are still up... but you are not alone 🤍 Right now many moms are awake like you: one is feeding, one is rocking, one is catching her breath after a long day. You are all doing the same great thing, quietly 🌷 Leave the rest for tomorrow and close your eyes as soon as you can. We wish you and your little one a calm, sweet sleep 🤲",
     "at": "2026-12-24T23:03:18.890Z"
-   },
-   {
-    "t": "Let a piece of paper remember for you, mama 📝🌙",
-    "b": "Your body is in bed but your mind is still busy: meals, laundry, what's running out? 🤍 Jot it all down on a small piece of paper and leave it outside the bedroom. The paper will remember, so you don't have to carry it all night 🌙 May your mind be at ease and your sleep be gentle 🤲",
-    "at": "2026-12-23T20:22:00.034Z"
    }
   ],
   "tr": [
+   {
+    "t": "Hediyen seni bekliyor anneciğim 🎁❤️",
+    "b": "3 gün Premium ücretsiz, hiçbir ödeme yok ❤️\nReklamsız, internetsiz de çalışıyor, Bobo’nun tüm oyunları ve uyku masalları minik yavruna açık 🧸🌙\nHenüz denemediysen uygulamayı aç, ana sayfanın üstündeki Premium düğmesine 👑, sonra “3 gün ücretsiz dene”ye dokun. Bugün birlikte keyfini çıkarın ❤️",
+    "at": "2026-12-26T18:14:25.756Z",
+    "r": "#/"
+   },
    {
     "t": "Bugün de ayakta mı yedin? 🍽️🤍",
     "b": "Peşinden koşarken bir lokma, tabağında kalandan bir lokma, sonra da “ben yedim” 😄 Bu akşam kendine ayrı bir tabak hazırla anneciğim, otur ve acele etmeden ye. Sen de ilgiyi hak ediyorsun 🤍 Huzurlu bir akşam dileriz.",
@@ -152,14 +160,15 @@
     "t": "Aklındakileri bir kâğıda bırak anneciğim 📝🌙",
     "b": "Bedenin yatakta ama aklın hâlâ meşgul: yemek, çamaşır, evde ne eksik? 🤍 Hepsini küçük bir kâğıda yaz ve odanın dışında bırak. Kâğıt senin yerine hatırlar, bütün gece aklında taşıman gerekmez 🌙 Allah gönlüne ferahlık, sana huzurlu bir uyku versin 🤲",
     "at": "2026-12-23T20:22:00.034Z"
-   },
-   {
-    "t": "Kimsenin görmediği her şey için teşekkürler anne 🌷🤍",
-    "b": "Soğuyan çayın, onun için bıraktığın lokma, bugün onuncu kez ayağa kalkışın… Belki kimse teşekkür etmedi, biz edelim: teşekkürler anne 🤍 Emeğin çocuğunun gülüşünde görünüyor. Şimdi kendine iki dakika ayır, bunu hak ediyorsun 🌷",
-    "at": "2026-12-23T16:00:08.430Z"
    }
   ],
   "de": [
+   {
+    "t": "Dein Geschenk wartet, Mama 🎁❤️",
+    "b": "3 Tage Premium kostenlos, du bezahlst nichts ❤️\nKeine Werbung, die App läuft auch offline, und alle Bobo-Spiele und Gutenachtgeschichten sind für dein Kind offen 🧸🌙\nNoch nicht ausprobiert? Öffne die App, tippe oben auf der Startseite auf den Premium-Knopf 👑 und dann auf „3 Tage kostenlos testen“. Viel Freude euch beiden ❤️",
+    "at": "2026-12-26T18:14:25.756Z",
+    "r": "#/"
+   },
    {
     "t": "Heute wieder im Stehen gegessen? 🍽️🤍",
     "b": "Ein Bissen beim Hinterherlaufen, ein Bissen vom Rest auf dem kleinen Teller, und das war dann dein Essen 😄 Mach dir heute Abend einen eigenen Teller, Mama, setz dich hin und lass dir Zeit. Auch du verdienst Fürsorge 🤍 Hab einen ruhigen Abend.",
@@ -205,14 +214,15 @@
     "t": "Lass heute Nacht einen Zettel für dich denken, Mama 📝🌙",
     "b": "Du liegst im Bett, aber der Kopf arbeitet weiter: Essen, Wäsche, was fehlt noch? 🤍 Schreib alles auf einen kleinen Zettel und lass ihn vor der Schlafzimmertür. Der Zettel merkt es sich, du musst es nicht die ganze Nacht tragen 🌙 Mögen deine Gedanken zur Ruhe kommen und dein Schlaf sanft sein 🤲",
     "at": "2026-12-23T20:22:00.034Z"
-   },
-   {
-    "t": "Danke für alles, was niemand gesehen hat, Mama 🌷🤍",
-    "b": "Der kalt gewordene Tee, der Bissen, den du deinem Kind gelassen hast, das zehnte Mal Aufstehen heute… Vielleicht hat niemand Danke gesagt, also sagen wir es: Danke, Mama 🤍 Deine Mühe sieht man im Lächeln deines Kindes. Nimm dir jetzt zwei Minuten für dich 🌷",
-    "at": "2026-12-23T16:00:08.430Z"
    }
   ],
   "fr": [
+   {
+    "t": "Ton cadeau t’attend, maman 🎁❤️",
+    "b": "3 jours de Premium gratuits, sans rien payer ❤️\nPas de pub, l’appli marche hors ligne, et tous les jeux de Bobo et les histoires du soir sont ouverts pour ton enfant 🧸🌙\nPas encore essayé ? Ouvre l’appli, touche le bouton Premium 👑 en haut de l’accueil, puis « Essai gratuit de 3 jours ». Profitez-en ensemble dès aujourd’hui ❤️",
+    "at": "2026-12-26T18:14:25.756Z",
+    "r": "#/"
+   },
    {
     "t": "Encore un dîner debout aujourd’hui ? 🍽️🤍",
     "b": "Une bouchée en courant derrière votre petit, une autre dans son assiette, et voilà votre repas 😄 Ce soir, maman, préparez une assiette rien que pour vous, asseyez-vous et prenez votre temps. Vous aussi méritez qu’on prenne soin de vous 🤍 Douce soirée à vous.",
@@ -258,14 +268,15 @@
     "t": "Confie tes pensées à un bout de papier, maman 📝🌙",
     "b": "Ton corps est au lit, mais ta tête travaille encore : les repas, le linge, ce qui manque ? 🤍 Note tout sur un petit papier et laisse-le hors de la chambre. Il s'en souviendra pour toi, tu n'as pas à tout porter toute la nuit 🌙 Que ton esprit s'apaise et que ta nuit soit douce 🤲",
     "at": "2026-12-23T20:22:00.034Z"
-   },
-   {
-    "t": "Merci pour tout ce que personne n'a vu, maman 🌷🤍",
-    "b": "La boisson devenue froide, la bouchée laissée pour ton enfant, la dixième fois où tu t'es levée aujourd'hui… Personne ne t'a peut-être dit merci, alors nous le disons : merci, maman 🤍 Tes efforts se voient dans son sourire. Prends deux minutes pour toi, tu les mérites 🌷",
-    "at": "2026-12-23T16:00:08.430Z"
    }
   ],
   "pt": [
+   {
+    "t": "Seu presente está esperando, mamãe 🎁❤️",
+    "b": "3 dias de Premium grátis, sem pagar nada ❤️\nSem anúncios, o app funciona sem internet, e todos os jogos do Bobo e as histórias de dormir ficam abertos para o seu filho 🧸🌙\nAinda não testou? Abra o app, toque no botão Premium 👑 no alto da tela inicial e depois em “Teste grátis por 3 dias”. Aproveitem juntos hoje ❤️",
+    "at": "2026-12-26T18:14:25.756Z",
+    "r": "#/"
+   },
    {
     "t": "Jantou em pé de novo hoje? 🍽️🤍",
     "b": "Uma garfada correndo atrás do pequeno, outra do que sobrou no pratinho, e pronto, foi essa a refeição 😄 Hoje à noite, mamãe, faça um prato só para você, sente e coma com calma. Você também merece cuidado 🤍 Que a sua noite seja tranquila.",
@@ -311,14 +322,15 @@
     "t": "Deixa o papel lembrar por ti, mamã 📝🌙",
     "b": "O corpo já está na cama, mas a cabeça continua: as refeições, a roupa, o que falta em casa? 🤍 Escreve tudo num papelinho e deixa-o fora do quarto. O papel lembra-se por ti, não precisas de carregar tudo a noite inteira 🌙 Que a tua mente descanse e o teu sono seja tranquilo 🤲",
     "at": "2026-12-23T20:22:00.034Z"
-   },
-   {
-    "t": "Obrigada por tudo o que ninguém viu, mamãe 🌷🤍",
-    "b": "A bebida que esfriou, o pedacinho que você deixou para o seu filho, a décima vez que se levantou hoje… Talvez ninguém tenha agradecido, então nós agradecemos: obrigada, mamãe 🤍 Seu esforço aparece no sorriso dele. Tire dois minutos para você agora, você merece 🌷",
-    "at": "2026-12-23T16:00:08.430Z"
    }
   ],
   "zh": [
+   {
+    "t": "妈妈，你的礼物在等你 🎁❤️",
+    "b": "免费体验 3 天高级版，无需付款 ❤️\n没有广告，没网也能用，Bobo 的所有游戏和睡前故事都为宝宝开放 🧸🌙\n还没试过的话，打开应用，点首页顶部带皇冠 👑 的 Premium 按钮，再点“免费试用 3 天”。今天就和宝宝一起玩吧 ❤️",
+    "at": "2026-12-26T18:14:25.756Z",
+    "r": "#/"
+   },
    {
     "t": "今天又是站着吃的晚饭吗？🍽️🤍",
     "b": "追着宝宝跑时吃一口，再吃一口宝宝剩下的，就算吃过饭了 😄 妈妈，今晚给自己单独盛一盘，坐下来慢慢吃。您也值得被好好照顾 🤍 愿您有一个安静温暖的夜晚。",
@@ -364,14 +376,15 @@
     "t": "妈妈，睡前把心事交给一张纸吧 📝🌙",
     "b": "人已经躺下了，脑子却还在转：明天吃什么？衣服洗了吗？家里还缺什么？🤍 把这些都写在一张小纸条上，放在卧室外面。纸条会替你记住，你不用整晚都装在心里 🌙 愿你心里轻松，今晚睡得安稳 🤲",
     "at": "2026-12-23T20:22:00.034Z"
-   },
-   {
-    "t": "妈妈，谢谢你做的那些没人看见的事 🌷🤍",
-    "b": "那杯放凉了的水，那口留给孩子的饭，今天第十次起身……也许没有人对你说谢谢，那就让我们来说：谢谢你，妈妈 🤍 你的付出，都写在孩子的笑容里。现在给自己两分钟吧，你值得 🌷",
-    "at": "2026-12-23T16:00:08.430Z"
    }
   ],
   "nl": [
+   {
+    "t": "Je cadeau ligt klaar, mama 🎁❤️",
+    "b": "3 dagen gratis Premium, je betaalt niets ❤️\nGeen reclame, de app werkt ook offline, en alle spelletjes van Bobo en de slaapverhaaltjes zijn open voor je kindje 🧸🌙\nNog niet geprobeerd? Open de app, tik op de Premium-knop 👑 bovenaan de startpagina en dan op “3 dagen gratis proberen”. Geniet er vandaag samen van ❤️",
+    "at": "2026-12-26T18:14:25.756Z",
+    "r": "#/"
+   },
    {
     "t": "Vandaag weer staand gegeten? 🍽️🤍",
     "b": "Een hap terwijl je achter je kleintje aan rent, een hap van wat er overbleef, en dat was dan je maaltijd 😄 Maak vanavond een bord alleen voor jou, mama, ga zitten en neem de tijd. Jij verdient ook zorg 🤍 Een rustige avond gewenst.",
@@ -417,13 +430,8 @@
     "t": "Laat een briefje het voor je onthouden, mama 📝🌙",
     "b": "Je ligt in bed, maar je hoofd draait nog door: het eten, de was, wat is er bijna op? 🤍 Schrijf het op een klein briefje en leg het buiten de slaapkamer. Het briefje onthoudt het, jij hoeft het niet de hele nacht te dragen 🌙 Ik wens je rust in je hoofd en een zachte nacht 🤲",
     "at": "2026-12-23T20:22:00.034Z"
-   },
-   {
-    "t": "Bedankt voor alles wat niemand zag, mama 🌷🤍",
-    "b": "De thee die koud werd, het hapje dat je voor je kindje liet liggen, de tiende keer dat je vandaag opstond… Misschien zei niemand dankjewel, dus zeggen wij het: dankjewel, mama 🤍 Je ziet jouw inzet terug in de lach van je kindje. Neem nu twee minuten voor jezelf 🌷",
-    "at": "2026-12-23T16:00:08.430Z"
    }
   ]
  },
- "updated": "2026-12-26T16:33:29.327Z"
+ "updated": "2026-12-26T18:14:25.756Z"
 }
