@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "اتعشّيتي واقفة برضه النهارده؟ 🍽️🤍",
+    "b": "لقمة وإنتي بتجري وراه، ولقمة من اللي سابه في طبقه، وتقولي «أنا أكلت» 😄 الليلة دي يا ماما حطي لنفسك طبق لوحدك، واقعدي وكُليه على مهلك. إنتي كمان تستاهلي حد ياخد باله منك 🤍 ربنا يديكي الصحة ويباركلك في لمّتكم.",
+    "at": "2026-12-26T16:33:29.327Z"
+   },
+   {
     "t": "دخلتي الأوضة ونسيتي كنتي جاية ليه؟ 😅🤍",
     "b": "بتدوّري على الموبايل وهو في إيدك، وتفتحي التلاجة وتقفي تبصي فيها 😄 ده مش تقصير يا ماما، ده عقل شايل مواعيد وأكل ونوم وحضن لحد صغير طول اليوم. اقعدي دقيقتين من غير ما تفتكري حاجة، واللي نسيتيه هيرجع لوحده. ربنا يريّح بالك ويملا يومك هدوء 🤲",
     "at": "2026-12-26T12:38:56.115Z"
@@ -46,14 +51,14 @@
     "t": "فضّي دماغك على ورقة قبل النوم يا ماما 📝🌙",
     "b": "جسمك على السرير بس دماغك لسه شغالة: هنطبخ إيه؟ الهدوم؟ ناقص إيه في البيت؟ 🤍 اكتبي اللي شاغلك على ورقة صغيرة وسيبيها برّه الأوضة. الورقة هتفتكر مكانك، وإنتي مش مطلوب منك تشيلي كل حاجة في دماغك طول الليل 🌙 ربنا يريّح بالك ويرزقك نومة هادية 🤲",
     "at": "2026-12-23T20:22:00.034Z"
-   },
-   {
-    "t": "شكرًا على الحاجات اللي محدش شافها يا ماما 🌷🤍",
-    "b": "الكوباية اللي بردت قبل ما تشربيها، واللقمة اللي سبتيها عشانه، والمرة العاشرة اللي قمتي فيها النهارده… يمكن محدش قالك شكرًا، فإحنا بنقولهالك: شكرًا يا ماما 🤍 تعبك باين في ضحكة طفلك. خدي دقيقتين ليكي دلوقتي، تستاهليهم 🌷",
-    "at": "2026-12-23T16:00:08.430Z"
    }
   ],
   "en": [
+   {
+    "t": "Did you eat dinner standing up again? 🍽️🤍",
+    "b": "One bite while running after your little one, one bite from the leftovers, and you call it a meal 😄 Tonight, Mama, make a plate just for you, sit down and take your time. You deserve care too 🤍 Wishing you a calm and cozy evening.",
+    "at": "2026-12-26T16:33:29.327Z"
+   },
    {
     "t": "Walked into a room and forgot why? 😅🤍",
     "b": "You look for your phone while it is in your hand, and stand at the open fridge wondering 😄 You are not failing, mama. Your mind carries meals, naps and hugs for someone little all day long. Sit for two minutes and remember nothing at all; what you forgot will come back. Wishing you a light and quiet mind 💛",
@@ -99,14 +104,14 @@
     "t": "Let a piece of paper remember for you, mama 📝🌙",
     "b": "Your body is in bed but your mind is still busy: meals, laundry, what's running out? 🤍 Jot it all down on a small piece of paper and leave it outside the bedroom. The paper will remember, so you don't have to carry it all night 🌙 May your mind be at ease and your sleep be gentle 🤲",
     "at": "2026-12-23T20:22:00.034Z"
-   },
-   {
-    "t": "Thank you for everything no one saw, mama 🌷🤍",
-    "b": "The drink that went cold, the bite you left for your little one, the tenth time you got up today… Maybe no one said thank you, so we will: thank you, mama 🤍 Your effort shows in your child's smile. Take two minutes for yourself now, you deserve them 🌷",
-    "at": "2026-12-23T16:00:08.430Z"
    }
   ],
   "tr": [
+   {
+    "t": "Bugün de ayakta mı yedin? 🍽️🤍",
+    "b": "Peşinden koşarken bir lokma, tabağında kalandan bir lokma, sonra da “ben yedim” 😄 Bu akşam kendine ayrı bir tabak hazırla anneciğim, otur ve acele etmeden ye. Sen de ilgiyi hak ediyorsun 🤍 Huzurlu bir akşam dileriz.",
+    "at": "2026-12-26T16:33:29.327Z"
+   },
    {
     "t": "Odaya girip neden geldiğini unuttun mu? 😅🤍",
     "b": "Telefonun elindeyken onu arıyorsun, buzdolabını açıp öylece bakıyorsun 😄 Bu bir eksiklik değil anneciğim; aklın bütün gün minik birinin yemeğini, uykusunu ve sarılmalarını taşıyor. İki dakika otur, hiçbir şey hatırlamaya çalışma; unuttuğun kendiliğinden gelir. Gönlün ferah, günün sakin olsun 💛",
@@ -152,14 +157,14 @@
     "t": "Kimsenin görmediği her şey için teşekkürler anne 🌷🤍",
     "b": "Soğuyan çayın, onun için bıraktığın lokma, bugün onuncu kez ayağa kalkışın… Belki kimse teşekkür etmedi, biz edelim: teşekkürler anne 🤍 Emeğin çocuğunun gülüşünde görünüyor. Şimdi kendine iki dakika ayır, bunu hak ediyorsun 🌷",
     "at": "2026-12-23T16:00:08.430Z"
-   },
-   {
-    "t": "Birlikte ilk fotoğrafınızı aç anneciğim 📸🤍",
-    "b": "Bu yoğun günde bir dakika dur ve yavrunla ilk fotoğrafınıza bak 📸 O zaman ne kadar endişeliydin, hatırlıyor musun? Bak birlikte nereye geldiniz 🤍 Fark etmeden ne çok şey öğrendin. Günün geri kalanı sana kolay gelsin 💛",
-    "at": "2026-12-23T11:42:04.561Z"
    }
   ],
   "de": [
+   {
+    "t": "Heute wieder im Stehen gegessen? 🍽️🤍",
+    "b": "Ein Bissen beim Hinterherlaufen, ein Bissen vom Rest auf dem kleinen Teller, und das war dann dein Essen 😄 Mach dir heute Abend einen eigenen Teller, Mama, setz dich hin und lass dir Zeit. Auch du verdienst Fürsorge 🤍 Hab einen ruhigen Abend.",
+    "at": "2026-12-26T16:33:29.327Z"
+   },
    {
     "t": "Ins Zimmer gegangen und vergessen, warum? 😅🤍",
     "b": "Du suchst dein Handy und hältst es in der Hand, du stehst vor dem offenen Kühlschrank und überlegst 😄 Das ist kein Versagen, liebe Mama. Dein Kopf trägt den ganzen Tag Essen, Schlaf und Umarmungen für jemand Kleinen. Setz dich zwei Minuten hin und denk an nichts; das Vergessene kommt wieder. Wir wünschen dir einen ruhigen Kopf 💛",
@@ -205,14 +210,14 @@
     "t": "Danke für alles, was niemand gesehen hat, Mama 🌷🤍",
     "b": "Der kalt gewordene Tee, der Bissen, den du deinem Kind gelassen hast, das zehnte Mal Aufstehen heute… Vielleicht hat niemand Danke gesagt, also sagen wir es: Danke, Mama 🤍 Deine Mühe sieht man im Lächeln deines Kindes. Nimm dir jetzt zwei Minuten für dich 🌷",
     "at": "2026-12-23T16:00:08.430Z"
-   },
-   {
-    "t": "Öffne euer allererstes Foto, liebe Mama 📸🤍",
-    "b": "Nimm dir mitten im Trubel eine Minute und schau dir das erste Foto von dir und deinem Kind an 📸 Weißt du noch, wie unsicher du warst? Sieh, wie weit ihr zusammen gekommen seid 🤍 Du hast so viel gelernt, ganz nebenbei. Hab noch einen sanften Tag 💛",
-    "at": "2026-12-23T11:42:04.561Z"
    }
   ],
   "fr": [
+   {
+    "t": "Encore un dîner debout aujourd’hui ? 🍽️🤍",
+    "b": "Une bouchée en courant derrière votre petit, une autre dans son assiette, et voilà votre repas 😄 Ce soir, maman, préparez une assiette rien que pour vous, asseyez-vous et prenez votre temps. Vous aussi méritez qu’on prenne soin de vous 🤍 Douce soirée à vous.",
+    "at": "2026-12-26T16:33:29.327Z"
+   },
    {
     "t": "Entrée dans une pièce sans savoir pourquoi ? 😅🤍",
     "b": "Tu cherches ton téléphone alors qu’il est dans ta main, et tu restes devant le frigo ouvert 😄 Tu ne fais rien de mal, maman. Ta tête porte toute la journée les repas, les siestes et les câlins d’un tout-petit. Assieds-toi deux minutes sans penser à rien ; ce que tu as oublié reviendra. On te souhaite un esprit léger 💛",
@@ -258,14 +263,14 @@
     "t": "Merci pour tout ce que personne n'a vu, maman 🌷🤍",
     "b": "La boisson devenue froide, la bouchée laissée pour ton enfant, la dixième fois où tu t'es levée aujourd'hui… Personne ne t'a peut-être dit merci, alors nous le disons : merci, maman 🤍 Tes efforts se voient dans son sourire. Prends deux minutes pour toi, tu les mérites 🌷",
     "at": "2026-12-23T16:00:08.430Z"
-   },
-   {
-    "t": "Regarde votre toute première photo, maman 📸🤍",
-    "b": "Prends une minute dans cette journée chargée et regarde la première photo de toi avec ton enfant 📸 Tu te souviens de tes doutes ? Regarde tout le chemin parcouru ensemble 🤍 Tu as tant appris sans même t'en rendre compte. Douce fin de journée à toi 💛",
-    "at": "2026-12-23T11:42:04.561Z"
    }
   ],
   "pt": [
+   {
+    "t": "Jantou em pé de novo hoje? 🍽️🤍",
+    "b": "Uma garfada correndo atrás do pequeno, outra do que sobrou no pratinho, e pronto, foi essa a refeição 😄 Hoje à noite, mamãe, faça um prato só para você, sente e coma com calma. Você também merece cuidado 🤍 Que a sua noite seja tranquila.",
+    "at": "2026-12-26T16:33:29.327Z"
+   },
    {
     "t": "Entrou no quarto e esqueceu por quê? 😅🤍",
     "b": "Você procura o celular com ele na mão e fica parada diante da geladeira aberta 😄 Isso não é falha, mamãe. Sua cabeça carrega o dia todo a comida, o sono e os abraços de alguém pequenino. Sente dois minutinhos sem lembrar de nada; o que você esqueceu volta sozinho. Que sua mente fique leve e seu dia, tranquilo 💛",
@@ -311,14 +316,14 @@
     "t": "Obrigada por tudo o que ninguém viu, mamãe 🌷🤍",
     "b": "A bebida que esfriou, o pedacinho que você deixou para o seu filho, a décima vez que se levantou hoje… Talvez ninguém tenha agradecido, então nós agradecemos: obrigada, mamãe 🤍 Seu esforço aparece no sorriso dele. Tire dois minutos para você agora, você merece 🌷",
     "at": "2026-12-23T16:00:08.430Z"
-   },
-   {
-    "t": "Abre a vossa primeira foto, mamã 📸🤍",
-    "b": "Tira um minuto deste dia cheio e olha para a primeira foto tua com o teu bebé 📸 Lembras-te das dúvidas que tinhas? Vê até onde já chegaram juntos 🤍 Aprendeste tanto sem dares por isso. Que o resto do dia te seja leve 💛",
-    "at": "2026-12-23T11:42:04.561Z"
    }
   ],
   "zh": [
+   {
+    "t": "今天又是站着吃的晚饭吗？🍽️🤍",
+    "b": "追着宝宝跑时吃一口，再吃一口宝宝剩下的，就算吃过饭了 😄 妈妈，今晚给自己单独盛一盘，坐下来慢慢吃。您也值得被好好照顾 🤍 愿您有一个安静温暖的夜晚。",
+    "at": "2026-12-26T16:33:29.327Z"
+   },
    {
     "t": "走进房间却忘了要做什么？😅🤍",
     "b": "手里拿着手机还在找手机，打开冰箱却站着发呆 😄 妈妈，这不是你做得不好。你的脑子里一整天都装着小宝贝的吃饭、睡觉和抱抱。坐下来两分钟，什么都不用想，忘掉的事自己会想起来。愿你心里轻松，今天安安静静 💛",
@@ -364,14 +369,14 @@
     "t": "妈妈，谢谢你做的那些没人看见的事 🌷🤍",
     "b": "那杯放凉了的水，那口留给孩子的饭，今天第十次起身……也许没有人对你说谢谢，那就让我们来说：谢谢你，妈妈 🤍 你的付出，都写在孩子的笑容里。现在给自己两分钟吧，你值得 🌷",
     "at": "2026-12-23T16:00:08.430Z"
-   },
-   {
-    "t": "打开你们的第一张合照吧，妈妈 📸🤍",
-    "b": "在忙碌的一天里停一分钟，看看你和宝宝的第一张合照 📸 还记得那时的你有多忐忑吗？看看你们一起走了多远 🤍 不知不觉中，你已经学会了这么多。愿你接下来的时光轻松一点 💛",
-    "at": "2026-12-23T11:42:04.561Z"
    }
   ],
   "nl": [
+   {
+    "t": "Vandaag weer staand gegeten? 🍽️🤍",
+    "b": "Een hap terwijl je achter je kleintje aan rent, een hap van wat er overbleef, en dat was dan je maaltijd 😄 Maak vanavond een bord alleen voor jou, mama, ga zitten en neem de tijd. Jij verdient ook zorg 🤍 Een rustige avond gewenst.",
+    "at": "2026-12-26T16:33:29.327Z"
+   },
    {
     "t": "De kamer in gelopen en vergeten waarom? 😅🤍",
     "b": "Je zoekt je telefoon terwijl je hem vasthoudt, en staat te staren in de open koelkast 😄 Je doet niets fout, mama. Je hoofd draagt de hele dag eten, slaapjes en knuffels voor iemand kleins. Ga twee minuten zitten en denk even nergens aan; wat je vergat komt vanzelf terug. We wensen je een licht en rustig hoofd 💛",
@@ -417,13 +422,8 @@
     "t": "Bedankt voor alles wat niemand zag, mama 🌷🤍",
     "b": "De thee die koud werd, het hapje dat je voor je kindje liet liggen, de tiende keer dat je vandaag opstond… Misschien zei niemand dankjewel, dus zeggen wij het: dankjewel, mama 🤍 Je ziet jouw inzet terug in de lach van je kindje. Neem nu twee minuten voor jezelf 🌷",
     "at": "2026-12-23T16:00:08.430Z"
-   },
-   {
-    "t": "Open jullie allereerste foto, lieve mama 📸🤍",
-    "b": "Neem midden in deze drukke dag één minuut en bekijk de eerste foto van jou en je kindje 📸 Weet je nog hoe onzeker je was? Kijk hoe ver jullie samen zijn gekomen 🤍 Je hebt zoveel geleerd zonder het te merken. Nog een zachte dag gewenst 💛",
-    "at": "2026-12-23T11:42:04.561Z"
    }
   ]
  },
- "updated": "2026-12-26T12:38:56.115Z"
+ "updated": "2026-12-26T16:33:29.327Z"
 }
