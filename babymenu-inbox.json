@@ -2,6 +2,12 @@
  "msgs": {
   "ar": [
    {
+    "t": "بوبو بقى بيتكلم إنجليزي! 🇬🇧🧸",
+    "b": "مكالمات بوبو، وكل ألعاب بوبو، وحكايات قبل النوم بقوا بأصوات بالإنجليزي كمان 💛 وقريب جدًا باقي اللغات.\n\nتغيّري لغة التطبيق إزاي؟\n١. اضغطي على الإشعار ده، أو على «حسابي» 👤 فوق في الرئيسية\n٢. اضغطي «اللغة»\n٣. اختاري English\n\nوترجعي للعربي بنفس الطريقة في أي وقت 🤍",
+    "at": "2026-12-26T09:09:35.986Z",
+    "r": "#/account"
+   },
+   {
     "t": "أول وش بيدوّر عليه الصبح 🥰☀️",
     "b": "شعرك منكوش، وعينيكي لسه نعسانة، والبيجامة عليها بقعة لبن… وهو شايفك أحلى حد في الدنيا 🤍 مش مستني منك تكوني جاهزة ولا مرتبة يا ماما، كفاية إنك موجودة. ابدئي يومك على مهلك، حاجة واحدة وبعدها التانية. ربنا يصبّحك بالراحة ويفرّح قلبك بيه 🤲",
     "at": "2026-12-26T07:34:44.762Z"
@@ -45,14 +51,15 @@
     "t": "افتحي أول صورة ليكم يا ماما 📸🤍",
     "b": "خدي دقيقة من زحمة اليوم، وبصّي على أول صورة ليكي مع طفلك 📸 فاكرة كنتي قلقانة إزاي وبتسألي نفسك هعرف ولا لأ؟ بصّي وصلتوا لفين سوا 🤍 اتعلمتي حاجات كتير وإنتي مش واخدة بالك. ربنا يخليكم لبعض ويهوّن عليكي بقية يومك 🤲💛",
     "at": "2026-12-23T11:42:04.561Z"
-   },
-   {
-    "t": "صباح الكلمة الحلوة يا ماما 🌷☀️",
-    "b": "كل يوم بتقولي لطفلك «شاطر» و«برافو عليك» على أصغر حاجة. النهارده قولي لنفسك واحدة زيها: «برافو عليا، أنا بعمل اللي أقدر عليه» 🤍 طفلك بيتعلم منك إزاي يحب نفسه، ولما يشوفك حنينة على نفسك هيكبر حنين على نفسه وعلى اللي حواليه 🌸 يومك جميل زيك، ربنا يملاه راحة وبركة ويفرّحك بولادك 🤲",
-    "at": "2026-12-23T08:24:57.662Z"
    }
   ],
   "en": [
+   {
+    "t": "Bobo speaks English now! 🧸💛",
+    "b": "Bobo’s calls, all of Bobo’s games and the bedtime stories now have English voices 💛 More languages are coming very soon.\n\nHow to change the app language:\n1. Tap this message, or “My account” 👤 at the top of the home page\n2. Tap “Language”\n3. Choose your language\n\nYou can switch back the same way anytime 🤍",
+    "at": "2026-12-26T09:09:35.986Z",
+    "r": "#/account"
+   },
    {
     "t": "The first face he looks for 🥰☀️",
     "b": "Messy hair, sleepy eyes, a milk stain on your pyjamas… and to your little one you are the loveliest person in the world 🤍 You don't have to look ready or have it all together, mama. Being there is enough. Start slowly, one thing and then the next. May your morning be gentle and your heart full.",
@@ -97,14 +104,15 @@
     "t": "Open your very first photo together 📸🤍",
     "b": "Take one minute out of this busy day and look at the first photo of you and your little one 📸 Remember how unsure you felt back then? Look how far you've come together 🤍 You've learned so much without even noticing. Wishing you a gentle rest of the day 💛",
     "at": "2026-12-23T11:42:04.561Z"
-   },
-   {
-    "t": "Good morning, here's a kind word for you, Mama 🌷☀️",
-    "b": "Every day you tell your little one “well done” for the smallest things. Today, say one to yourself: “Well done, me. I'm doing what I can” 🤍 Your child learns self-love by watching you. When they see you being gentle with yourself, they grow up gentle with themselves and others 🌸 May your day be calm, blessed and full of joy with your little ones 🤲",
-    "at": "2026-12-23T08:24:57.662Z"
    }
   ],
   "tr": [
+   {
+    "t": "Bobo artık İngilizce konuşuyor! 🧸💛",
+    "b": "Bobo’nun aramaları, tüm Bobo oyunları ve uyku öncesi masallar artık İngilizce seslendirmeli 💛 Diğer diller de çok yakında.\n\nUygulama dilini değiştirmek için:\n1. Bu bildirime ya da ana sayfanın üstündeki “Hesabım” 👤 düğmesine dokunun\n2. “Dil”e dokunun\n3. English’i seçin\n\nİstediğiniz zaman aynı şekilde geri dönebilirsiniz 🤍",
+    "at": "2026-12-26T09:09:35.986Z",
+    "r": "#/account"
+   },
    {
     "t": "Sabah ilk aradığı yüz 🥰☀️",
     "b": "Saçın dağınık, gözlerin uykulu, pijamanda süt lekesi… ama yavrun için dünyanın en güzel insanı sensin 🤍 Hazır ya da düzenli görünmene gerek yok anneciğim, yanında olman yeter. Güne yavaşça başla, önce bir şey, sonra diğeri. Sabahın huzurlu, kalbin neşe dolu olsun.",
@@ -149,14 +157,15 @@
     "t": "Günaydın anne, bu güzel söz sana 🌷☀️",
     "b": "Her gün yavruna en küçük şey için bile “aferin” diyorsun. Bugün bir tane de kendine söyle: “Aferin bana, elimden geleni yapıyorum” 🤍 Çocuğun kendini sevmeyi seni izleyerek öğrenir. Kendine şefkatli davrandığını gördükçe, kendine ve çevresine şefkatli büyür 🌸 Günün huzurlu, bereketli ve yavrularınla neşeli geçsin 🤲",
     "at": "2026-12-23T08:24:57.662Z"
-   },
-   {
-    "t": "Uyumadan önce güzel bir anı hatırla anne 🌙💛",
-    "b": "Uzun bir gündü ama mutlaka küçük, güzel bir an vardı: içten bir kahkaha, parmağını tutan minik bir el, sanki bütün dünya senmişsin gibi bir bakış 🤍 Gözlerini kapat, onu hatırla ve bu gece son düşündüğün o olsun. Yorgunluk geçer, o an kalır 🌷 İyi geceler; kalbin ve bedenin dinlensin, yavruların korunsun 🤲",
-    "at": "2026-12-22T22:28:19.792Z"
    }
   ],
   "de": [
+   {
+    "t": "Bobo spricht jetzt Englisch! 🧸💛",
+    "b": "Bobos Anrufe, alle Bobo-Spiele und die Gutenachtgeschichten gibt es jetzt mit englischen Stimmen 💛 Weitere Sprachen kommen sehr bald.\n\nSo änderst du die Sprache der App:\n1. Tippe auf diese Nachricht oder oben auf der Startseite auf „Mein Konto“ 👤\n2. Tippe auf „Sprache“\n3. Wähle English\n\nGenauso kannst du jederzeit zurückwechseln 🤍",
+    "at": "2026-12-26T09:09:35.986Z",
+    "r": "#/account"
+   },
    {
     "t": "Das erste Gesicht, das es sucht 🥰☀️",
     "b": "Zerzauste Haare, müde Augen, ein Milchfleck auf dem Schlafanzug… und für dein Kind bist du der schönste Mensch der Welt 🤍 Du musst nicht perfekt aussehen oder alles im Griff haben, Mama. Dass du da bist, genügt. Fang langsam an, eins nach dem anderen. Hab einen sanften Morgen und ein frohes Herz.",
@@ -201,14 +210,15 @@
     "t": "Guten Morgen, ein liebes Wort für dich, Mama 🌷☀️",
     "b": "Jeden Tag sagst du deinem Kind schon bei Kleinigkeiten „Gut gemacht“. Sag es heute auch einmal zu dir selbst: „Gut gemacht, ich tue, was ich kann“ 🤍 Dein Kind lernt von dir, sich selbst zu mögen. Wenn es sieht, wie liebevoll du mit dir umgehst, wird es auch mit sich und anderen liebevoll sein 🌸 Hab einen ruhigen, schönen Tag voller Freude mit deinen Kleinen 🤲",
     "at": "2026-12-23T08:24:57.662Z"
-   },
-   {
-    "t": "Vor dem Schlafen: ein schöner Moment, Mama 🌙💛",
-    "b": "Es war ein langer Tag, aber sicher gab es einen kleinen schönen Moment: ein herzhaftes Lachen, eine winzige Hand um deinen Finger, ein Blick, als wärst du die ganze Welt 🤍 Schließ die Augen, denk daran und lass es das Letzte sein, woran du heute denkst. Die Müdigkeit vergeht, dieser Moment bleibt 🌷 Gute Nacht, mögen Herz und Körper ruhen und deine Kinder behütet sein 🤲",
-    "at": "2026-12-22T22:25:00.000Z"
    }
   ],
   "fr": [
+   {
+    "t": "Bobo parle anglais maintenant ! 🧸💛",
+    "b": "Les appels de Bobo, tous les jeux de Bobo et les histoires du soir ont maintenant des voix en anglais 💛 Les jeux de Bobo parlent aussi déjà français, et la suite arrive très bientôt.\n\nPour changer la langue de l’application :\n1. Touchez ce message, ou « Mon compte » 👤 en haut de l’accueil\n2. Touchez « Langue »\n3. Choisissez English\n\nVous pouvez revenir au français de la même façon, à tout moment 🤍",
+    "at": "2026-12-26T09:09:35.986Z",
+    "r": "#/account"
+   },
    {
     "t": "Le premier visage qu'il cherche 🥰☀️",
     "b": "Cheveux en bataille, yeux encore endormis, une tache de lait sur le pyjama… et pour ton petit, tu es la plus belle personne au monde 🤍 Pas besoin d'être prête ni parfaite, maman. Ta présence suffit. Commence doucement, une chose après l'autre. Que ta matinée soit douce et ton cœur léger.",
@@ -253,14 +263,15 @@
     "t": "Bonjour maman, un mot doux pour toi 🌷☀️",
     "b": "Chaque jour, tu dis « bravo » à ton enfant pour la moindre petite chose. Aujourd'hui, dis-le aussi à toi-même : « Bravo à moi, je fais ce que je peux » 🤍 Ton enfant apprend à s'aimer en te regardant. En te voyant douce avec toi-même, il grandira doux avec lui-même et avec les autres 🌸 Que ta journée soit calme, belle et pleine de joie avec tes petits 🤲",
     "at": "2026-12-23T08:24:57.662Z"
-   },
-   {
-    "t": "Avant de dormir, garde un joli moment, maman 🌙💛",
-    "b": "La journée a été longue, mais il y a sûrement eu un petit moment tout doux : un grand éclat de rire, une petite main autour de ton doigt, un regard comme si tu étais le monde entier 🤍 Ferme les yeux, repense à ce moment et laisse-le être ta dernière pensée ce soir. La fatigue passera, ce moment restera 🌷 Bonne nuit, que ton cœur et ton corps se reposent et que tes enfants soient protégés 🤲",
-    "at": "2026-12-22T22:25:00.000Z"
    }
   ],
   "pt": [
+   {
+    "t": "O Bobo agora fala inglês! 🧸💛",
+    "b": "As chamadas do Bobo, todos os jogos do Bobo e as histórias para dormir agora têm vozes em inglês 💛 Outros idiomas chegam muito em breve.\n\nComo mudar o idioma do app:\n1. Toque nesta mensagem ou em “Minha conta” 👤 no topo da página inicial\n2. Toque em “Idioma”\n3. Escolha English\n\nVocê pode voltar do mesmo jeito quando quiser 🤍",
+    "at": "2026-12-26T09:09:35.986Z",
+    "r": "#/account"
+   },
    {
     "t": "O primeiro rosto que ele procura 🥰☀️",
     "b": "Cabelo despenteado, olhos com sono, uma mancha de leite no pijama… e para o seu pequeno você é a pessoa mais linda do mundo 🤍 Não precisa estar pronta nem ter tudo em ordem, mamãe. Você estar ali já basta. Comece devagar, uma coisa de cada vez. Que sua manhã seja leve e seu coração feliz.",
@@ -305,14 +316,15 @@
     "t": "Bom dia, mamãe, uma palavra de carinho para você 🌷☀️",
     "b": "Todo dia você diz “muito bem” ao seu filho até pelas menores coisas. Hoje, diga isso a você também: “Muito bem, estou fazendo o que posso” 🤍 Seu filho aprende a gostar de si mesmo olhando para você. Ao ver você sendo gentil consigo mesma, ele cresce gentil com ele e com os outros 🌸 Que seu dia seja calmo, abençoado e cheio de alegria com seus pequenos 🤲",
     "at": "2026-12-23T08:24:57.662Z"
-   },
-   {
-    "t": "Antes de dormir, guarde um momento doce, mamãe 🌙💛",
-    "b": "O dia foi longo, mas com certeza teve um momentinho lindo: uma gargalhada gostosa, uma mãozinha segurando seu dedo, um olhar como se você fosse o mundo inteiro 🤍 Feche os olhos, lembre dele e deixe que seja o último pensamento da noite. O cansaço passa, esse momento fica 🌷 Boa noite, que seu coração e seu corpo descansem e seus filhos fiquem protegidos 🤲",
-    "at": "2026-12-22T22:25:00.000Z"
    }
   ],
   "zh": [
+   {
+    "t": "Bobo 会说英语啦！🧸💛",
+    "b": "Bobo 的来电、所有 Bobo 游戏和睡前故事现在都有英语配音了 💛 其他语言也很快就来。\n\n如何更改应用语言：\n1. 点击这条消息，或首页顶部的“我的账号”👤\n2. 点击“语言”\n3. 选择 English\n\n随时可以用同样的方法换回来 🤍",
+    "at": "2026-12-26T09:09:35.986Z",
+    "r": "#/account"
+   },
    {
     "t": "宝宝早上最先找的那张脸 🥰☀️",
     "b": "头发乱乱的，眼睛还困着，睡衣上还有奶渍……可在宝宝眼里，你是世界上最好看的人 🤍 妈妈，你不用打扮好，也不用样样都安排妥当，你在身边就够了。慢慢开始今天，一件一件来。愿你的早晨轻松，心里满是欢喜。",
@@ -357,14 +369,15 @@
     "t": "早安妈妈，送你一句温柔的话 🌷☀️",
     "b": "每天，哪怕是很小的事，你都会对孩子说“真棒”。今天也对自己说一句吧：“我也很棒，我已经尽力了” 🤍 孩子是看着你学会爱自己的。看到你温柔地对待自己，他长大后也会温柔地对待自己和身边的人 🌸 愿你今天平静顺心，和孩子们一起充满欢乐 🤲",
     "at": "2026-12-23T08:24:57.662Z"
-   },
-   {
-    "t": "睡前想一个甜蜜瞬间吧，妈妈 🌙💛",
-    "b": "今天很漫长，但一定有一个小小的美好瞬间：他开怀大笑、小手握住你的手指，或者看着你，仿佛你就是他的全世界 🤍 闭上眼睛想一想，让它成为今晚入睡前最后的念头。疲惫会过去，这个瞬间会留下 🌷 晚安，愿你身心都得到休息，愿孩子们平安 🤲",
-    "at": "2026-12-22T22:25:00.000Z"
    }
   ],
   "nl": [
+   {
+    "t": "Bobo spreekt nu Engels! 🧸💛",
+    "b": "Bobo’s telefoontjes, alle Bobo-spelletjes en de verhaaltjes voor het slapengaan hebben nu Engelse stemmen 💛 Andere talen komen heel binnenkort.\n\nZo verander je de taal van de app:\n1. Tik op dit bericht of op “Mijn account” 👤 bovenaan de startpagina\n2. Tik op “Taal”\n3. Kies English\n\nJe kunt altijd op dezelfde manier terug 🤍",
+    "at": "2026-12-26T09:09:35.986Z",
+    "r": "#/account"
+   },
    {
     "t": "Het eerste gezicht dat je kindje zoekt 🥰☀️",
     "b": "Warrig haar, slaperige ogen, een melkvlek op je pyjama… en voor je kleintje ben jij de mooiste mens van de wereld 🤍 Je hoeft er niet verzorgd uit te zien of alles op orde te hebben, mama. Dat je er bent, is genoeg. Begin rustig, één ding tegelijk. Een zachte ochtend en een blij hart gewenst.",
@@ -409,13 +422,8 @@
     "t": "Goedemorgen mama, een lief woord voor jou 🌷☀️",
     "b": "Elke dag zeg je ‘goed zo’ tegen je kindje, zelfs voor het kleinste. Zeg het vandaag ook eens tegen jezelf: ‘Goed zo, ik doe wat ik kan’ 🤍 Je kind leert van jou om van zichzelf te houden. Als het ziet hoe lief je voor jezelf bent, wordt het ook lief voor zichzelf en voor anderen 🌸 Een rustige, mooie dag vol vreugde met je kleintjes 🤲",
     "at": "2026-12-23T08:24:57.662Z"
-   },
-   {
-    "t": "Voor het slapen: bewaar één lief moment, mama 🌙💛",
-    "b": "Het was een lange dag, maar er was vast een klein mooi moment: een schaterlach, een klein handje om je vinger, een blik alsof jij de hele wereld bent 🤍 Doe je ogen dicht, denk eraan en laat het je laatste gedachte van vanavond zijn. De moeheid gaat voorbij, dat moment blijft 🌷 Welterusten, dat je hart en lichaam mogen rusten en je kindjes veilig zijn 🤲",
-    "at": "2026-12-22T22:25:00.000Z"
    }
   ]
  },
- "updated": "2026-12-26T07:34:44.762Z"
+ "updated": "2026-12-26T09:09:35.986Z"
 }
