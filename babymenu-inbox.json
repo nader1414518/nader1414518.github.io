@@ -2,6 +2,12 @@
  "msgs": {
   "ar": [
    {
+    "t": "احفظي بيانات طفلك على حسابك 💛🔒",
+    "b": "أكل طفلك وتطعيماته ونموه وكل اللي بتسجّليه، خلّيه محفوظ على حسابك بجوجل أو آبل. ولو غيّرتي موبايلك أو نزّلتي التطبيق من جديد، ترجّعيه بسهولة 🤍\n\nضغطة واحدة:\n١. اضغطي على الإشعار ده، أو على «حسابي» 👤 فوق في الرئيسية\n٢. اضغطي «تسجيل الدخول»\n٣. كمّلي بجوجل، أو بآبل لو معاكي آيفون\n\nولو مسجّلة دخول خلاص، بياناتك بتتحفظ لوحدها 🌷",
+    "at": "2026-12-26T22:05:27.214Z",
+    "r": "#/account"
+   },
+   {
     "t": "لو فاتتك الهدية، لسه مستنياكي 🎁🧸",
     "b": "لسه تقدري تجرّبي بريميوم ٣ أيام مجانًا، من غير فيزا ومن غير ما يتخصم منك أي حاجة 💛\nألعاب بوبو كلها، وحكايات قبل النوم كلها، والتطبيق من غير إعلانات ومن غير نت.\n\nدوسي على زرار بريميوم 👑 فوق في الرئيسية، وبعدها «جرّبيه ٣ أيام مجانًا».\nولو بدأتيها خلاص، استمتعوا بيها 🥰",
     "at": "2026-12-26T21:23:47.556Z",
@@ -49,14 +55,15 @@
     "t": "أول ما بينام بيوحشك؟ 😄🌙",
     "b": "طول اليوم مستنية اللحظة اللي ينام فيها، وأول ما ينام تفتحي صوره وتبتسمي 🤍 ده مش تناقض يا ماما، ده قلب أم: محتاجة ترتاحي، وبتحبيه جدًا في نفس الوقت. سيبي الموبايل شوية وغمّضي عينيكي، هو هيصحى بكرة يدوّر عليكي إنتي. ربنا يريّح قلبك ويخليكم لبعض.",
     "at": "2026-12-25T20:37:19.322Z"
-   },
-   {
-    "t": "آخر اليوم وصبرك قرب يخلص؟ 🌇🤍",
-    "b": "الساعات دي أصعب وقت في اليوم: هو تعبان وزنّان، وإنتي طاقتك خلصت 🤍 مش محتاجة تعملي حاجة كبيرة. وطّي النور شوية، شغّلي حاجة هادية، وخليها سهلة النهارده. ولو صوتك علي، خدي نفس واحضنيه، وابدأوا من جديد. ربنا يصبّرك ويملا بيتك هدوء وراحة 🤲",
-    "at": "2026-12-25T15:54:33.391Z"
    }
   ],
   "en": [
+   {
+    "t": "Keep your child’s data safe in your account 💛🔒",
+    "b": "Meals, vaccines, growth and everything you write down: keep it saved in your account with Google or Apple. If you change phones or install the app again, you can easily bring it back 🤍\n\nIt takes one tap:\n1. Tap this message, or “My account” 👤 at the top of the home page\n2. Tap “Sign in”\n3. Continue with Google, or with Apple on iPhone\n\nAlready signed in? Your data is saved automatically 🌷",
+    "at": "2026-12-26T22:05:27.214Z",
+    "r": "#/account"
+   },
    {
     "t": "Missed your gift? It’s still here 🎁🧸",
     "b": "You can still try Premium free for 3 days, with no card and nothing charged 💛\nAll of Bobo’s games, all the bedtime stories, no ads, and the app works offline.\n\nTap the Premium button 👑 at the top of the home page, then “Try it free for 3 days”.\nAlready started? Enjoy it together 🥰",
@@ -105,14 +112,15 @@
     "t": "Asleep at last… and you miss them already? 😄🌙",
     "b": "All day you wait for them to fall asleep, and once they do, you open their photos and smile 🤍 That's not a contradiction, mama, that's a mother's heart: you need rest and you love them so much, both at once. Put the phone down and close your eyes; tomorrow they'll wake up looking for you. Wishing you a peaceful night.",
     "at": "2026-12-25T20:37:19.322Z"
-   },
-   {
-    "t": "End of the day and patience running low? 🌇🤍",
-    "b": "These can be the hardest hours: your little one is tired and fussy, and your energy is gone 🤍 Nothing big is needed from you now. Dim the lights, put on something calm and keep it simple today. If you raised your voice, take a breath, share a hug and start again. May your home be calm tonight 🌸",
-    "at": "2026-12-25T15:54:33.391Z"
    }
   ],
   "tr": [
+   {
+    "t": "Çocuğunun bilgilerini hesabında sakla 💛🔒",
+    "b": "Yemekler, aşılar, büyüme ve yazdığın her şey Google veya Apple hesabınla kayıtlı kalsın. Telefon değiştirirsen ya da uygulamayı yeniden yüklersen kolayca geri getirirsin 🤍\n\nTek dokunuş yeter:\n1. Bu bildirime ya da ana sayfanın üstündeki “Hesabım” 👤 düğmesine dokun\n2. “Giriş yap”a dokun\n3. Google ile, iPhone’da istersen Apple ile devam et\n\nZaten giriş yaptıysan bilgilerin kendiliğinden kaydedilir 🌷",
+    "at": "2026-12-26T22:05:27.214Z",
+    "r": "#/account"
+   },
    {
     "t": "Hediyeni kaçırdıysan hâlâ burada 🎁🧸",
     "b": "Premium’u hâlâ 3 gün ücretsiz deneyebilirsin, kart gerekmez, hiçbir ücret alınmaz 💛\nBobo’nun tüm oyunları, tüm uyku masalları, reklamsız ve internetsiz kullanım.\n\nAna sayfanın üstündeki Premium düğmesine 👑, sonra “3 gün ücretsiz dene”ye dokun.\nZaten başladıysan keyfini çıkarın 🥰",
@@ -161,14 +169,15 @@
     "t": "Uyur uyumaz özledin mi? 😄🌙",
     "b": "Bütün gün uyumasını bekliyorsun, uyuyunca da fotoğraflarını açıp gülümsüyorsun 🤍 Bu bir çelişki değil anneciğim, bu anne kalbi: hem dinlenmeye ihtiyacın var hem de onu çok seviyorsun. Telefonu bırak, gözlerini kapat; yarın uyanınca yine seni arayacak. Gecen huzurlu olsun.",
     "at": "2026-12-25T20:37:19.322Z"
-   },
-   {
-    "t": "Günün sonu ve sabrın mı azaldı? 🌇🤍",
-    "b": "Bu saatler günün en zoru olabilir: miniğin yorgun ve huysuz, senin de enerjin bitmiş 🤍 Şimdi büyük bir şey yapman gerekmiyor. Işıkları biraz kıs, sakin bir şey aç, bugün işi kolay tut. Sesin yükseldiyse bir nefes al, sarılın ve yeniden başlayın. Evin huzurla dolsun 🌸",
-    "at": "2026-12-25T15:54:33.391Z"
    }
   ],
   "de": [
+   {
+    "t": "Sichere die Daten deines Kindes im Konto 💛🔒",
+    "b": "Essen, Impfungen, Wachstum und alles, was du einträgst: Speichere es in deinem Konto mit Google oder Apple. Bei einem neuen Handy oder nach einer Neuinstallation holst du alles einfach zurück 🤍\n\nEin Tipp genügt:\n1. Tippe auf diese Nachricht oder oben auf der Startseite auf „Mein Konto“ 👤\n2. Tippe auf „Anmelden“\n3. Weiter mit Google, auf dem iPhone auch mit Apple\n\nSchon angemeldet? Dann wird alles automatisch gesichert 🌷",
+    "at": "2026-12-26T22:05:27.214Z",
+    "r": "#/account"
+   },
    {
     "t": "Geschenk verpasst? Es ist noch da 🎁🧸",
     "b": "Du kannst Premium weiterhin 3 Tage kostenlos testen, ohne Karte und ohne Abbuchung 💛\nAlle Bobo-Spiele, alle Gutenachtgeschichten, keine Werbung, und die App läuft offline.\n\nTippe oben auf der Startseite auf den Premium-Knopf 👑 und dann auf „3 Tage kostenlos testen“.\nSchon gestartet? Viel Freude euch beiden 🥰",
@@ -217,14 +226,15 @@
     "t": "Kaum schläft es, fehlt es dir schon? 😄🌙",
     "b": "Den ganzen Tag wartest du darauf, dass dein Kind einschläft, und dann schaust du dir lächelnd seine Fotos an 🤍 Das ist kein Widerspruch, Mama, das ist ein Mutterherz: Du brauchst Ruhe und liebst es unendlich, beides zugleich. Leg das Handy weg und schließ die Augen; morgen sucht es wieder nach dir. Hab eine friedliche Nacht.",
     "at": "2026-12-25T20:37:19.322Z"
-   },
-   {
-    "t": "Der Tag geht zu Ende, die Geduld auch? 🌇🤍",
-    "b": "Diese Stunden sind oft die schwersten: Dein Kind ist müde und quengelig, und deine Kraft ist aufgebraucht 🤍 Du musst jetzt nichts Großes mehr schaffen. Mach das Licht sanfter, etwas Ruhiges an und halte es einfach. Warst du laut? Atme durch, umarmt euch und fangt neu an. Wir wünschen dir einen ruhigen Abend 🌸",
-    "at": "2026-12-25T15:54:33.391Z"
    }
   ],
   "fr": [
+   {
+    "t": "Garde les données de ton enfant en sécurité 💛🔒",
+    "b": "Repas, vaccins, croissance et tout ce que tu notes : enregistre-les dans ton compte avec Google ou Apple. Si tu changes de téléphone ou réinstalles l’appli, tu les récupères facilement 🤍\n\nUn seul geste :\n1. Touche ce message, ou « Mon compte » 👤 en haut de l’accueil\n2. Touche « Se connecter »\n3. Continue avec Google, ou avec Apple sur iPhone\n\nDéjà connectée ? Tes données s’enregistrent toutes seules 🌷",
+    "at": "2026-12-26T22:05:27.214Z",
+    "r": "#/account"
+   },
    {
     "t": "Cadeau manqué ? Il t’attend toujours 🎁🧸",
     "b": "Tu peux encore essayer Premium gratuitement pendant 3 jours, sans carte et sans aucun prélèvement 💛\nTous les jeux de Bobo, toutes les histoires du soir, sans pub et même hors ligne.\n\nTouche le bouton Premium 👑 en haut de l’accueil, puis « Essai gratuit de 3 jours ».\nDéjà commencé ? Profitez-en bien 🥰",
@@ -273,14 +283,15 @@
     "t": "À peine endormi, il te manque déjà ? 😄🌙",
     "b": "Toute la journée tu attends qu'il s'endorme, et dès qu'il dort, tu regardes ses photos en souriant 🤍 Ce n'est pas contradictoire, maman, c'est un cœur de mère : tu as besoin de repos et tu l'aimes très fort, les deux à la fois. Pose le téléphone et ferme les yeux ; demain, c'est toi qu'il cherchera. Que ta nuit soit douce.",
     "at": "2026-12-25T20:37:19.322Z"
-   },
-   {
-    "t": "Fin de journée et patience à bout ? 🌇🤍",
-    "b": "Ces heures sont souvent les plus dures : ton petit est fatigué et grognon, et toi, tu n'as plus d'énergie 🤍 Rien de grand à faire maintenant. Baisse un peu la lumière, mets quelque chose de calme et reste simple. Si tu as haussé la voix, respire, faites un câlin et recommencez. Douce soirée à toi 🌸",
-    "at": "2026-12-25T15:54:33.391Z"
    }
   ],
   "pt": [
+   {
+    "t": "Guarde os dados do seu filho na sua conta 💛🔒",
+    "b": "Refeições, vacinas, crescimento e tudo o que você anota: deixe salvo na sua conta com Google ou Apple. Se trocar de celular ou instalar o app de novo, você recupera tudo facilmente 🤍\n\nÉ só um toque:\n1. Toque nesta mensagem ou em “Minha conta” 👤 no topo da tela inicial\n2. Toque em “Entrar”\n3. Continue com o Google, ou com a Apple no iPhone\n\nJá entrou? Seus dados são salvos automaticamente 🌷",
+    "at": "2026-12-26T22:05:27.214Z",
+    "r": "#/account"
+   },
    {
     "t": "Perdeu o presente? Ele ainda está aqui 🎁🧸",
     "b": "Você ainda pode testar o Premium grátis por 3 dias, sem cartão e sem nenhuma cobrança 💛\nTodos os jogos do Bobo, todas as histórias de dormir, sem anúncios e sem precisar de internet.\n\nToque no botão Premium 👑 no alto da tela inicial e depois em “Teste grátis por 3 dias”.\nJá começou? Aproveitem juntos 🥰",
@@ -329,14 +340,15 @@
     "t": "Mal adormeceu e já dá saudade? 😄🌙",
     "b": "O dia inteiro você espera ele dormir e, quando dorme, abre as fotos dele e sorri 🤍 Isso não é contradição, mamãe, é coração de mãe: você precisa descansar e ama demais, tudo ao mesmo tempo. Deixe o celular de lado e feche os olhos; amanhã ele vai acordar procurando por você. Que a sua noite seja tranquila.",
     "at": "2026-12-25T20:37:19.322Z"
-   },
-   {
-    "t": "Fim do dia e a paciência acabando? 🌇🤍",
-    "b": "Essas horas costumam ser as mais difíceis: seu pequeno está cansado e manhoso, e a sua energia acabou 🤍 Você não precisa fazer nada grande agora. Diminua a luz, coloque algo calmo e simplifique hoje. Se levantou a voz, respire, dê um abraço e recomecem. Que sua casa tenha paz esta noite 🌸",
-    "at": "2026-12-25T15:54:33.391Z"
    }
   ],
   "zh": [
+   {
+    "t": "把宝宝的数据保存到你的账号 💛🔒",
+    "b": "饮食、疫苗、成长和你记录的一切，都可以用 Google 或 Apple 账号保存。换手机或重新安装应用后，也能轻松找回 🤍\n\n只需一步：\n1. 点击这条消息，或首页顶部的“我的账号”👤\n2. 点击“登录”\n3. 使用 Google 继续，iPhone 也可以用 Apple\n\n已经登录了？数据会自动保存 🌷",
+    "at": "2026-12-26T22:05:27.214Z",
+    "r": "#/account"
+   },
    {
     "t": "错过礼物了？它还在等你 🎁🧸",
     "b": "现在仍可免费试用高级版 3 天，无需绑卡，不会扣费 💛\nBobo 的所有游戏、所有睡前故事，没有广告，没网也能用。\n\n点首页顶部带皇冠 👑 的 Premium 按钮，再点“免费试用 3 天”。\n已经开始试用了？和宝宝好好享受吧 🥰",
@@ -385,14 +397,15 @@
     "t": "宝宝刚睡着，你就想他了？😄🌙",
     "b": "一整天都盼着他快点睡，等他真睡着了，你又翻开他的照片偷偷笑 🤍 妈妈，这不矛盾，这就是妈妈的心：你需要休息，也深深爱着他。放下手机，闭上眼睛吧，明天他醒来第一个找的还是你。愿你今夜安稳好梦。",
     "at": "2026-12-25T20:37:19.322Z"
-   },
-   {
-    "t": "一天快结束，耐心也快用完了？🌇🤍",
-    "b": "这几个小时往往最难熬：宝宝累了爱闹，你也没力气了 🤍 现在不用做什么大事。把灯光调暗一点，放点安静的声音，今天就简单一些。如果刚才声音大了，深呼吸，抱抱宝宝，重新开始就好。愿你们今晚平静又安稳 🌸",
-    "at": "2026-12-25T15:54:33.391Z"
    }
   ],
   "nl": [
+   {
+    "t": "Bewaar de gegevens van je kindje in je account 💛🔒",
+    "b": "Eten, vaccinaties, groei en alles wat je noteert: bewaar het in je account met Google of Apple. Met een nieuwe telefoon of na opnieuw installeren haal je alles makkelijk terug 🤍\n\nEén tik:\n1. Tik op dit bericht of op “Mijn account” 👤 bovenaan de startpagina\n2. Tik op “Inloggen”\n3. Ga door met Google, of met Apple op de iPhone\n\nAl ingelogd? Dan wordt alles vanzelf bewaard 🌷",
+    "at": "2026-12-26T22:05:27.214Z",
+    "r": "#/account"
+   },
    {
     "t": "Cadeau gemist? Het ligt nog klaar 🎁🧸",
     "b": "Je kunt Premium nog steeds 3 dagen gratis proberen, zonder kaart en zonder kosten 💛\nAlle spelletjes van Bobo, alle slaapverhaaltjes, geen reclame, en de app werkt ook offline.\n\nTik op de Premium-knop 👑 bovenaan de startpagina en dan op “3 dagen gratis proberen”.\nAl begonnen? Geniet er samen van 🥰",
@@ -441,13 +454,8 @@
     "t": "Slaapt je kindje net en mis je het al? 😄🌙",
     "b": "De hele dag wacht je tot je kindje slaapt, en dan kijk je glimlachend naar de foto's 🤍 Dat is niet tegenstrijdig, mama, dat is een moederhart: je hebt rust nodig én je houdt zielsveel van je kind. Leg je telefoon weg en doe je ogen dicht; morgen zoekt je kindje jou weer. Een rustige nacht gewenst.",
     "at": "2026-12-25T20:37:19.322Z"
-   },
-   {
-    "t": "Einde van de dag en je geduld bijna op? 🌇🤍",
-    "b": "Dit zijn vaak de zwaarste uren: je kleintje is moe en huilerig, en jouw energie is op 🤍 Je hoeft nu niets groots meer te doen. Dim het licht, zet iets rustigs aan en houd het simpel. Heb je je stem verheven? Haal adem, geef een knuffel en begin opnieuw. We wensen je een rustige avond 🌸",
-    "at": "2026-12-25T15:54:33.391Z"
    }
   ]
  },
- "updated": "2026-12-26T21:23:47.556Z"
+ "updated": "2026-12-26T22:05:27.214Z"
 }
