@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "قال «ماما» كام مرة النهارده؟ 😄🤍",
+    "b": "عشان لعبة وقعت، وعشان مية، وعشان لا حاجة… بس عشان يتأكد إنك هنا 🤍\nولو لسه صغير على الكلام، فهو بيقولها بعينيه كل ما يدوّر عليكي.\n\nوطبيعي تتعبي من كتر النداء، ده مش معناه إنك بتحبيه أقل. لو محتاجة دقيقة قبل ما تردي، خديها، وبعدين ابتسمي له 💛\n\nربنا يخليكي ليه ويخليه ليكي 🌷",
+    "at": "2026-12-27T15:56:19.301Z"
+   },
+   {
     "t": "حتى باب الحمّام مابيتقفلش عليكي؟ 🚪😄",
     "b": "دقيقتين بس لوحدك، وتلاقي خبط على الباب وصوت صغير بينادي «ماما» 🤍\nهو مش بيضايقك، هو بس شايف إن أحلى مكان في الدنيا جنبك.\n\nوطبيعي جدًا إنك محتاجة شوية وقت ليكي. لو حد يقدر يقعد معاه النهارده، خدي عشر دقايق من غير استعجال 💛\n\nربنا يهدّي بالك ويريّح قلبك 🌷",
     "at": "2026-12-27T12:43:52.327Z"
@@ -49,15 +54,14 @@
     "t": "دخلتي الأوضة ونسيتي كنتي جاية ليه؟ 😅🤍",
     "b": "بتدوّري على الموبايل وهو في إيدك، وتفتحي التلاجة وتقفي تبصي فيها 😄 ده مش تقصير يا ماما، ده عقل شايل مواعيد وأكل ونوم وحضن لحد صغير طول اليوم. اقعدي دقيقتين من غير ما تفتكري حاجة، واللي نسيتيه هيرجع لوحده. ربنا يريّح بالك ويملا يومك هدوء 🤲",
     "at": "2026-12-26T12:38:56.115Z"
-   },
-   {
-    "t": "بوبو بقى بيتكلم إنجليزي! 🇬🇧🧸",
-    "b": "مكالمات بوبو، وكل ألعاب بوبو، وحكايات قبل النوم بقوا بأصوات بالإنجليزي كمان 💛 وقريب جدًا باقي اللغات.\n\nتغيّري لغة التطبيق إزاي؟\n١. اضغطي على الإشعار ده، أو على «حسابي» 👤 فوق في الرئيسية\n٢. اضغطي «اللغة»\n٣. اختاري English\n\nوترجعي للعربي بنفس الطريقة في أي وقت 🤍",
-    "at": "2026-12-26T09:09:35.986Z",
-    "r": "#/account"
    }
   ],
   "en": [
+   {
+    "t": "How many times did you hear “Mama” today? 😄🤍",
+    "b": "For a toy that fell, for some water, for nothing at all… just to be sure you are there 🤍\nAnd if your little one is too young for words, those eyes say it every time they look for you.\n\nGetting tired of being called all day is normal. It does not mean you love any less. If you need a moment before you answer, take it, then smile 💛\n\nWishing you a gentle evening 🌷",
+    "at": "2026-12-27T15:56:19.301Z"
+   },
    {
     "t": "Not even the bathroom door stays closed? 🚪😄",
     "b": "Two minutes alone, then a little knock and a small voice calling “Mama” 🤍\nTo your little one, the best place in the world is next to you.\n\nWanting some time to yourself is completely normal. If someone can sit with your child today, take ten unhurried minutes 💛\n\nWishing you a calm mind and a rested heart 🌷",
@@ -106,15 +110,14 @@
     "t": "Walked into a room and forgot why? 😅🤍",
     "b": "You look for your phone while it is in your hand, and stand at the open fridge wondering 😄 You are not failing, mama. Your mind carries meals, naps and hugs for someone little all day long. Sit for two minutes and remember nothing at all; what you forgot will come back. Wishing you a light and quiet mind 💛",
     "at": "2026-12-26T12:38:56.115Z"
-   },
-   {
-    "t": "Bobo speaks English now! 🧸💛",
-    "b": "Bobo’s calls, all of Bobo’s games and the bedtime stories now have English voices 💛 More languages are coming very soon.\n\nHow to change the app language:\n1. Tap this message, or “My account” 👤 at the top of the home page\n2. Tap “Language”\n3. Choose your language\n\nYou can switch back the same way anytime 🤍",
-    "at": "2026-12-26T09:09:35.986Z",
-    "r": "#/account"
    }
   ],
   "tr": [
+   {
+    "t": "Bugün kaç kez “Anne” dendi? 😄🤍",
+    "b": "Düşen bir oyuncak için, biraz su için, bazen de hiçbir şey için… sadece orada olduğundan emin olmak için 🤍\nHenüz konuşamayacak kadar küçükse, seni arayan gözleriyle söylüyor.\n\nBütün gün çağrılmaktan yorulman çok normal. Bu, daha az sevdiğin anlamına gelmez. Cevap vermeden önce bir ana ihtiyacın varsa al, sonra gülümse 💛\n\nSana huzurlu bir akşam diliyoruz 🌷",
+    "at": "2026-12-27T15:56:19.301Z"
+   },
    {
     "t": "Banyo kapısı bile kapalı kalmıyor mu? 🚪😄",
     "b": "İki dakika yalnız kalıyorsun, sonra kapıda minik bir tıklama ve “Anne” diyen küçük bir ses 🤍\nOnun için dünyanın en güzel yeri senin yanın.\n\nKendine biraz zaman istemen çok normal. Bugün biri yanında durabilirse, acele etmeden on dakika ayır 💛\n\nGönlün rahat, kalbin huzurlu olsun 🌷",
@@ -163,15 +166,14 @@
     "t": "Odaya girip neden geldiğini unuttun mu? 😅🤍",
     "b": "Telefonun elindeyken onu arıyorsun, buzdolabını açıp öylece bakıyorsun 😄 Bu bir eksiklik değil anneciğim; aklın bütün gün minik birinin yemeğini, uykusunu ve sarılmalarını taşıyor. İki dakika otur, hiçbir şey hatırlamaya çalışma; unuttuğun kendiliğinden gelir. Gönlün ferah, günün sakin olsun 💛",
     "at": "2026-12-26T12:38:56.115Z"
-   },
-   {
-    "t": "Bobo artık İngilizce konuşuyor! 🧸💛",
-    "b": "Bobo’nun aramaları, tüm Bobo oyunları ve uyku öncesi masallar artık İngilizce seslendirmeli 💛 Diğer diller de çok yakında.\n\nUygulama dilini değiştirmek için:\n1. Bu bildirime ya da ana sayfanın üstündeki “Hesabım” 👤 düğmesine dokunun\n2. “Dil”e dokunun\n3. English’i seçin\n\nİstediğiniz zaman aynı şekilde geri dönebilirsiniz 🤍",
-    "at": "2026-12-26T09:09:35.986Z",
-    "r": "#/account"
    }
   ],
   "de": [
+   {
+    "t": "Wie oft hast du heute „Mama“ gehört? 😄🤍",
+    "b": "Wegen eines Spielzeugs, wegen Wasser, wegen gar nichts… nur um sicher zu sein, dass du da bist 🤍\nUnd wenn dein Kind noch zu klein zum Sprechen ist, sagen es die Augen, die dich suchen.\n\nVom vielen Rufen müde zu werden ist normal. Es heißt nicht, dass du weniger liebst. Brauchst du einen Moment, bevor du antwortest, dann nimm ihn dir und lächle danach 💛\n\nWir wünschen dir einen sanften Abend 🌷",
+    "at": "2026-12-27T15:56:19.301Z"
+   },
    {
     "t": "Nicht mal die Badtür bleibt zu? 🚪😄",
     "b": "Zwei Minuten allein, dann klopft es leise und ein Stimmchen ruft „Mama“ 🤍\nFür dein Kind ist der schönste Platz der Welt neben dir.\n\nEtwas Zeit für dich zu brauchen ist ganz normal. Wenn heute jemand bei deinem Kind bleiben kann, nimm dir zehn Minuten ohne Eile 💛\n\nWir wünschen dir Ruhe im Kopf und im Herzen 🌷",
@@ -220,15 +222,14 @@
     "t": "Ins Zimmer gegangen und vergessen, warum? 😅🤍",
     "b": "Du suchst dein Handy und hältst es in der Hand, du stehst vor dem offenen Kühlschrank und überlegst 😄 Das ist kein Versagen, liebe Mama. Dein Kopf trägt den ganzen Tag Essen, Schlaf und Umarmungen für jemand Kleinen. Setz dich zwei Minuten hin und denk an nichts; das Vergessene kommt wieder. Wir wünschen dir einen ruhigen Kopf 💛",
     "at": "2026-12-26T12:38:56.115Z"
-   },
-   {
-    "t": "Bobo spricht jetzt Englisch! 🧸💛",
-    "b": "Bobos Anrufe, alle Bobo-Spiele und die Gutenachtgeschichten gibt es jetzt mit englischen Stimmen 💛 Weitere Sprachen kommen sehr bald.\n\nSo änderst du die Sprache der App:\n1. Tippe auf diese Nachricht oder oben auf der Startseite auf „Mein Konto“ 👤\n2. Tippe auf „Sprache“\n3. Wähle English\n\nGenauso kannst du jederzeit zurückwechseln 🤍",
-    "at": "2026-12-26T09:09:35.986Z",
-    "r": "#/account"
    }
   ],
   "fr": [
+   {
+    "t": "Combien de fois as-tu entendu « Maman » aujourd’hui ? 😄🤍",
+    "b": "Pour un jouet tombé, pour un peu d’eau, pour rien du tout… juste pour être sûr que tu es là 🤍\nEt si ton enfant est trop petit pour parler, ses yeux le disent chaque fois qu’ils te cherchent.\n\nÊtre fatiguée d’être appelée toute la journée est normal. Cela ne veut pas dire que tu aimes moins. S’il te faut un instant avant de répondre, prends-le, puis souris 💛\n\nOn te souhaite une douce soirée 🌷",
+    "at": "2026-12-27T15:56:19.301Z"
+   },
    {
     "t": "Même la porte de la salle de bain ne reste pas fermée ? 🚪😄",
     "b": "Deux minutes seule, puis un petit coup à la porte et une petite voix qui appelle « Maman » 🤍\nPour ton enfant, le plus bel endroit du monde est près de toi.\n\nAvoir besoin d’un peu de temps à toi est tout à fait normal. Si quelqu’un peut rester avec lui aujourd’hui, prends dix minutes sans te presser 💛\n\nOn te souhaite l’esprit calme et le cœur léger 🌷",
@@ -277,15 +278,14 @@
     "t": "Entrée dans une pièce sans savoir pourquoi ? 😅🤍",
     "b": "Tu cherches ton téléphone alors qu’il est dans ta main, et tu restes devant le frigo ouvert 😄 Tu ne fais rien de mal, maman. Ta tête porte toute la journée les repas, les siestes et les câlins d’un tout-petit. Assieds-toi deux minutes sans penser à rien ; ce que tu as oublié reviendra. On te souhaite un esprit léger 💛",
     "at": "2026-12-26T12:38:56.115Z"
-   },
-   {
-    "t": "Bobo parle anglais maintenant ! 🧸💛",
-    "b": "Les appels de Bobo, tous les jeux de Bobo et les histoires du soir ont maintenant des voix en anglais 💛 Les jeux de Bobo parlent aussi déjà français, et la suite arrive très bientôt.\n\nPour changer la langue de l’application :\n1. Touchez ce message, ou « Mon compte » 👤 en haut de l’accueil\n2. Touchez « Langue »\n3. Choisissez English\n\nVous pouvez revenir au français de la même façon, à tout moment 🤍",
-    "at": "2026-12-26T09:09:35.986Z",
-    "r": "#/account"
    }
   ],
   "pt": [
+   {
+    "t": "Quantas vezes você ouviu “Mamãe” hoje? 😄🤍",
+    "b": "Por um brinquedo que caiu, por um pouco de água, por nada… só para ter certeza de que você está ali 🤍\nE se o seu bebê ainda é pequeno para falar, os olhinhos dizem isso toda vez que procuram você.\n\nCansar de ser chamada o dia todo é normal. Não quer dizer que você ama menos. Se precisar de um instante antes de responder, respire e depois sorria 💛\n\nDesejamos uma noite tranquila para você 🌷",
+    "at": "2026-12-27T15:56:19.301Z"
+   },
    {
     "t": "Nem a porta do banheiro fica fechada? 🚪😄",
     "b": "Dois minutos sozinha e logo vem uma batidinha na porta e uma vozinha chamando “Mamãe” 🤍\nPara o seu filho, o melhor lugar do mundo é pertinho de você.\n\nPrecisar de um tempo só seu é muito normal. Se alguém puder ficar com ele hoje, tire dez minutos sem pressa 💛\n\nDesejamos calma na mente e paz no coração 🌷",
@@ -334,15 +334,14 @@
     "t": "Entrou no quarto e esqueceu por quê? 😅🤍",
     "b": "Você procura o celular com ele na mão e fica parada diante da geladeira aberta 😄 Isso não é falha, mamãe. Sua cabeça carrega o dia todo a comida, o sono e os abraços de alguém pequenino. Sente dois minutinhos sem lembrar de nada; o que você esqueceu volta sozinho. Que sua mente fique leve e seu dia, tranquilo 💛",
     "at": "2026-12-26T12:38:56.115Z"
-   },
-   {
-    "t": "O Bobo agora fala inglês! 🧸💛",
-    "b": "As chamadas do Bobo, todos os jogos do Bobo e as histórias para dormir agora têm vozes em inglês 💛 Outros idiomas chegam muito em breve.\n\nComo mudar o idioma do app:\n1. Toque nesta mensagem ou em “Minha conta” 👤 no topo da página inicial\n2. Toque em “Idioma”\n3. Escolha English\n\nVocê pode voltar do mesmo jeito quando quiser 🤍",
-    "at": "2026-12-26T09:09:35.986Z",
-    "r": "#/account"
    }
   ],
   "zh": [
+   {
+    "t": "今天听到了多少声“妈妈”？😄🤍",
+    "b": "玩具掉了要叫，想喝水要叫，什么事都没有也要叫……只是想确认你在身边 🤍\n如果宝宝还不会说话，那双寻找你的眼睛，就是在叫你。\n\n被叫了一整天，觉得累很正常，这不代表你的爱少了。回答之前如果需要缓一缓，就停一下，再对宝宝笑一笑 💛\n\n愿你有一个温柔的夜晚 🌷",
+    "at": "2026-12-27T15:56:19.301Z"
+   },
    {
     "t": "连洗手间的门都关不上？🚪😄",
     "b": "刚独处两分钟，门外就传来轻轻的敲门声，还有小小的一声“妈妈” 🤍\n在宝宝心里，世界上最好的地方就是你身边。\n\n想要一点自己的时间，再正常不过了。今天如果有人能陪陪宝宝，就给自己十分钟，慢慢来 💛\n\n愿你安心，也愿你好好休息 🌷",
@@ -391,15 +390,14 @@
     "t": "走进房间却忘了要做什么？😅🤍",
     "b": "手里拿着手机还在找手机，打开冰箱却站着发呆 😄 妈妈，这不是你做得不好。你的脑子里一整天都装着小宝贝的吃饭、睡觉和抱抱。坐下来两分钟，什么都不用想，忘掉的事自己会想起来。愿你心里轻松，今天安安静静 💛",
     "at": "2026-12-26T12:38:56.115Z"
-   },
-   {
-    "t": "Bobo 会说英语啦！🧸💛",
-    "b": "Bobo 的来电、所有 Bobo 游戏和睡前故事现在都有英语配音了 💛 其他语言也很快就来。\n\n如何更改应用语言：\n1. 点击这条消息，或首页顶部的“我的账号”👤\n2. 点击“语言”\n3. 选择 English\n\n随时可以用同样的方法换回来 🤍",
-    "at": "2026-12-26T09:09:35.986Z",
-    "r": "#/account"
    }
   ],
   "nl": [
+   {
+    "t": "Hoe vaak heb je vandaag “Mama” gehoord? 😄🤍",
+    "b": "Om speelgoed dat viel, om wat water, om helemaal niets… gewoon om zeker te weten dat je er bent 🤍\nEn is je kleintje nog te jong om te praten, dan zeggen die oogjes het telkens als ze je zoeken.\n\nMoe worden van al dat roepen is normaal. Het betekent niet dat je minder van je kind houdt. Heb je even een moment nodig voor je antwoordt? Neem het, en lach daarna 💛\n\nWe wensen je een zachte avond 🌷",
+    "at": "2026-12-27T15:56:19.301Z"
+   },
    {
     "t": "Blijft zelfs de badkamerdeur niet dicht? 🚪😄",
     "b": "Twee minuten alleen, en dan een klopje op de deur en een stemmetje dat “Mama” roept 🤍\nVoor je kleintje is de fijnste plek ter wereld naast jou.\n\nBehoefte aan wat tijd voor jezelf is heel normaal. Kan er vandaag iemand bij je kind blijven? Neem dan tien minuten zonder haast 💛\n\nWe wensen je rust in je hoofd en in je hart 🌷",
@@ -448,14 +446,8 @@
     "t": "De kamer in gelopen en vergeten waarom? 😅🤍",
     "b": "Je zoekt je telefoon terwijl je hem vasthoudt, en staat te staren in de open koelkast 😄 Je doet niets fout, mama. Je hoofd draagt de hele dag eten, slaapjes en knuffels voor iemand kleins. Ga twee minuten zitten en denk even nergens aan; wat je vergat komt vanzelf terug. We wensen je een licht en rustig hoofd 💛",
     "at": "2026-12-26T12:38:56.115Z"
-   },
-   {
-    "t": "Bobo spreekt nu Engels! 🧸💛",
-    "b": "Bobo’s telefoontjes, alle Bobo-spelletjes en de verhaaltjes voor het slapengaan hebben nu Engelse stemmen 💛 Andere talen komen heel binnenkort.\n\nZo verander je de taal van de app:\n1. Tik op dit bericht of op “Mijn account” 👤 bovenaan de startpagina\n2. Tik op “Taal”\n3. Kies English\n\nJe kunt altijd op dezelfde manier terug 🤍",
-    "at": "2026-12-26T09:09:35.986Z",
-    "r": "#/account"
    }
   ]
  },
- "updated": "2026-12-27T12:43:52.327Z"
+ "updated": "2026-12-27T15:56:19.301Z"
 }
