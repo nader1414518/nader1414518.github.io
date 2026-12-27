@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "حتى باب الحمّام مابيتقفلش عليكي؟ 🚪😄",
+    "b": "دقيقتين بس لوحدك، وتلاقي خبط على الباب وصوت صغير بينادي «ماما» 🤍\nهو مش بيضايقك، هو بس شايف إن أحلى مكان في الدنيا جنبك.\n\nوطبيعي جدًا إنك محتاجة شوية وقت ليكي. لو حد يقدر يقعد معاه النهارده، خدي عشر دقايق من غير استعجال 💛\n\nربنا يهدّي بالك ويريّح قلبك 🌷",
+    "at": "2026-12-27T12:43:52.327Z"
+   },
+   {
     "t": "قهوتك بردت وانتي لسه ماشربتيهاش؟ ☕🤍",
     "b": "سخّنتيها مرتين، وكل مرة حد صغير ناداكي 😄\nانتي مش متأخرة ومش مقصّرة، انتي بس بتحطي حد بتحبيه الأول.\n\nسخّنيها كمان مرة، واشربيها المرة دي وانتي قاعدة. الدقايق دي من حقك 💛\n\nربنا يديكي الصحة وراحة البال، ويفرّح قلبك بضحكته 🌷",
     "at": "2026-12-27T09:50:02.937Z"
@@ -50,14 +55,14 @@
     "b": "مكالمات بوبو، وكل ألعاب بوبو، وحكايات قبل النوم بقوا بأصوات بالإنجليزي كمان 💛 وقريب جدًا باقي اللغات.\n\nتغيّري لغة التطبيق إزاي؟\n١. اضغطي على الإشعار ده، أو على «حسابي» 👤 فوق في الرئيسية\n٢. اضغطي «اللغة»\n٣. اختاري English\n\nوترجعي للعربي بنفس الطريقة في أي وقت 🤍",
     "at": "2026-12-26T09:09:35.986Z",
     "r": "#/account"
-   },
-   {
-    "t": "أول وش بيدوّر عليه الصبح 🥰☀️",
-    "b": "شعرك منكوش، وعينيكي لسه نعسانة، والبيجامة عليها بقعة لبن… وهو شايفك أحلى حد في الدنيا 🤍 مش مستني منك تكوني جاهزة ولا مرتبة يا ماما، كفاية إنك موجودة. ابدئي يومك على مهلك، حاجة واحدة وبعدها التانية. ربنا يصبّحك بالراحة ويفرّح قلبك بيه 🤲",
-    "at": "2026-12-26T07:34:44.762Z"
    }
   ],
   "en": [
+   {
+    "t": "Not even the bathroom door stays closed? 🚪😄",
+    "b": "Two minutes alone, then a little knock and a small voice calling “Mama” 🤍\nTo your little one, the best place in the world is next to you.\n\nWanting some time to yourself is completely normal. If someone can sit with your child today, take ten unhurried minutes 💛\n\nWishing you a calm mind and a rested heart 🌷",
+    "at": "2026-12-27T12:43:52.327Z"
+   },
    {
     "t": "Has your coffee gone cold again? ☕🤍",
     "b": "You warmed it up twice, and each time someone little called you 😄\nYou are not behind and you are not failing. You just put someone you love first.\n\nWarm it up once more, and drink it sitting down this time. These few minutes are yours 💛\n\nWishing you health, a calm mind and lots of baby laughs today 🌷",
@@ -107,14 +112,14 @@
     "b": "Bobo’s calls, all of Bobo’s games and the bedtime stories now have English voices 💛 More languages are coming very soon.\n\nHow to change the app language:\n1. Tap this message, or “My account” 👤 at the top of the home page\n2. Tap “Language”\n3. Choose your language\n\nYou can switch back the same way anytime 🤍",
     "at": "2026-12-26T09:09:35.986Z",
     "r": "#/account"
-   },
-   {
-    "t": "The first face he looks for 🥰☀️",
-    "b": "Messy hair, sleepy eyes, a milk stain on your pyjamas… and to your little one you are the loveliest person in the world 🤍 You don't have to look ready or have it all together, mama. Being there is enough. Start slowly, one thing and then the next. May your morning be gentle and your heart full.",
-    "at": "2026-12-26T07:34:44.762Z"
    }
   ],
   "tr": [
+   {
+    "t": "Banyo kapısı bile kapalı kalmıyor mu? 🚪😄",
+    "b": "İki dakika yalnız kalıyorsun, sonra kapıda minik bir tıklama ve “Anne” diyen küçük bir ses 🤍\nOnun için dünyanın en güzel yeri senin yanın.\n\nKendine biraz zaman istemen çok normal. Bugün biri yanında durabilirse, acele etmeden on dakika ayır 💛\n\nGönlün rahat, kalbin huzurlu olsun 🌷",
+    "at": "2026-12-27T12:43:52.327Z"
+   },
    {
     "t": "Kahven yine mi soğudu? ☕🤍",
     "b": "İki kez ısıttın, her seferinde minik biri seni çağırdı 😄\nGeride kalmadın, eksik de değilsin. Sadece sevdiğin birini öne koyuyorsun.\n\nBir kez daha ısıt ve bu sefer oturarak iç. Bu birkaç dakika senin hakkın 💛\n\nSana sağlık, huzur ve bol bebek gülüşü diliyoruz 🌷",
@@ -164,14 +169,14 @@
     "b": "Bobo’nun aramaları, tüm Bobo oyunları ve uyku öncesi masallar artık İngilizce seslendirmeli 💛 Diğer diller de çok yakında.\n\nUygulama dilini değiştirmek için:\n1. Bu bildirime ya da ana sayfanın üstündeki “Hesabım” 👤 düğmesine dokunun\n2. “Dil”e dokunun\n3. English’i seçin\n\nİstediğiniz zaman aynı şekilde geri dönebilirsiniz 🤍",
     "at": "2026-12-26T09:09:35.986Z",
     "r": "#/account"
-   },
-   {
-    "t": "Sabah ilk aradığı yüz 🥰☀️",
-    "b": "Saçın dağınık, gözlerin uykulu, pijamanda süt lekesi… ama yavrun için dünyanın en güzel insanı sensin 🤍 Hazır ya da düzenli görünmene gerek yok anneciğim, yanında olman yeter. Güne yavaşça başla, önce bir şey, sonra diğeri. Sabahın huzurlu, kalbin neşe dolu olsun.",
-    "at": "2026-12-26T07:34:44.762Z"
    }
   ],
   "de": [
+   {
+    "t": "Nicht mal die Badtür bleibt zu? 🚪😄",
+    "b": "Zwei Minuten allein, dann klopft es leise und ein Stimmchen ruft „Mama“ 🤍\nFür dein Kind ist der schönste Platz der Welt neben dir.\n\nEtwas Zeit für dich zu brauchen ist ganz normal. Wenn heute jemand bei deinem Kind bleiben kann, nimm dir zehn Minuten ohne Eile 💛\n\nWir wünschen dir Ruhe im Kopf und im Herzen 🌷",
+    "at": "2026-12-27T12:43:52.327Z"
+   },
    {
     "t": "Ist dein Kaffee schon wieder kalt? ☕🤍",
     "b": "Zweimal aufgewärmt, und jedes Mal hat dich jemand Kleines gerufen 😄\nDu hinkst nicht hinterher und du machst nichts falsch. Du stellst nur jemanden, den du liebst, an die erste Stelle.\n\nWärm ihn noch einmal auf und trink ihn diesmal im Sitzen. Diese paar Minuten gehören dir 💛\n\nWir wünschen dir Gesundheit, Ruhe und viel Babylachen 🌷",
@@ -221,14 +226,14 @@
     "b": "Bobos Anrufe, alle Bobo-Spiele und die Gutenachtgeschichten gibt es jetzt mit englischen Stimmen 💛 Weitere Sprachen kommen sehr bald.\n\nSo änderst du die Sprache der App:\n1. Tippe auf diese Nachricht oder oben auf der Startseite auf „Mein Konto“ 👤\n2. Tippe auf „Sprache“\n3. Wähle English\n\nGenauso kannst du jederzeit zurückwechseln 🤍",
     "at": "2026-12-26T09:09:35.986Z",
     "r": "#/account"
-   },
-   {
-    "t": "Das erste Gesicht, das es sucht 🥰☀️",
-    "b": "Zerzauste Haare, müde Augen, ein Milchfleck auf dem Schlafanzug… und für dein Kind bist du der schönste Mensch der Welt 🤍 Du musst nicht perfekt aussehen oder alles im Griff haben, Mama. Dass du da bist, genügt. Fang langsam an, eins nach dem anderen. Hab einen sanften Morgen und ein frohes Herz.",
-    "at": "2026-12-26T07:34:44.762Z"
    }
   ],
   "fr": [
+   {
+    "t": "Même la porte de la salle de bain ne reste pas fermée ? 🚪😄",
+    "b": "Deux minutes seule, puis un petit coup à la porte et une petite voix qui appelle « Maman » 🤍\nPour ton enfant, le plus bel endroit du monde est près de toi.\n\nAvoir besoin d’un peu de temps à toi est tout à fait normal. Si quelqu’un peut rester avec lui aujourd’hui, prends dix minutes sans te presser 💛\n\nOn te souhaite l’esprit calme et le cœur léger 🌷",
+    "at": "2026-12-27T12:43:52.327Z"
+   },
    {
     "t": "Ton café a encore refroidi ? ☕🤍",
     "b": "Tu l’as réchauffé deux fois, et chaque fois un petit quelqu’un t’a appelée 😄\nTu n’es pas en retard et tu ne fais rien de mal. Tu fais juste passer en premier quelqu’un que tu aimes.\n\nRéchauffe-le encore une fois, et bois-le assise. Ces quelques minutes sont à toi 💛\n\nNous te souhaitons la santé, le calme et plein de rires de bébé 🌷",
@@ -278,14 +283,14 @@
     "b": "Les appels de Bobo, tous les jeux de Bobo et les histoires du soir ont maintenant des voix en anglais 💛 Les jeux de Bobo parlent aussi déjà français, et la suite arrive très bientôt.\n\nPour changer la langue de l’application :\n1. Touchez ce message, ou « Mon compte » 👤 en haut de l’accueil\n2. Touchez « Langue »\n3. Choisissez English\n\nVous pouvez revenir au français de la même façon, à tout moment 🤍",
     "at": "2026-12-26T09:09:35.986Z",
     "r": "#/account"
-   },
-   {
-    "t": "Le premier visage qu'il cherche 🥰☀️",
-    "b": "Cheveux en bataille, yeux encore endormis, une tache de lait sur le pyjama… et pour ton petit, tu es la plus belle personne au monde 🤍 Pas besoin d'être prête ni parfaite, maman. Ta présence suffit. Commence doucement, une chose après l'autre. Que ta matinée soit douce et ton cœur léger.",
-    "at": "2026-12-26T07:34:44.762Z"
    }
   ],
   "pt": [
+   {
+    "t": "Nem a porta do banheiro fica fechada? 🚪😄",
+    "b": "Dois minutos sozinha e logo vem uma batidinha na porta e uma vozinha chamando “Mamãe” 🤍\nPara o seu filho, o melhor lugar do mundo é pertinho de você.\n\nPrecisar de um tempo só seu é muito normal. Se alguém puder ficar com ele hoje, tire dez minutos sem pressa 💛\n\nDesejamos calma na mente e paz no coração 🌷",
+    "at": "2026-12-27T12:43:52.327Z"
+   },
    {
     "t": "O café esfriou de novo? ☕🤍",
     "b": "Você esquentou duas vezes, e nas duas alguém pequenininho te chamou 😄\nVocê não está atrasada nem falhando. Só está colocando em primeiro lugar alguém que ama.\n\nEsquente mais uma vez e, agora, beba sentada. Esses minutinhos são seus 💛\n\nDesejamos saúde, paz e muitas risadas de bebê para você 🌷",
@@ -335,14 +340,14 @@
     "b": "As chamadas do Bobo, todos os jogos do Bobo e as histórias para dormir agora têm vozes em inglês 💛 Outros idiomas chegam muito em breve.\n\nComo mudar o idioma do app:\n1. Toque nesta mensagem ou em “Minha conta” 👤 no topo da página inicial\n2. Toque em “Idioma”\n3. Escolha English\n\nVocê pode voltar do mesmo jeito quando quiser 🤍",
     "at": "2026-12-26T09:09:35.986Z",
     "r": "#/account"
-   },
-   {
-    "t": "O primeiro rosto que ele procura 🥰☀️",
-    "b": "Cabelo despenteado, olhos com sono, uma mancha de leite no pijama… e para o seu pequeno você é a pessoa mais linda do mundo 🤍 Não precisa estar pronta nem ter tudo em ordem, mamãe. Você estar ali já basta. Comece devagar, uma coisa de cada vez. Que sua manhã seja leve e seu coração feliz.",
-    "at": "2026-12-26T07:34:44.762Z"
    }
   ],
   "zh": [
+   {
+    "t": "连洗手间的门都关不上？🚪😄",
+    "b": "刚独处两分钟，门外就传来轻轻的敲门声，还有小小的一声“妈妈” 🤍\n在宝宝心里，世界上最好的地方就是你身边。\n\n想要一点自己的时间，再正常不过了。今天如果有人能陪陪宝宝，就给自己十分钟，慢慢来 💛\n\n愿你安心，也愿你好好休息 🌷",
+    "at": "2026-12-27T12:43:52.327Z"
+   },
    {
     "t": "咖啡又放凉了吗？☕🤍",
     "b": "热了两次，每次都有个小家伙在叫你 😄\n你没有落后，也没有做得不好，你只是把最爱的人放在了前面。\n\n再热一次吧，这回坐下来慢慢喝。这几分钟属于你 💛\n\n愿你健康、安心，今天听到宝宝满满的笑声 🌷",
@@ -392,14 +397,14 @@
     "b": "Bobo 的来电、所有 Bobo 游戏和睡前故事现在都有英语配音了 💛 其他语言也很快就来。\n\n如何更改应用语言：\n1. 点击这条消息，或首页顶部的“我的账号”👤\n2. 点击“语言”\n3. 选择 English\n\n随时可以用同样的方法换回来 🤍",
     "at": "2026-12-26T09:09:35.986Z",
     "r": "#/account"
-   },
-   {
-    "t": "宝宝早上最先找的那张脸 🥰☀️",
-    "b": "头发乱乱的，眼睛还困着，睡衣上还有奶渍……可在宝宝眼里，你是世界上最好看的人 🤍 妈妈，你不用打扮好，也不用样样都安排妥当，你在身边就够了。慢慢开始今天，一件一件来。愿你的早晨轻松，心里满是欢喜。",
-    "at": "2026-12-26T07:34:44.762Z"
    }
   ],
   "nl": [
+   {
+    "t": "Blijft zelfs de badkamerdeur niet dicht? 🚪😄",
+    "b": "Twee minuten alleen, en dan een klopje op de deur en een stemmetje dat “Mama” roept 🤍\nVoor je kleintje is de fijnste plek ter wereld naast jou.\n\nBehoefte aan wat tijd voor jezelf is heel normaal. Kan er vandaag iemand bij je kind blijven? Neem dan tien minuten zonder haast 💛\n\nWe wensen je rust in je hoofd en in je hart 🌷",
+    "at": "2026-12-27T12:43:52.327Z"
+   },
    {
     "t": "Is je koffie weer koud geworden? ☕🤍",
     "b": "Je hebt hem twee keer opgewarmd, en elke keer riep er een kleintje 😄\nJe loopt niet achter en je doet niets fout. Je zet gewoon iemand van wie je houdt op de eerste plaats.\n\nWarm hem nog één keer op en drink hem nu zittend. Deze paar minuten zijn van jou 💛\n\nWe wensen je gezondheid, rust en veel babylachjes 🌷",
@@ -449,13 +454,8 @@
     "b": "Bobo’s telefoontjes, alle Bobo-spelletjes en de verhaaltjes voor het slapengaan hebben nu Engelse stemmen 💛 Andere talen komen heel binnenkort.\n\nZo verander je de taal van de app:\n1. Tik op dit bericht of op “Mijn account” 👤 bovenaan de startpagina\n2. Tik op “Taal”\n3. Kies English\n\nJe kunt altijd op dezelfde manier terug 🤍",
     "at": "2026-12-26T09:09:35.986Z",
     "r": "#/account"
-   },
-   {
-    "t": "Het eerste gezicht dat je kindje zoekt 🥰☀️",
-    "b": "Warrig haar, slaperige ogen, een melkvlek op je pyjama… en voor je kleintje ben jij de mooiste mens van de wereld 🤍 Je hoeft er niet verzorgd uit te zien of alles op orde te hebben, mama. Dat je er bent, is genoeg. Begin rustig, één ding tegelijk. Een zachte ochtend en een blij hart gewenst.",
-    "at": "2026-12-26T07:34:44.762Z"
    }
   ]
  },
- "updated": "2026-12-27T09:50:02.937Z"
+ "updated": "2026-12-27T12:43:52.327Z"
 }
