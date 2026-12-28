@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "قمتي من تحت البطانية الدافية عشانه؟ 🧣🌙",
+    "b": "الأرض ساقعة، والبيت كله نايم، وانتي قمتي من أول صوت من غير ما تفكري 🤍\n\nمحدش شايف التعب ده دلوقتي، بس إحنا عارفينه وحاسين بيكي. ولو زهقتي أو دمعتك قريبة، ده تعب مش تقصير.\n\nالبسي شراب تقيل، وحطي حاجة على كتافك، واشربي حاجة دافية على مهلك.\n\nربنا يدفّي قلبك، وينيّمه نومة هنية، ويعوّضك عن كل ليلة سهرتيها 🤲💛",
+    "at": "2026-12-28T00:09:12.109Z"
+   },
+   {
     "t": "عايز مية، وبوسة، وحكاية كمان؟ 😄🌙",
     "b": "كل ما تقولي «خلاص هننام» يطلع له طلب جديد 🤍\nهو مش بيعاندك، هو بس مش عايز يومه معاكي يخلص.\nولو صبرك خلص قبل الحكاية الأخيرة، ده طبيعي بعد يوم طويل. بوسة و«تصبح على خير» كفاية جدًا.\nربنا يهدّي ليلك ويريّح قلبك يا ماما 🌙",
     "at": "2026-12-27T20:33:44.995Z"
@@ -49,15 +54,14 @@
     "b": "ألعاب بوبو ومكالماته وحكايات قبل النوم بقوا بأصوات بالإنجليزي والفرنساوي، عشان طفلك يسمع اللغة ويتعلمها وهو مبسوط 💛\n\nجرّبيها دلوقتي:\n١. اضغطي على الإشعار ده، أو على «حسابي» 👤 فوق في الرئيسية\n٢. اضغطي «اللغة»\n٣. اختاري English أو Français\n\nوترجعي للعربي بنفس الطريقة في أي وقت. ولسه هنكمّل باقي اللغات 🤍",
     "at": "2026-12-26T18:32:25.061Z",
     "r": "#/account"
-   },
-   {
-    "t": "هديتك مستنياكي يا ماما 🎁❤️",
-    "b": "٣ أيام بريميوم مجانًا، ومن غير ما تدفعي أي حاجة ❤️\nمن غير إعلانات، والتطبيق يشتغل من غير نت، وألعاب بوبو وحكايات قبل النوم كلها مفتوحة لطفلك 🧸🌙\nلو لسه ماجربتيهاش، افتحي التطبيق ودوسي على زرار بريميوم 👑 فوق في الرئيسية، وبعدها «جرّبيه ٣ أيام مجانًا». جربيها النهارده وافرحوا بيها سوا ❤️",
-    "at": "2026-12-26T18:14:25.756Z",
-    "r": "#/"
    }
   ],
   "en": [
+   {
+    "t": "Up again while everyone sleeps? 🌙🤍",
+    "b": "You heard one little sound and got up without thinking twice.\n\nNobody sees how tired you are right now, but we know, and we are thinking of you. If you feel fed up or close to tears, that is tiredness, not failure.\n\nPut something soft around your shoulders, sip something warm and take it slowly.\n\nWe wish you a calm night and a gentle morning 💛",
+    "at": "2026-12-28T00:09:12.109Z"
+   },
    {
     "t": "Water, a kiss, and one more story? 😄🌙",
     "b": "Every time you say \"sleep now\", a new little request appears 🤍\nIt isn't stubbornness. Your little one just doesn't want the day with you to end.\nAnd if your patience runs out before the last story, that's normal after a long day. A kiss and a good night are plenty.\nWishing you a calm night, mama 🌙",
@@ -106,12 +110,6 @@
     "b": "Bobo’s games, his calls and the bedtime stories now have voices in English and French, so your little one hears the language and learns it while having fun 💛\n\nTry it now:\n1. Tap this message, or “My account” 👤 at the top of the home page\n2. Tap “Language”\n3. Choose English or Français\n\nYou can switch back the same way anytime. More languages are on the way 🤍",
     "at": "2026-12-26T18:32:25.061Z",
     "r": "#/account"
-   },
-   {
-    "t": "Your gift is waiting, Mama 🎁❤️",
-    "b": "3 days of Premium for free, with nothing to pay ❤️\nNo ads, the app works offline, and all of Bobo’s games and bedtime stories are open for your little one 🧸🌙\nIf you haven’t tried it yet, open the app, tap the Premium button 👑 at the top of the home page, then “Try it free for 3 days”. Enjoy it together today ❤️",
-    "at": "2026-12-26T18:14:25.756Z",
-    "r": "#/"
    }
   ],
   "tr": [
@@ -457,5 +455,5 @@
    }
   ]
  },
- "updated": "2026-12-27T20:33:44.995Z"
+ "updated": "2026-12-28T00:09:12.109Z"
 }
