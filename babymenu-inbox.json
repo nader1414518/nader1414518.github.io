@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "كل كلامك النهارده «هم يا جمل» و«بووه»؟ 😄☎️",
+    "b": "من الصبح بتقلّدي أصوات الحيوانات وبتغنّي نفس الأغنية، وما اتكلمتيش كلمتين مع حد كبير 🤍\nطبيعي تحسي إنك وحشتي نفسك يا ماما، وده مش معناه إنك زهقتي منه.\nكلّمي حد بتحبيه خمس دقايق، واحكي عنك انتي مش عنه بس. ربنا يرزقك بحد يسمعك ويطمّن قلبك 🌷",
+    "at": "2026-12-29T12:46:22.587Z"
+   },
+   {
     "t": "فاتتك التجربة ولا خلصت؟ إحنا معاكي 👑💛",
     "b": "🎁 لسه ما أخدتيش التجربة المجانية؟ 3 أيام بريميوم هدية من غير ما تدفعي حاجة. دوسي زرار بريميوم 👑 فوق في الرئيسية وفعّليها.\n\n👑 تجربتك خلصت؟ اشتركي في بيبي منيو بريميوم وكمّلي مع طفلك كل الألعاب والحكايات من غير إعلانات.\n\n💬 قابلتك أي مشكلة في الاشتراك؟ ابعتيلنا على الواتساب أو رسايل الصفحة، هتلاقي الزرارين في صفحة الاشتراك، وهنساعدك خطوة بخطوة 🤍",
     "at": "2026-12-29T10:17:07.559Z",
@@ -50,14 +55,14 @@
     "b": "سوسو كسرت الفازة وهي بتلعب بالكورة.. يا ترى هتقول الحقيقة لماما؟ 🙈\n\n📖 حكاية «سوسو والفازة» بقت مفتوحة لكل الأمهات من غير اشتراك، وبوبو بيحكيها لطفلك بصوته، وفي آخرها سؤال حلو تتكلموا فيه سوا.\n\nافتحي التطبيق دلوقتي، ادخلي «المرح»، وبعدها «حكايات بوبو» 🌟\nولو لسه عليها تاج 👑، سيبي التطبيق مفتوح والنت شغال دقيقة وهتتفتح.",
     "at": "2026-12-28T14:57:02.674Z",
     "r": "#/fun"
-   },
-   {
-    "t": "طلّع كل الحلل من الدولاب؟ 🍲😄",
-    "b": "دقيقة سكوت، وتلاقي الدولاب فاضي والحلل على الأرض وهو بيطبّل بالمعلقة 🤍\nالدوشة دي مش فوضى منك، دي إيدين صغيرة بتكتشف الدنيا وهي مطمنة إنك جنبها.\nسيبيهم شوية يا ماما، واقعدي جنبه خدي نفسك.\nربنا يملا بيتك ضحك وراحة بال 🌷",
-    "at": "2026-12-28T12:55:08.742Z"
    }
   ],
   "en": [
+   {
+    "t": "Has your whole day been “moo” and “peekaboo”? 😄☎️",
+    "b": "Since morning you’ve been making animal sounds and singing the same song, without a proper chat with another grown-up 🤍\nMissing yourself a little is normal, Mama. It doesn’t mean you’re tired of your little one.\nCall someone you love for five minutes, and talk about you too. Wishing you someone who truly listens 🌷",
+    "at": "2026-12-29T12:46:22.587Z"
+   },
    {
     "t": "Missed your free trial, or has it ended? 👑💛",
     "b": "🎁 Haven’t tried it yet? Get 3 days of Premium free, with nothing to pay. Tap the Premium button 👑 at the top of the home page to start.\n\n👑 Has your trial ended? Subscribe to Baby Menu Premium and keep all the games and stories for your child, with no ads.\n\n💬 Any problem subscribing? Write to us on WhatsApp or message our page. Both buttons are on the subscription page, and we’ll help you step by step 🤍",
@@ -106,15 +111,14 @@
     "t": "Every pot out of the cupboard again? 🍲😄",
     "b": "One quiet minute, and the cupboard is empty, the pots are on the floor and a spoon has become a drumstick 🤍\nThis noise isn’t a mess you made. It’s little hands discovering the world because you’re close by.\nLeave the pots for a while, sit down beside the drummer and catch your breath.\nMay your home be full of laughter and peace 🌷",
     "at": "2026-12-28T12:55:08.742Z"
-   },
-   {
-    "t": "Bobo’s stories are here! 📖🧸",
-    "b": "6 new stories to listen to with your child, and games with a new look 💛\n\n🌟 Haven’t tried it yet? Get 3 days of Premium free, with nothing to pay. Tap the Premium button 👑 at the top of the home page, let your child try it, and subscribe afterwards if they love it.\n\n🎁 Is your free trial on? Open the app with internet for a minute and you’ll find everything new in the Fun tab.\n\n👑 Has your trial ended? Subscribe to Baby Menu Premium, and every new thing we add is open for your child to watch and play.",
-    "at": "2026-12-28T10:47:28.194Z",
-    "r": "#/"
    }
   ],
   "tr": [
+   {
+    "t": "Bugün tek sohbetin “möö” ve “ce-ee” mi? 😄☎️",
+    "b": "Sabahtan beri hayvan sesleri çıkarıp aynı şarkıyı söylüyorsun, bir yetişkinle iki çift laf edemedin 🤍\nKendini özlemen çok normal anneciğim, bu ondan bıktığın anlamına gelmez.\nSevdiğin birini beş dakika ara, biraz da kendinden bahset. Seni gönülden dinleyen birileri hep yanında olsun 🌷",
+    "at": "2026-12-29T12:46:22.587Z"
+   },
    {
     "t": "Denemeyi kaçırdın mı, yoksa bitti mi? 👑💛",
     "b": "🎁 Henüz denemedin mi? 3 gün Premium ücretsiz, hiçbir ödeme yok. Başlamak için ana sayfanın üstündeki Premium 👑 düğmesine dokun.\n\n👑 Denemen bitti mi? Baby Menu Premium’a abone ol, çocuğun tüm oyunlara ve masallara reklamsız devam etsin.\n\n💬 Abonelikte sorun mu yaşadın? Bize WhatsApp’tan ya da sayfamızdan yaz. İki düğme de abonelik sayfasında, adım adım yardımcı oluruz 🤍",
@@ -163,15 +167,14 @@
     "t": "Su, bir öpücük ve bir masal daha mı? 😄🌙",
     "b": "Sen \"hadi uyuyalım\" dedikçe yeni bir istek çıkıyor 🤍\nBu inat değil. Miniğin seninle geçen günün bitmesini istemiyor.\nSon masaldan önce sabrın tükenirse, uzun bir günün ardından bu çok normal. Bir öpücük ve iyi geceler yeter de artar.\nHuzurlu bir gece dileriz anneciğim 🌙",
     "at": "2026-12-27T20:33:44.995Z"
-   },
-   {
-    "t": "İki oyun yepyeni görünümde! 👕🔍",
-    "b": "“Bobo’yu giydir” ve “Farkı bul” baştan çizildi 🎨\n\n👕 Bobo’yu giydir: bir oda, bir dolap ve birlikte giydireceğiniz geziler.\n🔍 Farkı bul: bahçe, deniz, çiftlik, mutfak ve gece kampı.\n\nŞimdi “Eğlence” sekmesinde deneyin.\nHâlâ eski görünüm mü var? Uygulamayı internet açıkken bir dakika açık bırak, sonra yeniden aç 💛",
-    "at": "2026-12-27T15:57:08.432Z",
-    "r": "#/fun"
    }
   ],
   "de": [
+   {
+    "t": "Heute nur „Muh“ und „Kuckuck“ gesagt? 😄☎️",
+    "b": "Seit dem Morgen machst du Tiergeräusche und singst dasselbe Lied, ohne ein richtiges Gespräch mit einem Erwachsenen 🤍\nDass du dich selbst ein bisschen vermisst, ist normal, Mama. Es heißt nicht, dass du dein Kind satt hast.\nRuf fünf Minuten jemanden an, den du magst, und erzähl auch von dir. Ich wünsche dir jemanden, der wirklich zuhört 🌷",
+    "at": "2026-12-29T12:46:22.587Z"
+   },
    {
     "t": "Test verpasst oder schon vorbei? 👑💛",
     "b": "🎁 Noch nicht ausprobiert? 3 Tage Premium kostenlos, ohne Zahlung. Tippe oben auf der Startseite auf Premium 👑 und starte.\n\n👑 Ist dein Test vorbei? Mit Baby Menu Premium behält dein Kind alle Spiele und Geschichten, ohne Werbung.\n\n💬 Probleme beim Abonnieren? Schreib uns auf WhatsApp oder über unsere Facebook-Seite. Beide Buttons findest du auf der Abo-Seite, wir helfen dir Schritt für Schritt 🤍",
@@ -220,15 +223,14 @@
     "t": "Wasser, ein Kuss und noch eine Geschichte? 😄🌙",
     "b": "Immer wenn du „jetzt wird geschlafen“ sagst, kommt ein neuer Wunsch 🤍\nDas ist kein Trotz. Dein Kind möchte nur nicht, dass der Tag mit dir endet.\nUnd wenn deine Geduld vor der letzten Geschichte aufgebraucht ist, ist das nach einem langen Tag normal. Ein Kuss und „Gute Nacht“ reichen völlig.\nHab eine ruhige Nacht, Mama 🌙",
     "at": "2026-12-27T20:33:44.995Z"
-   },
-   {
-    "t": "Zwei Spiele im neuen Look! 👕🔍",
-    "b": "„Bobo anziehen“ und „Finde den Unterschied“ sind komplett neu gezeichnet 🎨\n\n👕 Bobo anziehen: ein Zimmer, ein Kleiderschrank und Ausflüge, für die ihr ihn zusammen anzieht.\n🔍 Finde den Unterschied: Garten, Meer, Bauernhof, Küche und Zelten bei Nacht.\n\nProbiert sie jetzt im Bereich „Spaß“ aus.\nNoch das alte Aussehen? Lass die App eine Minute mit Internet offen und öffne sie dann neu 💛",
-    "at": "2026-12-27T15:57:08.432Z",
-    "r": "#/fun"
    }
   ],
   "fr": [
+   {
+    "t": "Toute ta journée en « meuh » et « coucou » ? 😄☎️",
+    "b": "Depuis ce matin, tu imites les animaux et tu chantes la même chanson, sans vraie discussion avec un adulte 🤍\nTe manquer un peu à toi-même, c’est normal, maman. Ça ne veut pas dire que tu en as assez de ton petit.\nAppelle cinq minutes quelqu’un que tu aimes, et parle aussi de toi. Je te souhaite quelqu’un qui t’écoute vraiment 🌷",
+    "at": "2026-12-29T12:46:22.587Z"
+   },
    {
     "t": "Essai manqué ou déjà terminé ? 👑💛",
     "b": "🎁 Pas encore essayé ? 3 jours de Premium offerts, sans rien payer. Touche le bouton Premium 👑 en haut de l’accueil pour commencer.\n\n👑 Ton essai est terminé ? Abonne-toi à Baby Menu Premium et garde tous les jeux et les histoires pour ton enfant, sans publicité.\n\n💬 Un souci pour t’abonner ? Écris-nous sur WhatsApp ou sur notre page. Les deux boutons sont sur la page d’abonnement, et on t’aide pas à pas 🤍",
@@ -278,14 +280,14 @@
     "t": "Un quart d’heure pour une chaussette ? 🧦😄",
     "b": "Tu en mets une, ton enfant enlève l’autre et se sauve en riant 🤍\nTu n’es pas lente et ta journée n’est pas perdue. Avec un petit, le matin avance à son rythme. Respire, riez ensemble une minute, le reste se fera.\nOn te souhaite un matin calme et une maison pleine de rires 💛",
     "at": "2026-12-28T07:33:26.593Z"
-   },
-   {
-    "t": "De l'eau, un bisou et encore une histoire ? 😄🌙",
-    "b": "Chaque fois que tu dis « on dort », une nouvelle demande arrive 🤍\nCe n'est pas du caprice. Ton petit bout ne veut simplement pas que sa journée avec toi se termine.\nEt si ta patience s'épuise avant la dernière histoire, c'est normal après une longue journée. Un bisou et bonne nuit suffisent largement.\nDouce nuit à toi, maman 🌙",
-    "at": "2026-12-27T20:33:44.995Z"
    }
   ],
   "pt": [
+   {
+    "t": "Seu dia inteiro foi “muuu” e “achou”? 😄☎️",
+    "b": "Desde cedo você imita bichinhos e canta a mesma música, sem uma conversa de verdade com outro adulto 🤍\nSentir saudade de si mesma é normal, mamãe. Não quer dizer que você cansou do seu pequeno.\nLigue cinco minutos para alguém querido e fale também de você. Que não falte quem escute o seu coração 🌷",
+    "at": "2026-12-29T12:46:22.587Z"
+   },
    {
     "t": "Perdeu o teste grátis ou ele já acabou? 👑💛",
     "b": "🎁 Ainda não testou? São 3 dias de Premium grátis, sem pagar nada. Toque no botão Premium 👑 no topo da tela inicial para começar.\n\n👑 Seu teste acabou? Assine o Baby Menu Premium e continue com todos os jogos e histórias para o seu filho, sem anúncios.\n\n💬 Algum problema para assinar? Fale com a gente no WhatsApp ou na nossa página. Os dois botões estão na página de assinatura, e ajudamos você passo a passo 🤍",
@@ -334,15 +336,14 @@
     "t": "Água, um beijo e mais uma história? 😄🌙",
     "b": "Sempre que você diz \"agora vamos dormir\", aparece um novo pedido 🤍\nNão é teimosia. Seu pequeno só não quer que o dia com você acabe.\nE se a paciência acabar antes da última história, é normal depois de um dia longo. Um beijo e boa noite já bastam.\nUma noite tranquila para você, mamãe 🌙",
     "at": "2026-12-27T20:33:44.995Z"
-   },
-   {
-    "t": "Dois jogos de cara nova! 👕🔍",
-    "b": "“Vista o Bobo” e “Ache as diferenças” foram redesenhados do zero 🎨\n\n👕 Vista o Bobo: um quarto, um armário e passeios para escolher a roupa juntos.\n🔍 Ache as diferenças: jardim, mar, fazenda, cozinha e acampamento à noite.\n\nExperimentem agora na aba “Diversão”.\nAinda aparece o visual antigo? Deixe o app aberto por um minuto com internet e abra de novo 💛",
-    "at": "2026-12-27T15:57:08.432Z",
-    "r": "#/fun"
    }
   ],
   "zh": [
+   {
+    "t": "今天说的全是“哞哞”和“躲猫猫”？😄☎️",
+    "b": "从早上开始学动物叫、唱同一首歌，还没和大人好好说上几句话 🤍\n妈妈，有点想念从前的自己很正常，这不代表你厌烦了宝宝。\n给喜欢的人打五分钟电话，也聊聊你自己。愿你身边总有人用心听你说话 🌷",
+    "at": "2026-12-29T12:46:22.587Z"
+   },
    {
     "t": "错过了免费试用，还是已经结束了？👑💛",
     "b": "🎁 还没试用？免费体验3天高级版，无需付款。点击首页顶部的高级版按钮 👑 即可开始。\n\n👑 试用已经结束？订阅宝宝菜单高级版，宝宝可以继续玩所有游戏、听所有故事，没有广告。\n\n💬 订阅遇到问题？通过 WhatsApp 或我们的主页给我们留言，两个按钮都在订阅页面，我们会一步一步帮你 🤍",
@@ -391,15 +392,14 @@
     "t": "要喝水、要亲亲、还要再听一个故事？😄🌙",
     "b": "每次你说“该睡觉啦”，小家伙就又冒出一个新要求 🤍\n这不是故意闹脾气，只是舍不得和你在一起的这一天结束。\n如果还没讲到最后一个故事，你的耐心就用完了，忙了一整天，这很正常。一个亲吻、一声晚安，就已经足够。\n愿你今夜安宁，妈妈 🌙",
     "at": "2026-12-27T20:33:44.995Z"
-   },
-   {
-    "t": "两款游戏全新亮相！👕🔍",
-    "b": "“给波波穿衣服”和“找不同”已经全部重新绘制 🎨\n\n👕 给波波穿衣服：有房间、衣柜，还有不同的出门场景，和宝宝一起搭配。\n🔍 找不同：花园、大海、农场、厨房和夜晚露营，让宝宝找找哪里变了。\n\n现在就到“玩乐”里试试吧。\n还是旧的样子？联网打开应用一分钟，再重新打开就好 💛",
-    "at": "2026-12-27T15:57:08.432Z",
-    "r": "#/fun"
    }
   ],
   "nl": [
+   {
+    "t": "Vandaag alleen “boe” en “kiekeboe” gezegd? 😄☎️",
+    "b": "Sinds vanochtend doe je dierengeluiden na en zing je hetzelfde liedje, zonder echt gesprek met een volwassene 🤍\nJezelf een beetje missen is normaal, mama. Het betekent niet dat je genoeg hebt van je kleintje.\nBel vijf minuten iemand van wie je houdt, en vertel ook over jezelf. Ik wens je iemand die echt luistert 🌷",
+    "at": "2026-12-29T12:46:22.587Z"
+   },
    {
     "t": "Proefperiode gemist of al voorbij? 👑💛",
     "b": "🎁 Nog niet geprobeerd? 3 dagen Premium gratis, zonder te betalen. Tik bovenaan de startpagina op Premium 👑 om te beginnen.\n\n👑 Is je proefperiode voorbij? Neem Baby Menu Premium en houd alle spelletjes en verhaaltjes voor je kind, zonder reclame.\n\n💬 Lukt het abonneren niet? Stuur ons een bericht via WhatsApp of onze pagina. Beide knoppen staan op de abonnementspagina, en we helpen je stap voor stap 🤍",
@@ -448,14 +448,8 @@
     "t": "Water, een kus en nog één verhaaltje? 😄🌙",
     "b": "Elke keer als je zegt \"nu slapen\", komt er weer een nieuw verzoekje 🤍\nDat is geen koppigheid. Je kleintje wil gewoon niet dat de dag met jou voorbij is.\nEn als je geduld op is vóór het laatste verhaaltje, is dat normaal na een lange dag. Een kus en welterusten is meer dan genoeg.\nEen rustige nacht, mama 🌙",
     "at": "2026-12-27T20:33:44.995Z"
-   },
-   {
-    "t": "Twee spelletjes in een nieuw jasje! 👕🔍",
-    "b": "“Kleed Bobo aan” en “Zoek de verschillen” zijn helemaal opnieuw getekend 🎨\n\n👕 Kleed Bobo aan: een kamer, een kledingkast en uitjes om hem samen voor aan te kleden.\n🔍 Zoek de verschillen: tuin, zee, boerderij, keuken en kamperen in de nacht.\n\nProbeer ze nu bij “Plezier”.\nNog het oude uiterlijk? Laat de app een minuut open met internet en open hem dan opnieuw 💛",
-    "at": "2026-12-27T15:57:08.432Z",
-    "r": "#/fun"
    }
   ]
  },
- "updated": "2026-12-29T10:17:07.559Z"
+ "updated": "2026-12-29T12:46:22.587Z"
 }
