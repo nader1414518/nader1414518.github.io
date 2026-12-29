@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "بخصوص تحديثات بيبي منيو 🤍",
+    "b": "نتمنى ما تكونوش انزعجتوا من كتر التحديثات. كنا بنحاول قدر الإمكان نوصل بالتطبيق لأفضل نتيجة ترضينا وترضيكم، وكنا ومازلنا في مرحلة التطوير.\nومن بعد النهارده، هنحدد يوم واحد بس في الأسبوع للتحديثات.\nشكرًا لصبركم وثقتكم فينا 🌷",
+    "at": "2026-12-29T14:57:38.912Z"
+   },
+   {
     "t": "دوستي على مكعب وانتي حافية؟ 🧱😅",
     "b": "لمّيتي اللعب من على الأرض عشر مرات النهارده، ولسه في مكعب مستنيكي في نص الصالة 🤍\nالبيت المكركب ده مش تقصير منك يا ماما، ده بيت فيه طفل بيلعب ومبسوط.\nسيبي اللعب مكانه شوية، واقعدي وارفعي رجلك دقيقتين. ربنا يريّح جسمك، ويملا بيتك ضحك 🌷",
     "at": "2026-12-29T14:18:03.456Z"
@@ -49,14 +54,14 @@
     "t": "بتراجعي يومك كله قبل ما تنامي؟ 💭🌙",
     "b": "زعقت ليه؟ وكان المفروض أعمل إيه؟ وكل ده وهو نايم جنبك في سلام 🤍\nهو مش فاكر اللحظة اللي اتعصبتي فيها قد ما فاكر حضنك بعدها.\nالليلة افتكري حاجة واحدة حلوة حصلت بينكم، وسيبي الباقي يعدّي.\nعملتي اللي تقدري عليه يا ماما، وده كتير قوي. ربنا يريّح قلبك وتصبحي على خير 🌷",
     "at": "2026-12-28T19:46:41.515Z"
-   },
-   {
-    "t": "بتطبخي وهو ماسك في رجلك؟ 🍳🤍",
-    "b": "بتقلّبي الأكل بإيد، وتطبطبي عليه بالإيد التانية، وتمشي بيه خطوة خطوة في المطبخ 😄\nهو مش بيعطّلك، انتي بس وحشتيه، ومستني دوره في حضنك.\nلو العشا طلع بسيط النهارده، يبقى كفاية قوي يا ماما.\nربنا يبارك في إيديكي ويملا بيتك دفا وحنان 🌷",
-    "at": "2026-12-28T16:47:51.149Z"
    }
   ],
   "en": [
+   {
+    "t": "About Baby Menu updates 🤍",
+    "b": "We hope the many updates haven’t bothered you. We’ve been doing our best to make the app as good as it can be, for you and for us, and we are still developing it.\nAfter today, we’ll keep updates to just one day a week.\nThank you for your patience and trust 🌷",
+    "at": "2026-12-29T14:57:38.912Z"
+   },
    {
     "t": "Stepped on a toy block barefoot? 🧱😅",
     "b": "You’ve picked up the toys ten times today, and there’s still a block waiting for you in the middle of the room 🤍\nA messy home isn’t a failing, Mama. It’s a home where a child is happily playing.\nLeave the toys for a while, sit down and put your feet up for two minutes. Wishing you rest and a home full of laughter 🌷",
@@ -104,15 +109,14 @@
     "t": "Cooking with a little one on your leg? 🍳🤍",
     "b": "One hand stirs, the other pats a little head, and you shuffle around the kitchen together 😄\nYour child isn’t slowing you down, just missing you and waiting for a turn in your arms.\nIf dinner is simple tonight, that is more than enough, Mama.\nMay your home be full of warmth and tenderness 🌷",
     "at": "2026-12-28T16:47:51.149Z"
-   },
-   {
-    "t": "A little story about telling the truth 🐿️💛",
-    "b": "Soso broke the vase while playing ball… will she tell Mama the truth? 🙈\n\n📖 “Soso and the Vase” is now open to every mom with no subscription. Listen to it with your child, then talk about the question at the end.\n\nOpen the app now, go to Fun, then “Bobo’s stories” 🌟\nStill see a crown 👑 on it? Keep the app open with internet for a minute and it will unlock.",
-    "at": "2026-12-28T14:57:02.674Z",
-    "r": "#/fun"
    }
   ],
   "tr": [
+   {
+    "t": "Baby Menu güncellemeleri hakkında 🤍",
+    "b": "Umarız sık güncellemeler seni rahatsız etmemiştir. Uygulamayı hem senin hem bizim için en iyi hâline getirmeye çalışıyoruz ve hâlâ geliştirme aşamasındayız.\nBugünden sonra güncellemeleri haftada yalnızca bir güne indireceğiz.\nSabrın ve güvenin için teşekkür ederiz 🌷",
+    "at": "2026-12-29T14:57:38.912Z"
+   },
    {
     "t": "Yalın ayak bir küpe mi bastın? 🧱😅",
     "b": "Bugün oyuncakları on kez topladın, ama odanın ortasında seni bekleyen bir küp hâlâ var 🤍\nDağınık ev senin eksiğin değil anneciğim, içinde mutlu bir çocuğun oynadığı evdir.\nOyuncakları biraz bırak, otur ve iki dakika ayaklarını uzat. Bedenin dinlensin, evin kahkahayla dolsun 🌷",
@@ -161,14 +165,14 @@
     "b": "Çocuğunuz için 6 yeni masal ve yeni görünümlü oyunlar 💛\n\n🌟 Henüz denemedin mi? 3 gün Premium ücretsiz, hiçbir ödeme yok. Ana sayfanın üstündeki Premium 👑 düğmesine dokun, çocuğun denesin, beğenirse sonra abone ol.\n\n🎁 Ücretsiz denemen sürüyor mu? Uygulamayı internet açıkken bir dakika aç, yeni olan her şey “Eğlence” sekmesinde.\n\n👑 Denemen bitti mi? Baby Menu Premium ile eklediğimiz her yenilik çocuğuna açık olur, izler ve oynar.",
     "at": "2026-12-28T10:47:28.194Z",
     "r": "#/"
-   },
-   {
-    "t": "Tek bir çorap için on beş dakika mı? 🧦😄",
-    "b": "Birini giydirirsin, öbürünü çıkarıp gülerek kaçar 🤍\nYavaş değilsin, günün de boşa gitmiyor. Küçük bir çocukla sabahlar kendi hızında ilerler. Bir nefes al, bir dakika birlikte gülün, gerisi hallolur.\nSabahın sakin, evin kahkaha dolu olsun anneciğim 💛",
-    "at": "2026-12-28T07:33:26.593Z"
    }
   ],
   "de": [
+   {
+    "t": "Zu den Updates von Baby Menu 🤍",
+    "b": "Wir hoffen, die vielen Updates haben dich nicht gestört. Wir geben unser Bestes, damit die App für dich und für uns so gut wie möglich wird, und entwickeln sie noch weiter.\nAb morgen gibt es Updates nur noch an einem Tag pro Woche.\nDanke für deine Geduld und dein Vertrauen 🌷",
+    "at": "2026-12-29T14:57:38.912Z"
+   },
    {
     "t": "Barfuß auf einen Baustein getreten? 🧱😅",
     "b": "Zehnmal hast du heute das Spielzeug aufgeräumt, und mitten im Zimmer wartet immer noch ein Baustein auf dich 🤍\nEin unordentliches Zuhause ist kein Versagen, Mama. Hier spielt einfach ein glückliches Kind.\nLass alles kurz liegen, setz dich hin und leg zwei Minuten die Füße hoch. Ich wünsche dir Ruhe und ein Haus voller Lachen 🌷",
@@ -217,14 +221,14 @@
     "b": "6 neue Geschichten für dein Kind und Spiele im neuen Look 💛\n\n🌟 Noch nicht ausprobiert? 3 Tage Premium kostenlos, ohne Zahlung. Tippe oben auf der Startseite auf Premium 👑, lass dein Kind testen und abonniere danach, wenn es ihm gefällt.\n\n🎁 Läuft dein kostenloser Test noch? Öffne die App eine Minute mit Internet, dann findest du alles Neue im Bereich „Spaß“.\n\n👑 Ist dein Test vorbei? Mit Baby Menu Premium ist alles Neue für dein Kind offen, zum Anschauen und Spielen.",
     "at": "2026-12-28T10:47:28.194Z",
     "r": "#/"
-   },
-   {
-    "t": "Eine Viertelstunde für eine Socke? 🧦😄",
-    "b": "Eine ist an, da zieht dein Kind die andere aus und rennt lachend davon 🤍\nDu bist nicht langsam und dein Tag ist nicht verloren. Morgen mit kleinen Kindern haben ihr eigenes Tempo. Atme durch, lacht eine Minute zusammen, der Rest wird schon.\nWir wünschen dir einen ruhigen Morgen und ein Zuhause voller Lachen 💛",
-    "at": "2026-12-28T07:33:26.593Z"
    }
   ],
   "fr": [
+   {
+    "t": "À propos des mises à jour de Baby Menu 🤍",
+    "b": "Nous espérons que les nombreuses mises à jour ne t’ont pas dérangée. Nous faisons de notre mieux pour que l’application soit la meilleure possible, pour toi comme pour nous, et elle est encore en développement.\nAprès aujourd’hui, les mises à jour se feront un seul jour par semaine.\nMerci pour ta patience et ta confiance 🌷",
+    "at": "2026-12-29T14:57:38.912Z"
+   },
    {
     "t": "Tu as marché pieds nus sur un cube ? 🧱😅",
     "b": "Tu as ramassé les jouets dix fois aujourd’hui, et un cube t’attend encore au milieu du salon 🤍\nUne maison en désordre n’est pas un échec, maman. C’est une maison où un enfant joue, heureux.\nLaisse les jouets un moment, assieds-toi et lève les pieds deux minutes. Je te souhaite du repos et une maison pleine de rires 🌷",
@@ -273,15 +277,14 @@
     "t": "Toutes les casseroles par terre ? 🍲😄",
     "b": "Une minute de silence, et voilà le placard vide, les casseroles au sol et la cuillère devenue baguette de tambour 🤍\nCe bruit n’est pas ton désordre. Ce sont de petites mains qui découvrent le monde parce que tu es tout près.\nLaisse les casseroles un moment, assieds-toi à côté et respire.\nQue ta maison soit pleine de rires et de paix 🌷",
     "at": "2026-12-28T12:55:08.742Z"
-   },
-   {
-    "t": "Les histoires de Bobo sont là ! 📖🧸",
-    "b": "6 nouvelles histoires à écouter avec ton enfant, et des jeux tout beaux 💛\n\n🌟 Pas encore essayé ? 3 jours de Premium offerts, sans rien payer. Touche le bouton Premium 👑 en haut de l’accueil, laisse ton enfant essayer, et abonne-toi ensuite si ça lui plaît.\n\n🎁 Ton essai gratuit est en cours ? Ouvre l’application une minute avec internet : tout est dans « Loisirs ».\n\n👑 Ton essai est terminé ? Avec Baby Menu Premium, toutes nos nouveautés sont ouvertes à ton enfant, pour regarder et jouer.",
-    "at": "2026-12-28T10:47:28.194Z",
-    "r": "#/"
    }
   ],
   "pt": [
+   {
+    "t": "Sobre as atualizações do Baby Menu 🤍",
+    "b": "Esperamos que tantas atualizações não tenham incomodado você. Estamos fazendo o possível para deixar o app o melhor que ele pode ser, para você e para nós, e ainda estamos em desenvolvimento.\nDepois de hoje, as atualizações serão em apenas um dia por semana.\nObrigada pela paciência e pela confiança 🌷",
+    "at": "2026-12-29T14:57:38.912Z"
+   },
    {
     "t": "Pisou descalça em um bloquinho? 🧱😅",
     "b": "Você já juntou os brinquedos dez vezes hoje, e ainda tem um bloquinho esperando no meio da sala 🤍\nCasa bagunçada não é falha sua, mamãe. É uma casa onde uma criança brinca feliz.\nDeixe os brinquedos um pouco, sente-se e coloque os pés para cima por dois minutos. Que não falte descanso, nem risada na sua casa 🌷",
@@ -330,14 +333,14 @@
     "b": "6 histórias novas para o seu filho e jogos de cara nova 💛\n\n🌟 Ainda não testou? São 3 dias de Premium grátis, sem pagar nada. Toque no botão Premium 👑 no topo da tela inicial, deixe seu filho experimentar e assine depois, se ele gostar.\n\n🎁 Seu teste grátis está ativo? Abra o app com internet por um minuto e veja tudo na aba “Diversão”.\n\n👑 Seu teste acabou? Com o Baby Menu Premium, toda novidade fica aberta para o seu filho ver e brincar.",
     "at": "2026-12-28T10:47:28.194Z",
     "r": "#/"
-   },
-   {
-    "t": "Quinze minutos para calçar uma meia? 🧦😄",
-    "b": "Você calça uma, seu filhote tira a outra e sai correndo e rindo 🤍\nVocê não é lenta e seu dia não está perdido. As manhãs com criança pequena têm o próprio ritmo. Respire, riam juntos por um minuto, e o resto se ajeita.\nDesejamos uma manhã calma e uma casa cheia de risadas 💛",
-    "at": "2026-12-28T07:33:26.593Z"
    }
   ],
   "zh": [
+   {
+    "t": "关于 Baby Menu 的更新 🤍",
+    "b": "希望频繁的更新没有打扰到你。我们一直在尽力把应用做到最好，让你满意，也让我们自己满意，目前仍在不断开发中。\n从明天起，更新将只安排在每周的一天。\n谢谢你的耐心和信任 🌷",
+    "at": "2026-12-29T14:57:38.912Z"
+   },
    {
     "t": "光脚踩到积木了？🧱😅",
     "b": "今天玩具已经收了十遍，客厅中间还是有一块积木在等你 🤍\n妈妈，家里乱不是你没做好，而是因为有个孩子在开心地玩。\n玩具先放一放，坐下来，把脚抬高两分钟。愿你好好休息，家里充满笑声 🌷",
@@ -386,14 +389,14 @@
     "b": "6个新故事，还有全新画风的游戏 💛\n\n🌟 还没试用？免费体验3天高级版，无需付款。点击首页顶部的高级版按钮 👑，让宝宝试一试，喜欢的话之后再订阅。\n\n🎁 免费试用还在进行？联网打开应用一分钟，在“玩乐”里就能看到所有新内容。\n\n👑 试用已经结束？订阅宝宝菜单高级版，我们新增的内容都会为宝宝打开，可以看也可以玩。",
     "at": "2026-12-28T10:47:28.194Z",
     "r": "#/"
-   },
-   {
-    "t": "穿一只袜子要一刻钟？🧦😄",
-    "b": "刚穿好一只，宝宝就把另一只脱掉，笑着跑开了 🤍\n不是你动作慢，这一天也没有白费。和小宝宝在一起的早晨，本来就有自己的节奏。深呼吸，陪宝宝笑一分钟，其他的事慢慢都会做完。\n愿你有一个平静的早晨，家里充满笑声 💛",
-    "at": "2026-12-28T07:33:26.593Z"
    }
   ],
   "nl": [
+   {
+    "t": "Over de updates van Baby Menu 🤍",
+    "b": "We hopen dat de vele updates je niet hebben gestoord. We doen ons best om de app zo goed mogelijk te maken, voor jou en voor ons, en we zijn nog volop aan het ontwikkelen.\nNa vandaag komen er nog maar op één dag per week updates.\nBedankt voor je geduld en vertrouwen 🌷",
+    "at": "2026-12-29T14:57:38.912Z"
+   },
    {
     "t": "Op blote voeten op een blokje gestapt? 🧱😅",
     "b": "Je hebt het speelgoed vandaag al tien keer opgeruimd, en midden in de kamer ligt nog steeds een blokje op je te wachten 🤍\nEen rommelig huis is geen falen, mama. Het is een huis waar een kind blij speelt.\nLaat het speelgoed even liggen, ga zitten en leg twee minuten je voeten omhoog. Ik wens je rust en een huis vol gelach 🌷",
@@ -442,13 +445,8 @@
     "b": "6 nieuwe verhaaltjes voor je kind en spelletjes in een nieuw jasje 💛\n\n🌟 Nog niet geprobeerd? 3 dagen Premium gratis, zonder te betalen. Tik bovenaan de startpagina op Premium 👑, laat je kind het proberen en neem daarna een abonnement als het bevalt.\n\n🎁 Loopt je gratis proefperiode nog? Open de app een minuut met internet, alles wat nieuw is staat bij “Plezier”.\n\n👑 Is je proefperiode voorbij? Met Baby Menu Premium is al het nieuwe open voor je kind, om te bekijken en mee te spelen.",
     "at": "2026-12-28T10:47:28.194Z",
     "r": "#/"
-   },
-   {
-    "t": "Een kwartier voor één sok? 🧦😄",
-    "b": "Je doet er één aan, je kindje trekt de andere uit en rent lachend weg 🤍\nJe bent niet traag en je dag is niet verloren. Ochtenden met een kleintje hebben hun eigen tempo. Haal adem, lach een minuutje samen, de rest komt wel.\nWe wensen je een rustige ochtend en een huis vol gelach 💛",
-    "at": "2026-12-28T07:33:26.593Z"
    }
   ]
  },
- "updated": "2026-12-29T14:18:03.456Z"
+ "updated": "2026-12-29T14:57:38.912Z"
 }
