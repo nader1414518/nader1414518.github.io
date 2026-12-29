@@ -2,6 +2,13 @@
  "msgs": {
   "ar": [
    {
+    "t": "3 أيام بريميوم هدية ليكي يا ماما 🎁👑",
+    "b": "🎁 لسه ما جرّبتيش؟ دوسي زرار بريميوم 👑 فوق في الرئيسية وابدئي 3 أيام هدية، من غير بطاقة ومن غير ما تدفعي حاجة.\n\n👑 تجربتك خلصت وطفلك وحشته ألعاب بوبو وحكاياته؟ اشتركي وكمّلوا سوا من غير إعلانات.\n\n💬 الاشتراك مش راضي يكمل معاكي؟ افتحي الجرس 🔔 في التطبيق، هتلاقي زرار الواتساب ورسايل الصفحة تحت الرسالة دي، وهنساعدك 🤍",
+    "at": "2026-12-29T20:17:09.951Z",
+    "r": "#/",
+    "c": 1
+   },
+   {
     "t": "بخصوص تحديثات بيبي منيو 🤍",
     "b": "نتمنى ما تكونوش انزعجتوا من كتر التحديثات. كنا بنحاول قدر الإمكان نوصل بالتطبيق لأفضل نتيجة ترضينا وترضيكم، وكنا ومازلنا في مرحلة التطوير.\nومن بعد النهارده، هنحدد يوم واحد بس في الأسبوع للتحديثات.\nشكرًا لصبركم وثقتكم فينا 🌷",
     "at": "2026-12-29T14:57:38.912Z"
@@ -49,14 +56,16 @@
     "b": "بيبي منيو بريميوم بقى مفتوح هدية لكل أم في فلسطين: كل الألعاب والحكايات، من غير إعلانات، ومن غير دفع ولا تسجيل.\nلو إنتي في فلسطين، افتحي التطبيق بالنت دقيقة وهيتفتح لوحده، وانصحي بيه أهلك وأصحابك هناك عشان الهدية توصل لكل أم 🌷\nربنا يحفظكم ويحفظ ولادكم.",
     "at": "2026-12-28T22:01:37.696Z",
     "r": "#/"
-   },
-   {
-    "t": "بتراجعي يومك كله قبل ما تنامي؟ 💭🌙",
-    "b": "زعقت ليه؟ وكان المفروض أعمل إيه؟ وكل ده وهو نايم جنبك في سلام 🤍\nهو مش فاكر اللحظة اللي اتعصبتي فيها قد ما فاكر حضنك بعدها.\nالليلة افتكري حاجة واحدة حلوة حصلت بينكم، وسيبي الباقي يعدّي.\nعملتي اللي تقدري عليه يا ماما، وده كتير قوي. ربنا يريّح قلبك وتصبحي على خير 🌷",
-    "at": "2026-12-28T19:46:41.515Z"
    }
   ],
   "en": [
+   {
+    "t": "3 days of Premium, our gift to you 🎁👑",
+    "b": "🎁 Haven’t tried it yet? Tap the Premium button 👑 at the top of the home page and start 3 free days, with no card and nothing to pay.\n\n👑 Trial over, and your child misses Bobo’s games and stories? Subscribe and carry on together, with no ads.\n\n💬 Trouble subscribing? Open the bell 🔔 in the app. The WhatsApp and page message buttons are under this message, and we’ll help you 🤍",
+    "at": "2026-12-29T20:17:09.951Z",
+    "r": "#/",
+    "c": 1
+   },
    {
     "t": "About Baby Menu updates 🤍",
     "b": "We hope the many updates haven’t bothered you. We’ve been doing our best to make the app as good as it can be, for you and for us, and we are still developing it.\nAfter today, we’ll keep updates to just one day a week.\nThank you for your patience and trust 🌷",
@@ -104,14 +113,16 @@
     "t": "Replaying the whole day before you sleep? 💭🌙",
     "b": "Why did I raise my voice? What should I have done? And all the while your little one is sleeping peacefully 🤍\nThe hug that came after matters more than the moment you lost patience.\nTonight, remember one sweet thing you shared, and let the rest go.\nYou did what you could, Mama, and that is a lot. May your heart rest easy 🌷",
     "at": "2026-12-28T19:46:41.515Z"
-   },
-   {
-    "t": "Cooking with a little one on your leg? 🍳🤍",
-    "b": "One hand stirs, the other pats a little head, and you shuffle around the kitchen together 😄\nYour child isn’t slowing you down, just missing you and waiting for a turn in your arms.\nIf dinner is simple tonight, that is more than enough, Mama.\nMay your home be full of warmth and tenderness 🌷",
-    "at": "2026-12-28T16:47:51.149Z"
    }
   ],
   "tr": [
+   {
+    "t": "3 gün Premium, sana hediyemiz 🎁👑",
+    "b": "🎁 Henüz denemedin mi? Ana sayfanın üstündeki Premium 👑 düğmesine dokun ve 3 günlük ücretsiz denemeni başlat. Kart yok, ödeme yok.\n\n👑 Denemen bitti ve çocuğun Bobo’nun oyunlarını, masallarını mı özledi? Abone ol, reklamsız devam edin.\n\n💬 Abonelik tamamlanmıyor mu? Uygulamadaki zili 🔔 aç. WhatsApp ve sayfa mesajı düğmeleri bu mesajın altında, sana yardımcı oluruz 🤍",
+    "at": "2026-12-29T20:17:09.951Z",
+    "r": "#/",
+    "c": 1
+   },
    {
     "t": "Baby Menu güncellemeleri hakkında 🤍",
     "b": "Umarız sık güncellemeler seni rahatsız etmemiştir. Uygulamayı hem senin hem bizim için en iyi hâline getirmeye çalışıyoruz ve hâlâ geliştirme aşamasındayız.\nBugünden sonra güncellemeleri haftada yalnızca bir güne indireceğiz.\nSabrın ve güvenin için teşekkür ederiz 🌷",
@@ -159,15 +170,16 @@
     "t": "Bütün tencereler yine yerde mi? 🍲😄",
     "b": "Bir dakikalık sessizlik, sonra bakıyorsun dolap boşalmış, tencereler yerde, kaşık da davul çubuğu olmuş 🤍\nBu gürültü senin dağınıklığın değil. Sen yanında olduğun için dünyayı keşfeden minik eller.\nTencereler biraz orada kalsın anneciğim, yanına otur ve bir nefes al.\nEvin kahkaha ve huzurla dolsun 🌷",
     "at": "2026-12-28T12:55:08.742Z"
-   },
-   {
-    "t": "Bobo’nun masalları geldi! 📖🧸",
-    "b": "Çocuğunuz için 6 yeni masal ve yeni görünümlü oyunlar 💛\n\n🌟 Henüz denemedin mi? 3 gün Premium ücretsiz, hiçbir ödeme yok. Ana sayfanın üstündeki Premium 👑 düğmesine dokun, çocuğun denesin, beğenirse sonra abone ol.\n\n🎁 Ücretsiz denemen sürüyor mu? Uygulamayı internet açıkken bir dakika aç, yeni olan her şey “Eğlence” sekmesinde.\n\n👑 Denemen bitti mi? Baby Menu Premium ile eklediğimiz her yenilik çocuğuna açık olur, izler ve oynar.",
-    "at": "2026-12-28T10:47:28.194Z",
-    "r": "#/"
    }
   ],
   "de": [
+   {
+    "t": "3 Tage Premium, unser Geschenk für dich 🎁👑",
+    "b": "🎁 Noch nicht ausprobiert? Tippe oben auf der Startseite auf Premium 👑 und starte 3 kostenlose Tage, ohne Karte und ohne Zahlung.\n\n👑 Test vorbei und dein Kind vermisst Bobos Spiele und Geschichten? Mit dem Abo geht es weiter, ohne Werbung.\n\n💬 Klappt das Abo nicht? Öffne die Glocke 🔔 in der App. Unter dieser Nachricht findest du die Buttons für WhatsApp und unsere Seite, wir helfen dir 🤍",
+    "at": "2026-12-29T20:17:09.951Z",
+    "r": "#/",
+    "c": 1
+   },
    {
     "t": "Zu den Updates von Baby Menu 🤍",
     "b": "Wir hoffen, die vielen Updates haben dich nicht gestört. Wir geben unser Bestes, damit die App für dich und für uns so gut wie möglich wird, und entwickeln sie noch weiter.\nAb morgen gibt es Updates nur noch an einem Tag pro Woche.\nDanke für deine Geduld und dein Vertrauen 🌷",
@@ -215,15 +227,16 @@
     "t": "Wieder alle Töpfe aus dem Schrank? 🍲😄",
     "b": "Eine Minute Stille, und schon ist der Schrank leer, die Töpfe liegen am Boden und der Löffel ist ein Trommelstock 🤍\nDieser Lärm ist kein Chaos von dir. Das sind kleine Hände, die die Welt entdecken, weil du in der Nähe bist.\nLass die Töpfe kurz liegen, setz dich dazu und atme durch.\nMöge dein Zuhause voller Lachen und Ruhe sein 🌷",
     "at": "2026-12-28T12:55:08.742Z"
-   },
-   {
-    "t": "Bobos Geschichten sind da! 📖🧸",
-    "b": "6 neue Geschichten für dein Kind und Spiele im neuen Look 💛\n\n🌟 Noch nicht ausprobiert? 3 Tage Premium kostenlos, ohne Zahlung. Tippe oben auf der Startseite auf Premium 👑, lass dein Kind testen und abonniere danach, wenn es ihm gefällt.\n\n🎁 Läuft dein kostenloser Test noch? Öffne die App eine Minute mit Internet, dann findest du alles Neue im Bereich „Spaß“.\n\n👑 Ist dein Test vorbei? Mit Baby Menu Premium ist alles Neue für dein Kind offen, zum Anschauen und Spielen.",
-    "at": "2026-12-28T10:47:28.194Z",
-    "r": "#/"
    }
   ],
   "fr": [
+   {
+    "t": "3 jours de Premium, notre cadeau 🎁👑",
+    "b": "🎁 Pas encore essayé ? Touche le bouton Premium 👑 en haut de l’accueil et commence 3 jours gratuits, sans carte et sans rien payer.\n\n👑 Essai terminé et les jeux et histoires de Bobo manquent à ton enfant ? Abonne-toi et continuez ensemble, sans publicité.\n\n💬 L’abonnement ne passe pas ? Ouvre la cloche 🔔 dans l’application. Les boutons WhatsApp et messages de la page sont sous ce message, et on t’aidera 🤍",
+    "at": "2026-12-29T20:17:09.951Z",
+    "r": "#/",
+    "c": 1
+   },
    {
     "t": "À propos des mises à jour de Baby Menu 🤍",
     "b": "Nous espérons que les nombreuses mises à jour ne t’ont pas dérangée. Nous faisons de notre mieux pour que l’application soit la meilleure possible, pour toi comme pour nous, et elle est encore en développement.\nAprès aujourd’hui, les mises à jour se feront un seul jour par semaine.\nMerci pour ta patience et ta confiance 🌷",
@@ -272,14 +285,16 @@
     "b": "Soso a cassé le vase en jouant au ballon… Va-t-elle dire la vérité à maman ? 🙈\n\n📖 « Soso et le vase » est maintenant ouverte à toutes les mamans, sans abonnement. Écoute-la avec ton enfant, puis parlez ensemble de la question de la fin.\n\nOuvre l’application, va dans « Loisirs », puis « Les histoires de Bobo » 🌟\nTu vois encore une couronne 👑 ? Laisse l’application ouverte une minute avec internet et elle s’ouvrira.",
     "at": "2026-12-28T14:57:02.674Z",
     "r": "#/fun"
-   },
-   {
-    "t": "Toutes les casseroles par terre ? 🍲😄",
-    "b": "Une minute de silence, et voilà le placard vide, les casseroles au sol et la cuillère devenue baguette de tambour 🤍\nCe bruit n’est pas ton désordre. Ce sont de petites mains qui découvrent le monde parce que tu es tout près.\nLaisse les casseroles un moment, assieds-toi à côté et respire.\nQue ta maison soit pleine de rires et de paix 🌷",
-    "at": "2026-12-28T12:55:08.742Z"
    }
   ],
   "pt": [
+   {
+    "t": "3 dias de Premium de presente para você 🎁👑",
+    "b": "🎁 Ainda não testou? Toque no botão Premium 👑 no topo da tela inicial e comece 3 dias grátis, sem cartão e sem pagar nada.\n\n👑 O teste acabou e seu filho sente falta dos jogos e histórias do Bobo? Assine e continuem juntos, sem anúncios.\n\n💬 Não conseguiu assinar? Abra o sininho 🔔 no app. Os botões do WhatsApp e das mensagens da página estão embaixo desta mensagem, e vamos ajudar 🤍",
+    "at": "2026-12-29T20:17:09.951Z",
+    "r": "#/",
+    "c": 1
+   },
    {
     "t": "Sobre as atualizações do Baby Menu 🤍",
     "b": "Esperamos que tantas atualizações não tenham incomodado você. Estamos fazendo o possível para deixar o app o melhor que ele pode ser, para você e para nós, e ainda estamos em desenvolvimento.\nDepois de hoje, as atualizações serão em apenas um dia por semana.\nObrigada pela paciência e pela confiança 🌷",
@@ -327,15 +342,16 @@
     "t": "Todas as panelas no chão de novo? 🍲😄",
     "b": "Um minuto de silêncio e pronto: armário vazio, panelas no chão e a colher virou baqueta 🤍\nEsse barulho não é bagunça sua. São mãozinhas descobrindo o mundo porque você está por perto.\nDeixe as panelas um pouquinho, sente ao lado e respire.\nQue a sua casa seja cheia de risadas e de paz 🌷",
     "at": "2026-12-28T12:55:08.742Z"
-   },
-   {
-    "t": "As histórias do Bobo chegaram! 📖🧸",
-    "b": "6 histórias novas para o seu filho e jogos de cara nova 💛\n\n🌟 Ainda não testou? São 3 dias de Premium grátis, sem pagar nada. Toque no botão Premium 👑 no topo da tela inicial, deixe seu filho experimentar e assine depois, se ele gostar.\n\n🎁 Seu teste grátis está ativo? Abra o app com internet por um minuto e veja tudo na aba “Diversão”.\n\n👑 Seu teste acabou? Com o Baby Menu Premium, toda novidade fica aberta para o seu filho ver e brincar.",
-    "at": "2026-12-28T10:47:28.194Z",
-    "r": "#/"
    }
   ],
   "zh": [
+   {
+    "t": "送给你3天高级版 🎁👑",
+    "b": "🎁 还没试用？点击首页顶部的高级版按钮 👑，开始3天免费体验，不需要银行卡，也无需付款。\n\n👑 试用结束了，宝宝想念 Bobo 的游戏和故事？订阅后可以继续一起玩，没有广告。\n\n💬 订阅不成功？打开应用里的铃铛 🔔，WhatsApp 和主页留言按钮就在这条消息下面，我们会帮你 🤍",
+    "at": "2026-12-29T20:17:09.951Z",
+    "r": "#/",
+    "c": 1
+   },
    {
     "t": "关于 Baby Menu 的更新 🤍",
     "b": "希望频繁的更新没有打扰到你。我们一直在尽力把应用做到最好，让你满意，也让我们自己满意，目前仍在不断开发中。\n从明天起，更新将只安排在每周的一天。\n谢谢你的耐心和信任 🌷",
@@ -383,15 +399,16 @@
     "t": "锅碗又被全搬出来了？🍲😄",
     "b": "才安静了一分钟，柜子就空了，锅全在地上，勺子变成了鼓槌 🤍\n这些声响不是你没收拾好，而是一双小手因为有你在身边，正安心地探索世界。\n妈妈，锅先放一会儿吧，坐到宝宝身边，好好喘口气。\n愿你家里常有笑声，心里常有安宁 🌷",
     "at": "2026-12-28T12:55:08.742Z"
-   },
-   {
-    "t": "波波的故事来啦！📖🧸",
-    "b": "6个新故事，还有全新画风的游戏 💛\n\n🌟 还没试用？免费体验3天高级版，无需付款。点击首页顶部的高级版按钮 👑，让宝宝试一试，喜欢的话之后再订阅。\n\n🎁 免费试用还在进行？联网打开应用一分钟，在“玩乐”里就能看到所有新内容。\n\n👑 试用已经结束？订阅宝宝菜单高级版，我们新增的内容都会为宝宝打开，可以看也可以玩。",
-    "at": "2026-12-28T10:47:28.194Z",
-    "r": "#/"
    }
   ],
   "nl": [
+   {
+    "t": "3 dagen Premium, ons cadeau voor jou 🎁👑",
+    "b": "🎁 Nog niet geprobeerd? Tik bovenaan de startpagina op Premium 👑 en start 3 gratis dagen, zonder kaart en zonder te betalen.\n\n👑 Proefperiode voorbij en mist je kind Bobo’s spelletjes en verhaaltjes? Neem een abonnement en ga samen verder, zonder reclame.\n\n💬 Lukt het abonneren niet? Open de bel 🔔 in de app. De knoppen voor WhatsApp en onze pagina staan onder dit bericht, en we helpen je 🤍",
+    "at": "2026-12-29T20:17:09.951Z",
+    "r": "#/",
+    "c": 1
+   },
    {
     "t": "Over de updates van Baby Menu 🤍",
     "b": "We hopen dat de vele updates je niet hebben gestoord. We doen ons best om de app zo goed mogelijk te maken, voor jou en voor ons, en we zijn nog volop aan het ontwikkelen.\nNa vandaag komen er nog maar op één dag per week updates.\nBedankt voor je geduld en vertrouwen 🌷",
@@ -439,14 +456,8 @@
     "t": "Alle pannen weer uit de kast? 🍲😄",
     "b": "Eén minuut stilte, en de kast is leeg, de pannen liggen op de grond en de lepel is een trommelstok 🤍\nDit lawaai is geen rommel van jou. Het zijn kleine handjes die de wereld ontdekken omdat jij dichtbij bent.\nLaat de pannen even liggen, ga ernaast zitten en adem uit.\nMoge je huis vol gelach en rust zijn 🌷",
     "at": "2026-12-28T12:55:08.742Z"
-   },
-   {
-    "t": "Bobo’s verhaaltjes zijn er! 📖🧸",
-    "b": "6 nieuwe verhaaltjes voor je kind en spelletjes in een nieuw jasje 💛\n\n🌟 Nog niet geprobeerd? 3 dagen Premium gratis, zonder te betalen. Tik bovenaan de startpagina op Premium 👑, laat je kind het proberen en neem daarna een abonnement als het bevalt.\n\n🎁 Loopt je gratis proefperiode nog? Open de app een minuut met internet, alles wat nieuw is staat bij “Plezier”.\n\n👑 Is je proefperiode voorbij? Met Baby Menu Premium is al het nieuwe open voor je kind, om te bekijken en mee te spelen.",
-    "at": "2026-12-28T10:47:28.194Z",
-    "r": "#/"
    }
   ]
  },
- "updated": "2026-12-29T14:57:38.912Z"
+ "updated": "2026-12-29T20:17:09.951Z"
 }
