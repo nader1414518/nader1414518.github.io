@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "لسه بالبيجامة وشعرك زي ما هو؟ 👚😄",
+    "b": "غيّرتيله وأكّلتيه وسرّحتيله شعره، وانتي لسه ما بصّيتيش في المراية النهارده 🤍\nده مش إهمال يا ماما، ده يوم بدأ بيه هو الأول. وهو شايفك أحلى واحدة في الدنيا بالبيجامة دي.\nخدي خمس دقايق ليكي: اغسلي وشك، والبسي حاجة بتحبيها. ربنا ينوّر يومك ويفرّحك بيه 🌷",
+    "at": "2026-12-29T07:06:02.691Z"
+   },
+   {
     "t": "صاحية بعد الفجر والبيت كله نايم؟ 🌅🤍",
     "b": "الدنيا هادية، والنور لسه بيطلع واحدة واحدة، وانتي صاحية من قبل الكل يا ماما.\nيمكن هو اللي صحّاكي، ويمكن النوم طار منك. في الحالتين الدقايق الهادية دي بتاعتك: خدي نفس عميق، واشربي حاجة دافية، والبيت يستنى شوية.\nربنا يجعل صباحك نور وبركة، ويقوّيكي، ويفرّح قلبك بضحكته النهارده 🌷",
     "at": "2026-12-29T03:48:14.130Z"
@@ -49,14 +54,14 @@
     "b": "6 حكايات جديدة بوبو بيحكيها لطفلك، وألعاب بشكل جديد 💛\n\n🌟 لسه مفعّلتيش التجربة؟ 3 أيام بريميوم هدية من غير ما تدفعي حاجة. دوسي زرار بريميوم 👑 فوق في الرئيسية، وخلّي طفلك يجرّب، ولو عجبه اشتركي بعدها.\n\n🎁 تجربتك المجانية شغالة؟ افتحي التطبيق والنت شغال دقيقة، وهتلاقي الجديد كله في «المرح».\n\n👑 تجربتك خلصت؟ اشتركي في بيبي منيو بريميوم، وكل حاجة جديدة بننزّلها تبقى مفتوحة لطفلك يتفرج ويلعب بيها.",
     "at": "2026-12-28T10:47:28.194Z",
     "r": "#/"
-   },
-   {
-    "t": "ربع ساعة عشان يلبس فردة شراب؟ 🧦😄",
-    "b": "تلبّسيه فردة، يقلع التانية ويجري منك وهو بيضحك 🤍\nانتي مش بطيئة ولا يومك ضايع، الصبح مع طفل صغير بيمشي على مهله. خدي نفس، واضحكي معاه دقيقة، والباقي هيتعمل.\nربنا يجعل صباحك هادي، ويملا بيتك ضحك وبركة يا ماما 🤲💛",
-    "at": "2026-12-28T07:33:26.593Z"
    }
   ],
   "en": [
+   {
+    "t": "Still in your pyjamas, hair still a mess? 👚😄",
+    "b": "You changed him, fed him and brushed his hair, and you haven’t even looked in the mirror yet 🤍\nThat isn’t neglect, Mama, it’s a day that started with your little one. In those eyes you’re the most beautiful person in the world, pyjamas and all.\nTake five minutes: wash your face, put on something you love. Wishing you a bright, happy day 🌷",
+    "at": "2026-12-29T07:06:02.691Z"
+   },
    {
     "t": "Awake while the whole house is still asleep? 🌅🤍",
     "b": "It’s quiet, the light is just coming in, and you’re up before everyone, Mama.\nMaybe your little one woke you, maybe sleep just slipped away. Either way, these calm minutes are yours: take a deep breath, sip something warm, and let the house wait a little.\nWishing you a gentle morning and a little laugh that fills your heart today 🌷",
@@ -104,14 +109,14 @@
     "t": "Fifteen minutes to put on one sock? 🧦😄",
     "b": "You get one on, he pulls off the other and runs away laughing 🤍\nYou are not slow and your day is not wasted. Mornings with a little one move at their own pace. Take a breath, laugh together for a minute, and the rest will get done.\nWishing you a calm morning and a home full of laughter 💛",
     "at": "2026-12-28T07:33:26.593Z"
-   },
-   {
-    "t": "Up again while everyone sleeps? 🌙🤍",
-    "b": "You heard one little sound and got up without thinking twice.\n\nNobody sees how tired you are right now, but we know, and we are thinking of you. If you feel fed up or close to tears, that is tiredness, not failure.\n\nPut something soft around your shoulders, sip something warm and take it slowly.\n\nWe wish you a calm night and a gentle morning 💛",
-    "at": "2026-12-28T00:09:12.109Z"
    }
   ],
   "tr": [
+   {
+    "t": "Hâlâ pijamalı, saçların dağınık mı? 👚😄",
+    "b": "Altını değiştirdin, karnını doyurdun, saçını taradın; ama sen daha aynaya bile bakmadın 🤍\nBu ihmal değil anneciğim, güne önce onunla başladın. Onun gözünde pijamanla bile dünyanın en güzelisin.\nKendine beş dakika ayır: yüzünü yıka, sevdiğin bir şey giy. Günün aydınlık ve neşeli geçsin 🌷",
+    "at": "2026-12-29T07:06:02.691Z"
+   },
    {
     "t": "Uyumadan önce bütün günü yeniden mi yaşıyorsun? 💭🌙",
     "b": "Neden sesimi yükselttim? Ne yapmalıydım? Oysa miniğin huzurla uyuyor 🤍\nSonrasındaki sarılman, sabrının taştığı o andan daha değerli.\nBu gece paylaştığınız tek bir güzel anı hatırla, gerisini bırak gitsin.\nElinden geleni yaptın anneciğim, bu da çok şey. Kalbin huzur bulsun 🌷",
@@ -159,14 +164,14 @@
     "t": "Bugün kaç kez “Anne” dendi? 😄🤍",
     "b": "Düşen bir oyuncak için, biraz su için, bazen de hiçbir şey için… sadece orada olduğundan emin olmak için 🤍\nHenüz konuşamayacak kadar küçükse, seni arayan gözleriyle söylüyor.\n\nBütün gün çağrılmaktan yorulman çok normal. Bu, daha az sevdiğin anlamına gelmez. Cevap vermeden önce bir ana ihtiyacın varsa al, sonra gülümse 💛\n\nSana huzurlu bir akşam diliyoruz 🌷",
     "at": "2026-12-27T15:56:19.301Z"
-   },
-   {
-    "t": "Banyo kapısı bile kapalı kalmıyor mu? 🚪😄",
-    "b": "İki dakika yalnız kalıyorsun, sonra kapıda minik bir tıklama ve “Anne” diyen küçük bir ses 🤍\nOnun için dünyanın en güzel yeri senin yanın.\n\nKendine biraz zaman istemen çok normal. Bugün biri yanında durabilirse, acele etmeden on dakika ayır 💛\n\nGönlün rahat, kalbin huzurlu olsun 🌷",
-    "at": "2026-12-27T12:43:52.327Z"
    }
   ],
   "de": [
+   {
+    "t": "Noch im Schlafanzug, Haare noch zerzaust? 👚😄",
+    "b": "Dein Kind ist gewickelt, satt und gekämmt, und du hast noch nicht einmal in den Spiegel geschaut 🤍\nDas ist keine Nachlässigkeit, Mama, dein Tag hat einfach mit deinem Kleinen begonnen. Für dein Kind bist du die Schönste der Welt, auch im Schlafanzug.\nNimm dir fünf Minuten: Gesicht waschen, etwas anziehen, das du magst. Hab einen hellen, frohen Tag 🌷",
+    "at": "2026-12-29T07:06:02.691Z"
+   },
    {
     "t": "Gehst du vor dem Schlafen den ganzen Tag durch? 💭🌙",
     "b": "Warum bin ich laut geworden? Was hätte ich tun sollen? Und dein Kind schläft dabei ganz friedlich 🤍\nDie Umarmung danach zählt mehr als der Moment, in dem die Geduld weg war.\nDenk heute Abend an eine schöne Sache mit euch beiden und lass den Rest los.\nDu hast getan, was du konntest, Mama, und das ist viel. Möge dein Herz zur Ruhe kommen 🌷",
@@ -214,14 +219,14 @@
     "t": "Wie oft hast du heute „Mama“ gehört? 😄🤍",
     "b": "Wegen eines Spielzeugs, wegen Wasser, wegen gar nichts… nur um sicher zu sein, dass du da bist 🤍\nUnd wenn dein Kind noch zu klein zum Sprechen ist, sagen es die Augen, die dich suchen.\n\nVom vielen Rufen müde zu werden ist normal. Es heißt nicht, dass du weniger liebst. Brauchst du einen Moment, bevor du antwortest, dann nimm ihn dir und lächle danach 💛\n\nWir wünschen dir einen sanften Abend 🌷",
     "at": "2026-12-27T15:56:19.301Z"
-   },
-   {
-    "t": "Nicht mal die Badtür bleibt zu? 🚪😄",
-    "b": "Zwei Minuten allein, dann klopft es leise und ein Stimmchen ruft „Mama“ 🤍\nFür dein Kind ist der schönste Platz der Welt neben dir.\n\nEtwas Zeit für dich zu brauchen ist ganz normal. Wenn heute jemand bei deinem Kind bleiben kann, nimm dir zehn Minuten ohne Eile 💛\n\nWir wünschen dir Ruhe im Kopf und im Herzen 🌷",
-    "at": "2026-12-27T12:43:52.327Z"
    }
   ],
   "fr": [
+   {
+    "t": "Encore en pyjama, les cheveux en bataille ? 👚😄",
+    "b": "Tu l’as changé, nourri, coiffé, et tu ne t’es pas encore regardée dans le miroir 🤍\nCe n’est pas du laisser-aller, maman, c’est une journée qui a commencé par ton petit. À ses yeux, tu es la plus belle du monde, même en pyjama.\nPrends cinq minutes : lave-toi le visage, mets un vêtement que tu aimes. Que ta journée soit douce et lumineuse 🌷",
+    "at": "2026-12-29T07:06:02.691Z"
+   },
    {
     "t": "Pas de son dans les histoires ? 🔊📖",
     "b": "C’est facile, maman :\n1️⃣ Touche le haut-parleur 🔊 en haut de l’appli s’il est barré en rouge, et monte le volume du téléphone.\n2️⃣ Ouvre l’histoire et touche « Écouter ».\n3️⃣ Les sons sont gardés sur notre serveur pour que l’appli reste légère, et ils se téléchargent la première fois. Ouvre l’appli en Wi‑Fi et laisse-la ouverte quelques minutes. Ensuite, ils démarrent plus vite 💛",
@@ -270,14 +275,14 @@
     "b": "« Habille Bobo » et « Trouve les différences » ont été entièrement redessinés 🎨\n\n👕 Habille Bobo : une chambre, une armoire et des sorties à préparer ensemble.\n🔍 Trouve les différences : le jardin, la mer, la ferme, la cuisine et le camping de nuit.\n\nEssayez-les maintenant dans « Loisirs ».\nToujours l’ancien dessin ? Laisse l’application ouverte une minute avec internet, puis rouvre-la 💛",
     "at": "2026-12-27T15:57:08.432Z",
     "r": "#/fun"
-   },
-   {
-    "t": "Combien de fois as-tu entendu « Maman » aujourd’hui ? 😄🤍",
-    "b": "Pour un jouet tombé, pour un peu d’eau, pour rien du tout… juste pour être sûr que tu es là 🤍\nEt si ton enfant est trop petit pour parler, ses yeux le disent chaque fois qu’ils te cherchent.\n\nÊtre fatiguée d’être appelée toute la journée est normal. Cela ne veut pas dire que tu aimes moins. S’il te faut un instant avant de répondre, prends-le, puis souris 💛\n\nOn te souhaite une douce soirée 🌷",
-    "at": "2026-12-27T15:56:19.301Z"
    }
   ],
   "pt": [
+   {
+    "t": "Ainda de pijama e com o cabelo bagunçado? 👚😄",
+    "b": "Você trocou, alimentou e penteou o seu pequeno, e ainda nem se olhou no espelho 🤍\nIsso não é descuido, mamãe, é um dia que começou por ele. Para o seu filho, você é a pessoa mais linda do mundo, até de pijama.\nTire cinco minutos: lave o rosto, vista algo de que você gosta. Que o seu dia seja leve e cheio de luz 🌷",
+    "at": "2026-12-29T07:06:02.691Z"
+   },
    {
     "t": "Repassando o dia inteiro antes de dormir? 💭🌙",
     "b": "Por que levantei a voz? O que eu devia ter feito? E enquanto isso seu pequeno dorme em paz 🤍\nO abraço que veio depois vale mais do que o momento em que a paciência acabou.\nHoje à noite, lembre de uma coisa boa que vocês viveram e deixe o resto passar.\nVocê fez o que pôde, mamãe, e isso é muito. Que seu coração descanse 🌷",
@@ -325,14 +330,14 @@
     "t": "Quantas vezes você ouviu “Mamãe” hoje? 😄🤍",
     "b": "Por um brinquedo que caiu, por um pouco de água, por nada… só para ter certeza de que você está ali 🤍\nE se o seu bebê ainda é pequeno para falar, os olhinhos dizem isso toda vez que procuram você.\n\nCansar de ser chamada o dia todo é normal. Não quer dizer que você ama menos. Se precisar de um instante antes de responder, respire e depois sorria 💛\n\nDesejamos uma noite tranquila para você 🌷",
     "at": "2026-12-27T15:56:19.301Z"
-   },
-   {
-    "t": "Nem a porta do banheiro fica fechada? 🚪😄",
-    "b": "Dois minutos sozinha e logo vem uma batidinha na porta e uma vozinha chamando “Mamãe” 🤍\nPara o seu filho, o melhor lugar do mundo é pertinho de você.\n\nPrecisar de um tempo só seu é muito normal. Se alguém puder ficar com ele hoje, tire dez minutos sem pressa 💛\n\nDesejamos calma na mente e paz no coração 🌷",
-    "at": "2026-12-27T12:43:52.327Z"
    }
   ],
   "zh": [
+   {
+    "t": "还穿着睡衣，头发也没梳？👚😄",
+    "b": "给宝宝换好了、喂饱了、头发也梳好了，你自己却还没照过镜子 🤍\n妈妈，这不是邋遢，只是这一天先从宝宝开始。在宝宝眼里，穿着睡衣的你也是全世界最美的人。\n给自己五分钟：洗洗脸，换上一件喜欢的衣服。愿你今天明亮又开心 🌷",
+    "at": "2026-12-29T07:06:02.691Z"
+   },
    {
     "t": "睡前又把一整天回想了一遍？💭🌙",
     "b": "我为什么大声了？当时该怎么做？而此刻，宝宝正睡得安安稳稳 🤍\n后来的那个拥抱，比失去耐心的那一刻更重要。\n今晚，只想一件你们之间的美好小事，其他的就让它过去吧。\n你已经尽力了，妈妈，这已经很了不起。愿你的心得到安宁 🌷",
@@ -380,14 +385,14 @@
     "t": "今天听到了多少声“妈妈”？😄🤍",
     "b": "玩具掉了要叫，想喝水要叫，什么事都没有也要叫……只是想确认你在身边 🤍\n如果宝宝还不会说话，那双寻找你的眼睛，就是在叫你。\n\n被叫了一整天，觉得累很正常，这不代表你的爱少了。回答之前如果需要缓一缓，就停一下，再对宝宝笑一笑 💛\n\n愿你有一个温柔的夜晚 🌷",
     "at": "2026-12-27T15:56:19.301Z"
-   },
-   {
-    "t": "连洗手间的门都关不上？🚪😄",
-    "b": "刚独处两分钟，门外就传来轻轻的敲门声，还有小小的一声“妈妈” 🤍\n在宝宝心里，世界上最好的地方就是你身边。\n\n想要一点自己的时间，再正常不过了。今天如果有人能陪陪宝宝，就给自己十分钟，慢慢来 💛\n\n愿你安心，也愿你好好休息 🌷",
-    "at": "2026-12-27T12:43:52.327Z"
    }
   ],
   "nl": [
+   {
+    "t": "Nog in pyjama, haren nog in de war? 👚😄",
+    "b": "Je kleintje is verschoond, heeft gegeten en zijn haartjes zijn gekamd, en jij hebt nog niet eens in de spiegel gekeken 🤍\nDat is geen slordigheid, mama, je dag begon gewoon met je kind. In die oogjes ben jij de mooiste van de wereld, ook in pyjama.\nNeem vijf minuten: was je gezicht, trek iets aan wat je fijn vindt. Ik wens je een lichte, vrolijke dag 🌷",
+    "at": "2026-12-29T07:06:02.691Z"
+   },
    {
     "t": "Loop je de hele dag nog eens na voor het slapen? 💭🌙",
     "b": "Waarom verhief ik mijn stem? Wat had ik moeten doen? En ondertussen slaapt je kleintje heel vredig 🤍\nDe knuffel erna telt meer dan het moment waarop je geduld op was.\nDenk vanavond aan één mooi moment samen en laat de rest los.\nJe hebt gedaan wat je kon, mama, en dat is veel. Moge je hart tot rust komen 🌷",
@@ -435,13 +440,8 @@
     "t": "Hoe vaak heb je vandaag “Mama” gehoord? 😄🤍",
     "b": "Om speelgoed dat viel, om wat water, om helemaal niets… gewoon om zeker te weten dat je er bent 🤍\nEn is je kleintje nog te jong om te praten, dan zeggen die oogjes het telkens als ze je zoeken.\n\nMoe worden van al dat roepen is normaal. Het betekent niet dat je minder van je kind houdt. Heb je even een moment nodig voor je antwoordt? Neem het, en lach daarna 💛\n\nWe wensen je een zachte avond 🌷",
     "at": "2026-12-27T15:56:19.301Z"
-   },
-   {
-    "t": "Blijft zelfs de badkamerdeur niet dicht? 🚪😄",
-    "b": "Twee minuten alleen, en dan een klopje op de deur en een stemmetje dat “Mama” roept 🤍\nVoor je kleintje is de fijnste plek ter wereld naast jou.\n\nBehoefte aan wat tijd voor jezelf is heel normaal. Kan er vandaag iemand bij je kind blijven? Neem dan tien minuten zonder haast 💛\n\nWe wensen je rust in je hoofd en in je hart 🌷",
-    "at": "2026-12-27T12:43:52.327Z"
    }
   ]
  },
- "updated": "2026-12-29T03:48:14.130Z"
+ "updated": "2026-12-29T07:06:02.691Z"
 }
