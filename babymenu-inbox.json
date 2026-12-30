@@ -2,6 +2,13 @@
  "msgs": {
   "ar": [
    {
+    "t": "سهرانة والبيت هادي؟ تيجي نعمل كيكة؟ 🍰🌙",
+    "b": "البيت ساكت والمطبخ ليكي لوحدك 😄 افتحي السناكس في بيبي منيو واختاري كيكة سهلة: برتقال 🍊 ولا موز 🍌 ولا شوكولاتة 🍫؟ يصحى حبيبك الصبح على ريحتها ☕\n\nوانتي مستنياها تستوي، لو لسه ما جرّبتيش بريميوم 👑 دوسي الزرار فوق في الرئيسية وخدي 3 أيام هدية: كل الألعاب والحكايات من غير إعلانات، ومن غير بطاقة ولا هتدفعي حاجة.\n\nوصفة هنية، وليلة هادية عليكي 🤍",
+    "at": "2026-12-30T22:44:59.514Z",
+    "r": "#/snacks",
+    "c": 1
+   },
+   {
     "t": "ضحكته النهارده كانت بسببك يا ماما 😊💛",
     "b": "الغنوة اللي غنيتيها، الوش المضحك اللي عملتيه، والحضن اللي جه في وقته.. كل ضحكة طلعت منه النهارده كان وراها إنتي 🌷 خدي دقيقة هادية لنفسك الليلة، تستاهليها. ربنا يخليهولك ويملا بيتك ضحك وفرحة 🤲",
     "at": "2026-12-30T18:23:47.617Z"
@@ -48,14 +55,16 @@
     "t": "دوستي على مكعب وانتي حافية؟ 🧱😅",
     "b": "لمّيتي اللعب من على الأرض عشر مرات النهارده، ولسه في مكعب مستنيكي في نص الصالة 🤍\nالبيت المكركب ده مش تقصير منك يا ماما، ده بيت فيه طفل بيلعب ومبسوط.\nسيبي اللعب مكانه شوية، واقعدي وارفعي رجلك دقيقتين. ربنا يريّح جسمك، ويملا بيتك ضحك 🌷",
     "at": "2026-12-29T14:18:03.456Z"
-   },
-   {
-    "t": "كل كلامك النهارده «هم يا جمل» و«بووه»؟ 😄☎️",
-    "b": "من الصبح بتقلّدي أصوات الحيوانات وبتغنّي نفس الأغنية، وما اتكلمتيش كلمتين مع حد كبير 🤍\nطبيعي تحسي إنك وحشتي نفسك يا ماما، وده مش معناه إنك زهقتي منه.\nكلّمي حد بتحبيه خمس دقايق، واحكي عنك انتي مش عنه بس. ربنا يرزقك بحد يسمعك ويطمّن قلبك 🌷",
-    "at": "2026-12-29T12:46:22.587Z"
    }
   ],
   "en": [
+   {
+    "t": "Still up and the house is quiet? Let’s bake a cake 🍰🌙",
+    "b": "The kitchen is all yours 😄 Open the snacks in Baby Menu and pick an easy cake: orange 🍊, banana 🍌 or chocolate 🍫? Your little one can wake up to the lovely smell ☕\n\nWhile it bakes, if you haven’t tried Premium 👑 yet, tap the button at the top of the home page and take 3 free days: all the games and stories with no ads, no card and nothing to pay.\n\nHappy baking, and a calm night to you 🤍",
+    "at": "2026-12-30T22:44:59.514Z",
+    "r": "#/snacks",
+    "c": 1
+   },
    {
     "t": "Their laughs today were because of you, Mama 😊💛",
     "b": "The song you sang, the silly face you made, the hug that came at just the right time… behind every laugh today was you 🌷 Take a quiet minute for yourself tonight — you deserve it.",
@@ -103,11 +112,6 @@
     "t": "Stepped on a toy block barefoot? 🧱😅",
     "b": "You’ve picked up the toys ten times today, and there’s still a block waiting for you in the middle of the room 🤍\nA messy home isn’t a failing, Mama. It’s a home where a child is happily playing.\nLeave the toys for a while, sit down and put your feet up for two minutes. Wishing you rest and a home full of laughter 🌷",
     "at": "2026-12-29T14:18:03.456Z"
-   },
-   {
-    "t": "Has your whole day been “moo” and “peekaboo”? 😄☎️",
-    "b": "Since morning you’ve been making animal sounds and singing the same song, without a proper chat with another grown-up 🤍\nMissing yourself a little is normal, Mama. It doesn’t mean you’re tired of your little one.\nCall someone you love for five minutes, and talk about you too. Wishing you someone who truly listens 🌷",
-    "at": "2026-12-29T12:46:22.587Z"
    }
   ],
   "tr": [
@@ -453,5 +457,5 @@
    }
   ]
  },
- "updated": "2026-12-30T18:23:47.617Z"
+ "updated": "2026-12-30T22:44:59.514Z"
 }
