@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "عزم عليكي بلقمته المبلولة؟ 🍪😄",
+    "b": "قاعد بيفطر، وفجأة مدّ إيده الصغيرة بحتة من أكله وقرّبها من بُقك يا ماما 🤍\nدي طريقته يقولك إنه بيحبك، وإن حنيتك عليه كل يوم وصلت له. ابدئي صباحك على مهلك، وخدي لقمة ليكي انتي كمان.\nربنا يحنّن قلبه عليكي ويفرّحك بيه ☀️",
+    "at": "2026-12-30T08:00:10.322Z"
+   },
+   {
     "t": "بتتهزّي وانتي واقفة لوحدك؟ 😄🌙",
     "b": "نيّمتيه في سريره، ولسه جسمك بيتهزّ يمين وشمال كأنه في حضنك يا ماما.\nده مش تعب بس، ده حب بقى عادة. الليل طويل، وانتي عملتي فيه كتير ومحدش شاف. لو هو نايم دلوقتي، سيبي كل حاجة للصبح وارتاحي انتي كمان.\nربنا يهدّي ليله، ويرزقك نوم هادي، ويعوّض سهرك صحة وفرحة بيه 🤍",
     "at": "2026-12-29T23:55:07.874Z"
@@ -50,14 +55,14 @@
     "t": "صاحية بعد الفجر والبيت كله نايم؟ 🌅🤍",
     "b": "الدنيا هادية، والنور لسه بيطلع واحدة واحدة، وانتي صاحية من قبل الكل يا ماما.\nيمكن هو اللي صحّاكي، ويمكن النوم طار منك. في الحالتين الدقايق الهادية دي بتاعتك: خدي نفس عميق، واشربي حاجة دافية، والبيت يستنى شوية.\nربنا يجعل صباحك نور وبركة، ويقوّيكي، ويفرّح قلبك بضحكته النهارده 🌷",
     "at": "2026-12-29T03:48:14.130Z"
-   },
-   {
-    "t": "بصيتي في الساعة كام مرة الليلة؟ 🕐🌙",
-    "b": "وكل مرة تحسبي: لو نام دلوقتي، هلحق أنام كام ساعة؟ 🤍\nسيبي الحسبة يا ماما، ولفّي الساعة الناحية التانية. الليلة دي مش امتحان، وانتي مش مقصّرة عشان لسه صاحية.\nكل ما ينام، ارتاحي انتي كمان، حتى لو شوية صغيرين. والبيت يستنى للصبح.\nربنا يهدّي ليلك، وينيّمه في هدوء، ويريّح قلبك وجسمك 🌷",
-    "at": "2026-12-28T23:39:56.301Z"
    }
   ],
   "en": [
+   {
+    "t": "Did they offer you a soggy bite? 🍪😄",
+    "b": "Halfway through breakfast, a tiny hand reaches out with a squashed piece of food, just for you, Mama 🤍\nIt is their way of saying I love you, and a sign that your daily kindness has reached them. Start the morning slowly, and have a bite of your own too.\nMay today be gentle with you ☀️",
+    "at": "2026-12-30T08:00:10.322Z"
+   },
    {
     "t": "Still swaying with no baby in your arms? 😄🌙",
     "b": "You’ve laid him down in his bed, and you’re still rocking from side to side as if you were holding him, Mama.\nThat isn’t only tiredness, it’s love that became a habit. The night is long, and you did so much in it that nobody saw. If he’s asleep now, leave everything for the morning and rest too.\nWishing you a calm night, quiet sleep, and joy that makes up for every late hour 🤍",
@@ -107,14 +112,14 @@
     "t": "Awake while the whole house is still asleep? 🌅🤍",
     "b": "It’s quiet, the light is just coming in, and you’re up before everyone, Mama.\nMaybe your little one woke you, maybe sleep just slipped away. Either way, these calm minutes are yours: take a deep breath, sip something warm, and let the house wait a little.\nWishing you a gentle morning and a little laugh that fills your heart today 🌷",
     "at": "2026-12-29T03:48:00.472Z"
-   },
-   {
-    "t": "How many times have you checked the clock tonight? 🕐🌙",
-    "b": "And each time you count: if my baby falls asleep now, how many hours will I get? 🤍\nLet the counting go, Mama, and turn the clock around. Tonight is not a test, and being awake doesn’t mean you’re doing anything wrong.\nWhen your little one sleeps, rest too, even for a short while. The house can wait until morning.\nWishing you a calm night and a rested heart 🌷",
-    "at": "2026-12-28T23:40:01.171Z"
    }
   ],
   "tr": [
+   {
+    "t": "Sana ıslak lokmasını mı uzattı? 🍪😄",
+    "b": "Kahvaltının ortasında minicik bir el, ezilmiş bir lokmayı sana uzatıyor anneciğim 🤍\nBu onun seni seviyorum deme şekli. Her gün verdiğin şefkat ona ulaşmış. Sabaha yavaş yavaş başla, kendin için de bir lokma al.\nBugün sana nazik davransın ☀️",
+    "at": "2026-12-30T08:00:10.322Z"
+   },
    {
     "t": "Parmağını tutarak mı uyudu? 🤏🌙",
     "b": "Elini çekersen uyanır diye beşiğin yanında kıpırdamadan durdun 🤍\nO minik el sana tutunuyor, çünkü güvende hissettiği yer sensin. Bugün hiçbir şey yapamadım desen bile.\nParmağını yavaşça çek ve sen de dinlen anneciğim. Bu gece kalbin huzurla dolsun 🌷",
@@ -164,15 +169,14 @@
     "t": "Bacağına yapışmışken mi yemek yapıyorsun? 🍳🤍",
     "b": "Bir elinle yemeği karıştırıyor, öbürüyle başını okşuyorsun, mutfakta adım adım birlikte yürüyorsunuz 😄\nSeni oyalamıyor, sadece özledi ve kucağında sırasını bekliyor.\nBu akşam yemek sade olsun, fazlasıyla yeter anneciğim.\nEvin sıcaklık ve şefkatle dolsun 🌷",
     "at": "2026-12-28T16:47:51.149Z"
-   },
-   {
-    "t": "Doğruyu söylemek üzerine küçük bir masal 🐿️💛",
-    "b": "Soso top oynarken vazoyu kırdı… Acaba annesine doğruyu söyleyecek mi? 🙈\n\n📖 “Soso ve Vazo” artık bütün annelere aboneliksiz açık. Sonunda çocuğunla konuşabileceğin güzel bir soru var.\n\nUygulamayı şimdi aç, “Eğlence”ye, sonra “Bobo’nun masalları”na gir 🌟\nÜzerinde hâlâ taç 👑 mı var? Uygulamayı internet açıkken bir dakika açık bırak, açılır.",
-    "at": "2026-12-28T14:57:02.674Z",
-    "r": "#/fun"
    }
   ],
   "de": [
+   {
+    "t": "Ein matschiger Bissen nur für dich? 🍪😄",
+    "b": "Mitten im Frühstück streckt sich eine kleine Hand aus und hält dir ein zerdrücktes Stück Essen hin, Mama 🤍\nSo sagt dein Kind: Ich hab dich lieb. Deine Fürsorge ist angekommen. Starte langsam in den Morgen und iss auch selbst einen Bissen.\nMöge der Tag sanft zu dir sein ☀️",
+    "at": "2026-12-30T08:00:10.322Z"
+   },
    {
     "t": "Eingeschlafen, mit deinem Finger in der Hand? 🤏🌙",
     "b": "Du standest ganz still am Bettchen, aus Angst, dein Kind könnte aufwachen 🤍\nDie kleine Hand hält dich fest, weil sie sich bei dir sicher fühlt. Auch an Tagen, an denen du denkst, nichts geschafft zu haben.\nZieh den Finger sanft heraus und ruh dich auch aus, Mama. Ich wünsche dir eine friedliche Nacht 🌷",
@@ -222,15 +226,14 @@
     "t": "Kochen mit Kind am Bein? 🍳🤍",
     "b": "Eine Hand rührt, die andere streichelt ein Köpfchen, und ihr schlurft zusammen durch die Küche 😄\nDein Kind hält dich nicht auf. Es hat dich vermisst und wartet auf seinen Platz in deinem Arm.\nWenn das Abendessen heute einfach ist, reicht das völlig, Mama.\nMöge dein Zuhause voller Wärme sein 🌷",
     "at": "2026-12-28T16:47:51.149Z"
-   },
-   {
-    "t": "Eine kleine Geschichte über Ehrlichkeit 🐿️💛",
-    "b": "Soso hat beim Ballspielen die Vase zerbrochen… Sagt sie Mama die Wahrheit? 🙈\n\n📖 „Soso und die Vase“ ist jetzt für alle Mamas ohne Abo offen. Am Ende wartet eine Frage, über die ihr zusammen reden könnt.\n\nÖffne jetzt die App, geh zu „Spaß“ und dann zu „Bobos Geschichten“ 🌟\nIst noch eine Krone 👑 darauf? Lass die App eine Minute mit Internet offen, dann öffnet sie sich.",
-    "at": "2026-12-28T14:57:02.674Z",
-    "r": "#/fun"
    }
   ],
   "fr": [
+   {
+    "t": "Une bouchée toute mouillée pour toi ? 🍪😄",
+    "b": "En plein petit-déjeuner, une petite main te tend un morceau tout écrasé, rien que pour toi, maman 🤍\nC'est sa façon de dire je t'aime. Ta tendresse de chaque jour est bien arrivée. Commence la matinée doucement, et prends une bouchée pour toi aussi.\nQue cette journée te soit douce ☀️",
+    "at": "2026-12-30T08:00:10.322Z"
+   },
    {
     "t": "Endormi en tenant ton doigt ? 🤏🌙",
     "b": "Tu es restée près de son lit sans bouger, de peur de le réveiller en retirant ta main 🤍\nCette petite main te tient parce qu’avec toi, elle se sent en sécurité, même les jours où tu crois n’avoir rien fait.\nRetire ton doigt tout doucement et va te reposer aussi, maman. Je te souhaite une nuit paisible 🌷",
@@ -281,14 +284,14 @@
     "t": "Tu refais toute ta journée avant de dormir ? 💭🌙",
     "b": "Pourquoi ai-je haussé le ton ? Qu’aurais-je dû faire ? Et pendant ce temps, ton petit dort paisiblement 🤍\nLe câlin qui a suivi compte plus que le moment où la patience a manqué.\nCe soir, repense à une seule jolie chose partagée, et laisse passer le reste.\nTu as fait ce que tu pouvais, maman, et c’est beaucoup. Que ton cœur s’apaise 🌷",
     "at": "2026-12-28T19:46:41.515Z"
-   },
-   {
-    "t": "Tu cuisines avec un petit accroché à ta jambe ? 🍳🤍",
-    "b": "Une main remue, l’autre caresse une petite tête, et vous avancez ensemble dans la cuisine 😄\nTon enfant ne te ralentit pas, tu lui as manqué et il attend son tour dans tes bras.\nSi le dîner est tout simple ce soir, c’est déjà beaucoup, maman.\nQue ta maison soit pleine de chaleur et de tendresse 🌷",
-    "at": "2026-12-28T16:47:51.149Z"
    }
   ],
   "pt": [
+   {
+    "t": "Um pedacinho babado só para você? 🍪😄",
+    "b": "No meio do café da manhã, uma mãozinha se estica e oferece um pedaço amassado de comida, só para você, mamãe 🤍\nÉ o jeitinho de dizer eu te amo. O seu carinho de todo dia chegou lá. Comece a manhã com calma e coma um pedacinho também.\nQue o dia seja leve com você ☀️",
+    "at": "2026-12-30T08:00:10.322Z"
+   },
    {
     "t": "Dormiu segurando o seu dedo? 🤏🌙",
     "b": "Você ficou parada ao lado do berço, com medo de acordar seu bebê ao tirar a mão 🤍\nAquela mãozinha segura você porque ali se sente segura, mesmo nos dias em que parece que você não fez nada.\nTire o dedo devagarinho e vá descansar também, mamãe. Que seu coração durma em paz 🌷",
@@ -338,15 +341,14 @@
     "t": "Cozinhando com um pequeno agarrado na perna? 🍳🤍",
     "b": "Uma mão mexe a panela, a outra faz carinho na cabecinha, e vocês andam juntos pela cozinha 😄\nSeu filho não está atrapalhando, só ficou com saudade e espera a vez dele no seu colo.\nSe o jantar for simples hoje, já é mais do que suficiente, mamãe.\nQue sua casa seja cheia de calor e ternura 🌷",
     "at": "2026-12-28T16:47:51.149Z"
-   },
-   {
-    "t": "Uma historinha sobre dizer a verdade 🐿️💛",
-    "b": "Soso quebrou o vaso jogando bola… será que ela vai contar a verdade para a mamãe? 🙈\n\n📖 “Soso e o vaso” agora está aberta para todas as mamães, sem assinatura. No final há uma pergunta para vocês conversarem juntos.\n\nAbra o app agora, vá em “Diversão” e depois em “Histórias do Bobo” 🌟\nAinda aparece uma coroa 👑? Deixe o app aberto com internet por um minuto e ela será liberada.",
-    "at": "2026-12-28T14:57:02.674Z",
-    "r": "#/fun"
    }
   ],
   "zh": [
+   {
+    "t": "宝宝把咬过的那口递给你了吗？🍪😄",
+    "b": "早餐吃到一半，一只小手伸过来，把捏扁的一小块食物送到你嘴边，妈妈 🤍\n这是宝宝在说“我爱你”。你每天的温柔，宝宝都收到了。早晨慢慢来，也给自己吃上一口。\n愿今天温柔待你 ☀️",
+    "at": "2026-12-30T08:00:10.322Z"
+   },
    {
     "t": "睡着了还抓着你的手指？🤏🌙",
     "b": "你站在小床边一动不动，生怕把手抽出来会吵醒宝宝 🤍\n那只小手抓着你，因为在你身边最安心，哪怕你觉得今天什么都没做成。\n轻轻抽出手指，妈妈你也去休息吧。愿你今晚心里安稳，睡个好觉 🌷",
@@ -396,15 +398,14 @@
     "t": "做饭时腿上还挂着小宝贝？🍳🤍",
     "b": "一只手翻着锅，另一只手摸摸小脑袋，你们俩在厨房里一步一步慢慢挪 😄\n宝宝不是在添乱，只是想你了，等着轮到自己被抱一抱。\n今晚的饭菜简单一点，就已经很好了，妈妈。\n愿你的家充满温暖和温柔 🌷",
     "at": "2026-12-28T16:47:51.149Z"
-   },
-   {
-    "t": "一个关于说实话的小故事 🐿️💛",
-    "b": "苏苏玩球时打碎了花瓶……她会告诉妈妈实话吗？🙈\n\n📖《小松鼠苏苏和花瓶》现在对所有妈妈开放，无需订阅。故事结尾还有一个问题，可以和宝宝一起聊聊。\n\n现在打开应用，进入“玩乐”，再点“波波的故事” 🌟\n如果上面还有皇冠 👑，请联网并让应用打开一分钟，就会解锁。",
-    "at": "2026-12-28T14:57:02.674Z",
-    "r": "#/fun"
    }
   ],
   "nl": [
+   {
+    "t": "Een kleffe hap, speciaal voor jou? 🍪😄",
+    "b": "Midden in het ontbijt steekt een klein handje je een geplet stukje eten toe, speciaal voor jou, mama 🤍\nZo zegt je kindje: ik hou van je. Jouw zorg van elke dag is aangekomen. Begin de ochtend rustig en neem zelf ook een hapje.\nIk wens je een zachte dag ☀️",
+    "at": "2026-12-30T08:00:10.322Z"
+   },
    {
     "t": "In slaap gevallen met jouw vinger vast? 🤏🌙",
     "b": "Je stond doodstil naast het bedje, bang dat je kindje wakker werd als je je hand weghaalde 🤍\nDat kleine handje houdt je vast omdat het zich bij jou veilig voelt, ook op dagen dat je denkt dat je niets hebt gedaan.\nHaal je vinger er zachtjes uit en ga zelf ook rusten, mama. Ik wens je een vredige nacht 🌷",
@@ -454,14 +455,8 @@
     "t": "Koken met een kleintje aan je been? 🍳🤍",
     "b": "Eén hand roert, de andere aait een hoofdje, en samen schuifelen jullie door de keuken 😄\nJe kind houdt je niet op, het heeft je gemist en wacht op zijn beurt in je armen.\nIs het eten vanavond simpel? Dat is meer dan genoeg, mama.\nMoge je huis vol warmte en tederheid zijn 🌷",
     "at": "2026-12-28T16:47:51.149Z"
-   },
-   {
-    "t": "Een klein verhaaltje over eerlijk zijn 🐿️💛",
-    "b": "Soso heeft de vaas gebroken met haar bal… Vertelt ze mama de waarheid? 🙈\n\n📖 “Soso en de vaas” is nu open voor alle mama’s, zonder abonnement. Aan het eind staat een vraag om samen over te praten.\n\nOpen de app, ga naar “Plezier” en dan naar “Bobo’s verhaaltjes” 🌟\nZie je nog een kroontje 👑? Laat de app een minuut open met internet, dan gaat het verhaaltje open.",
-    "at": "2026-12-28T14:57:02.674Z",
-    "r": "#/fun"
    }
   ]
  },
- "updated": "2026-12-29T23:55:14.281Z"
+ "updated": "2026-12-30T08:00:10.322Z"
 }
