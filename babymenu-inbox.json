@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "إنتي دنيته كلها 🌍💛",
+    "b": "لما بيدوّر عليكي بعينيه، ولما بيهدى أول ما ياخد حضنك.. ده لأنك أمانه 🤍\nمهما كان يومك متعب، حبك هو أحلى حاجة بتقدميهاله 🌷\nربنا يخليكي ليه ويخليه ليكي 🤲",
+    "at": "2026-12-30T16:33:19.564Z"
+   },
+   {
     "t": "جابلك نفس اللعبة للمرة العشرين؟ 🚗😄",
     "b": "كل دقيقة ييجي يحط لعبته في إيدك، ويستنى يشوف وشك هتعملي إيه 🤍\nهو مش عايز اللعبة، هو عايز نظرة منك. و«الله! حلوة أوي!» بتكفّيه، حتى لو قلتيها وانتي تعبانة.\nومش لازم تلعبي معاه طول اليوم عشان تبقي أم حلوة. شوية وقت بقلبك بيفضلوا معاه.\nربنا يفرّح قلبك بيه ويقوّيكي يا ماما 🤍",
     "at": "2026-12-30T10:21:01.059Z"
@@ -50,14 +55,14 @@
     "at": "2026-12-29T10:17:07.559Z",
     "r": "#/",
     "c": 1
-   },
-   {
-    "t": "لسه بالبيجامة وشعرك زي ما هو؟ 👚😄",
-    "b": "غيّرتيله وأكّلتيه وسرّحتيله شعره، وانتي لسه ما بصّيتيش في المراية النهارده 🤍\nده مش إهمال يا ماما، ده يوم بدأ بيه هو الأول. وهو شايفك أحلى واحدة في الدنيا بالبيجامة دي.\nخدي خمس دقايق ليكي: اغسلي وشك، والبسي حاجة بتحبيها. ربنا ينوّر يومك ويفرّحك بيه 🌷",
-    "at": "2026-12-29T07:06:02.691Z"
    }
   ],
   "en": [
+   {
+    "t": "You are their whole world 🌍💛",
+    "b": "When their eyes search for you, and they calm down the moment you hold them.. it’s because you are their safe place 🤍\nHowever tiring your day, your love is the best gift you give them 🌷",
+    "at": "2026-12-30T16:33:19.564Z"
+   },
    {
     "t": "The same toy for the twentieth time? 🚗😄",
     "b": "Every minute he puts his toy in your hand, then waits to see your face 🤍\nIt isn’t really about the toy, it’s about a look from you. A little “Wow, how lovely!” is enough, even when you say it tired.\nYou don’t have to play all day to be a good mother. A little time with your whole heart stays with him.\nWishing you joy and strength, Mama 🤍",
@@ -107,14 +112,14 @@
     "at": "2026-12-29T10:17:07.559Z",
     "r": "#/",
     "c": 1
-   },
-   {
-    "t": "Still in your pyjamas, hair still a mess? 👚😄",
-    "b": "You changed him, fed him and brushed his hair, and you haven’t even looked in the mirror yet 🤍\nThat isn’t neglect, Mama, it’s a day that started with your little one. In those eyes you’re the most beautiful person in the world, pyjamas and all.\nTake five minutes: wash your face, put on something you love. Wishing you a bright, happy day 🌷",
-    "at": "2026-12-29T07:06:02.691Z"
    }
   ],
   "tr": [
+   {
+    "t": "Sen onun tüm dünyasısın 🌍💛",
+    "b": "Gözleri seni aradığında, kucağına gelince hemen sakinleştiğinde.. bu senin onun güvenli limanı olduğun içindir 🤍\nGünün ne kadar yorucu olursa olsun, sevgin ona verdiğin en güzel hediye 🌷",
+    "at": "2026-12-30T16:33:19.564Z"
+   },
    {
     "t": "Aynı oyuncağı yirminci kez mi getirdi? 🚗😄",
     "b": "Her dakika oyuncağını eline bırakıyor, sonra yüzüne bakıp bekliyor 🤍\nAslında istediği oyuncak değil, senden bir bakış. Yorgunken söylesen bile “Aa, ne güzelmiş!” demen ona yeter.\nİyi bir anne olmak için bütün gün oynaman gerekmiyor. Gönülden verdiğin kısacık zaman onda kalır.\nAllah onunla yüzünü güldürsün, sana güç versin anneciğim 🤍",
@@ -164,14 +169,14 @@
     "t": "Hâlâ pijamalı, saçların dağınık mı? 👚😄",
     "b": "Altını değiştirdin, karnını doyurdun, saçını taradın; ama sen daha aynaya bile bakmadın 🤍\nBu ihmal değil anneciğim, güne önce onunla başladın. Onun gözünde pijamanla bile dünyanın en güzelisin.\nKendine beş dakika ayır: yüzünü yıka, sevdiğin bir şey giy. Günün aydınlık ve neşeli geçsin 🌷",
     "at": "2026-12-29T07:06:02.691Z"
-   },
-   {
-    "t": "Uyumadan önce bütün günü yeniden mi yaşıyorsun? 💭🌙",
-    "b": "Neden sesimi yükselttim? Ne yapmalıydım? Oysa miniğin huzurla uyuyor 🤍\nSonrasındaki sarılman, sabrının taştığı o andan daha değerli.\nBu gece paylaştığınız tek bir güzel anı hatırla, gerisini bırak gitsin.\nElinden geleni yaptın anneciğim, bu da çok şey. Kalbin huzur bulsun 🌷",
-    "at": "2026-12-28T19:46:41.515Z"
    }
   ],
   "de": [
+   {
+    "t": "Du bist seine ganze Welt 🌍💛",
+    "b": "Wenn seine Augen dich suchen und es sich in deinen Armen sofort beruhigt.. dann, weil du sein sicherer Ort bist 🤍\nWie anstrengend dein Tag auch ist, deine Liebe ist das schönste Geschenk für dein Kind 🌷",
+    "at": "2026-12-30T16:33:19.564Z"
+   },
    {
     "t": "Dasselbe Spielzeug zum zwanzigsten Mal? 🚗😄",
     "b": "Jede Minute legt dein Kind dir sein Spielzeug in die Hand und wartet auf dein Gesicht 🤍\nEs geht gar nicht um das Spielzeug, sondern um einen Blick von dir. Ein kleines „Oh, wie schön!“ reicht, auch wenn du müde bist.\nDu musst nicht den ganzen Tag spielen, um eine gute Mutter zu sein. Ein bisschen Zeit von Herzen bleibt.\nWir wünschen dir Freude und Kraft, Mama 🤍",
@@ -221,14 +226,14 @@
     "t": "Noch im Schlafanzug, Haare noch zerzaust? 👚😄",
     "b": "Dein Kind ist gewickelt, satt und gekämmt, und du hast noch nicht einmal in den Spiegel geschaut 🤍\nDas ist keine Nachlässigkeit, Mama, dein Tag hat einfach mit deinem Kleinen begonnen. Für dein Kind bist du die Schönste der Welt, auch im Schlafanzug.\nNimm dir fünf Minuten: Gesicht waschen, etwas anziehen, das du magst. Hab einen hellen, frohen Tag 🌷",
     "at": "2026-12-29T07:06:02.691Z"
-   },
-   {
-    "t": "Gehst du vor dem Schlafen den ganzen Tag durch? 💭🌙",
-    "b": "Warum bin ich laut geworden? Was hätte ich tun sollen? Und dein Kind schläft dabei ganz friedlich 🤍\nDie Umarmung danach zählt mehr als der Moment, in dem die Geduld weg war.\nDenk heute Abend an eine schöne Sache mit euch beiden und lass den Rest los.\nDu hast getan, was du konntest, Mama, und das ist viel. Möge dein Herz zur Ruhe kommen 🌷",
-    "at": "2026-12-28T19:46:41.515Z"
    }
   ],
   "fr": [
+   {
+    "t": "Vous êtes tout son monde 🌍💛",
+    "b": "Quand ses yeux vous cherchent et qu’il se calme dès qu’il est dans vos bras.. c’est parce que vous êtes son refuge 🤍\nMême après une journée fatigante, votre amour est le plus beau cadeau que vous lui faites 🌷",
+    "at": "2026-12-30T16:33:19.564Z"
+   },
    {
     "t": "Le même jouet pour la vingtième fois ? 🚗😄",
     "b": "Chaque minute, ton enfant pose son jouet dans ta main et attend de voir ton visage 🤍\nCe n’est pas vraiment le jouet, c’est ton regard qu’il cherche. Un petit « Oh, que c’est beau ! » suffit, même quand tu es fatiguée.\nPas besoin de jouer toute la journée pour être une bonne mère. Un peu de temps donné avec le cœur lui reste.\nOn te souhaite joie et force, maman 🤍",
@@ -278,15 +283,14 @@
     "t": "Encore en pyjama, les cheveux en bataille ? 👚😄",
     "b": "Tu l’as changé, nourri, coiffé, et tu ne t’es pas encore regardée dans le miroir 🤍\nCe n’est pas du laisser-aller, maman, c’est une journée qui a commencé par ton petit. À ses yeux, tu es la plus belle du monde, même en pyjama.\nPrends cinq minutes : lave-toi le visage, mets un vêtement que tu aimes. Que ta journée soit douce et lumineuse 🌷",
     "at": "2026-12-29T07:06:02.691Z"
-   },
-   {
-    "t": "Pas de son dans les histoires ? 🔊📖",
-    "b": "C’est facile, maman :\n1️⃣ Touche le haut-parleur 🔊 en haut de l’appli s’il est barré en rouge, et monte le volume du téléphone.\n2️⃣ Ouvre l’histoire et touche « Écouter ».\n3️⃣ Les sons sont gardés sur notre serveur pour que l’appli reste légère, et ils se téléchargent la première fois. Ouvre l’appli en Wi‑Fi et laisse-la ouverte quelques minutes. Ensuite, ils démarrent plus vite 💛",
-    "at": "2026-12-28T22:31:40.279Z",
-    "r": "#/"
    }
   ],
   "pt": [
+   {
+    "t": "Você é o mundo inteiro dele 🌍💛",
+    "b": "Quando os olhinhos procuram por você e ele se acalma no seu colo.. é porque você é o lugar seguro dele 🤍\nPor mais cansativo que seja o dia, o seu amor é o melhor presente que você dá a ele 🌷",
+    "at": "2026-12-30T16:33:19.564Z"
+   },
    {
     "t": "O mesmo brinquedo pela vigésima vez? 🚗😄",
     "b": "A cada minuto seu pequeno coloca o brinquedo na sua mão e espera para ver seu rosto 🤍\nNão é bem o brinquedo, é um olhar seu. Um “Nossa, que lindo!” já basta, mesmo dito com cansaço.\nVocê não precisa brincar o dia todo para ser uma boa mãe. Um pouquinho de tempo com o coração fica com ele.\nQue não faltem alegria e força, mamãe 🤍",
@@ -336,14 +340,14 @@
     "t": "Ainda de pijama e com o cabelo bagunçado? 👚😄",
     "b": "Você trocou, alimentou e penteou o seu pequeno, e ainda nem se olhou no espelho 🤍\nIsso não é descuido, mamãe, é um dia que começou por ele. Para o seu filho, você é a pessoa mais linda do mundo, até de pijama.\nTire cinco minutos: lave o rosto, vista algo de que você gosta. Que o seu dia seja leve e cheio de luz 🌷",
     "at": "2026-12-29T07:06:02.691Z"
-   },
-   {
-    "t": "Repassando o dia inteiro antes de dormir? 💭🌙",
-    "b": "Por que levantei a voz? O que eu devia ter feito? E enquanto isso seu pequeno dorme em paz 🤍\nO abraço que veio depois vale mais do que o momento em que a paciência acabou.\nHoje à noite, lembre de uma coisa boa que vocês viveram e deixe o resto passar.\nVocê fez o que pôde, mamãe, e isso é muito. Que seu coração descanse 🌷",
-    "at": "2026-12-28T19:46:41.515Z"
    }
   ],
   "zh": [
+   {
+    "t": "你就是宝宝的全世界 🌍💛",
+    "b": "当宝宝用眼睛找你，一到你怀里就安静下来.. 那是因为你是他最安心的地方 🤍\n不管今天多累，你的爱就是给宝宝最好的礼物 🌷",
+    "at": "2026-12-30T16:33:19.564Z"
+   },
    {
     "t": "同一个玩具，第二十次递给你？🚗😄",
     "b": "每隔一分钟，宝宝就把玩具放到你手里，然后等着看你的表情 🤍\n宝宝想要的其实不是玩具，而是你的目光。一句“哇，真好看！”就够了，哪怕你说的时候已经很累。\n不用整天陪玩，你也是好妈妈。用心陪伴的一小会儿，会留在宝宝心里。\n愿你开心、有力量，妈妈 🤍",
@@ -393,14 +397,14 @@
     "t": "还穿着睡衣，头发也没梳？👚😄",
     "b": "给宝宝换好了、喂饱了、头发也梳好了，你自己却还没照过镜子 🤍\n妈妈，这不是邋遢，只是这一天先从宝宝开始。在宝宝眼里，穿着睡衣的你也是全世界最美的人。\n给自己五分钟：洗洗脸，换上一件喜欢的衣服。愿你今天明亮又开心 🌷",
     "at": "2026-12-29T07:06:02.691Z"
-   },
-   {
-    "t": "睡前又把一整天回想了一遍？💭🌙",
-    "b": "我为什么大声了？当时该怎么做？而此刻，宝宝正睡得安安稳稳 🤍\n后来的那个拥抱，比失去耐心的那一刻更重要。\n今晚，只想一件你们之间的美好小事，其他的就让它过去吧。\n你已经尽力了，妈妈，这已经很了不起。愿你的心得到安宁 🌷",
-    "at": "2026-12-28T19:46:41.515Z"
    }
   ],
   "nl": [
+   {
+    "t": "Jij bent zijn hele wereld 🌍💛",
+    "b": "Als zijn oogjes jou zoeken en hij meteen rustig wordt in je armen.. dan is dat omdat jij zijn veilige plek bent 🤍\nHoe vermoeiend je dag ook is, jouw liefde is het mooiste cadeau dat je hem geeft 🌷",
+    "at": "2026-12-30T16:33:19.564Z"
+   },
    {
     "t": "Hetzelfde speeltje voor de twintigste keer? 🚗😄",
     "b": "Elke minuut legt je kindje het speeltje in je hand en wacht op je gezicht 🤍\nHet gaat niet om het speeltje, maar om een blik van jou. Een klein ‘Oh, wat mooi!’ is genoeg, ook als je moe bent.\nJe hoeft niet de hele dag te spelen om een goede moeder te zijn. Een beetje tijd met heel je hart blijft bij je kindje.\nWe wensen je vreugde en kracht, mama 🤍",
@@ -450,13 +454,8 @@
     "t": "Nog in pyjama, haren nog in de war? 👚😄",
     "b": "Je kleintje is verschoond, heeft gegeten en zijn haartjes zijn gekamd, en jij hebt nog niet eens in de spiegel gekeken 🤍\nDat is geen slordigheid, mama, je dag begon gewoon met je kind. In die oogjes ben jij de mooiste van de wereld, ook in pyjama.\nNeem vijf minuten: was je gezicht, trek iets aan wat je fijn vindt. Ik wens je een lichte, vrolijke dag 🌷",
     "at": "2026-12-29T07:06:02.691Z"
-   },
-   {
-    "t": "Loop je de hele dag nog eens na voor het slapen? 💭🌙",
-    "b": "Waarom verhief ik mijn stem? Wat had ik moeten doen? En ondertussen slaapt je kleintje heel vredig 🤍\nDe knuffel erna telt meer dan het moment waarop je geduld op was.\nDenk vanavond aan één mooi moment samen en laat de rest los.\nJe hebt gedaan wat je kon, mama, en dat is veel. Moge je hart tot rust komen 🌷",
-    "at": "2026-12-28T19:46:41.515Z"
    }
   ]
  },
- "updated": "2026-12-30T10:21:32.316Z"
+ "updated": "2026-12-30T16:33:19.564Z"
 }
