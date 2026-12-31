@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "صباحك هادي ورايق يا ماما ☕🌿",
+    "b": "قبل زحمة اليوم، خدي لنفسك دقيقة: افتحي الشباك، خدي نفس عميق، واشربي مشروبك السخن وهو لسه سخن 😌\nحضن صغير لطفلك وابتسامة منك.. وكده يومكم بدأ أحلى بداية 💛",
+    "at": "2026-12-31T07:33:16.384Z"
+   },
+   {
     "t": "سهرانة والبيت هادي؟ تيجي نعمل كيكة؟ 🍰🌙",
     "b": "البيت ساكت والمطبخ ليكي لوحدك 😄 افتحي السناكس في بيبي منيو واختاري كيكة سهلة: برتقال 🍊 ولا موز 🍌 ولا شوكولاتة 🍫؟ يصحى حبيبك الصبح على ريحتها ☕\n\nوانتي مستنياها تستوي، لو لسه ما جرّبتيش بريميوم 👑 دوسي الزرار فوق في الرئيسية وخدي 3 أيام هدية: كل الألعاب والحكايات من غير إعلانات، ومن غير بطاقة ولا هتدفعي حاجة.\n\nوصفة هنية، وليلة هادية عليكي 🤍",
     "at": "2026-12-30T22:44:59.514Z",
@@ -50,14 +55,14 @@
     "t": "بخصوص تحديثات بيبي منيو 🤍",
     "b": "نتمنى ما تكونوش انزعجتوا من كتر التحديثات. كنا بنحاول قدر الإمكان نوصل بالتطبيق لأفضل نتيجة ترضينا وترضيكم، وكنا ومازلنا في مرحلة التطوير.\nومن بعد النهارده، هنحدد يوم واحد بس في الأسبوع للتحديثات.\nشكرًا لصبركم وثقتكم فينا 🌷",
     "at": "2026-12-29T14:57:38.912Z"
-   },
-   {
-    "t": "دوستي على مكعب وانتي حافية؟ 🧱😅",
-    "b": "لمّيتي اللعب من على الأرض عشر مرات النهارده، ولسه في مكعب مستنيكي في نص الصالة 🤍\nالبيت المكركب ده مش تقصير منك يا ماما، ده بيت فيه طفل بيلعب ومبسوط.\nسيبي اللعب مكانه شوية، واقعدي وارفعي رجلك دقيقتين. ربنا يريّح جسمك، ويملا بيتك ضحك 🌷",
-    "at": "2026-12-29T14:18:03.456Z"
    }
   ],
   "en": [
+   {
+    "t": "A calm, cozy morning to you, mama ☕🌿",
+    "b": "Before the day gets busy, take a minute for yourself: open the window, take a deep breath, and enjoy your warm drink while it’s still warm 😌\nA little hug for your baby and a smile from you, and your day is off to the sweetest start 💛",
+    "at": "2026-12-31T07:33:16.384Z"
+   },
    {
     "t": "Still up and the house is quiet? Let’s bake a cake 🍰🌙",
     "b": "The kitchen is all yours 😄 Open the snacks in Baby Menu and pick an easy cake: orange 🍊, banana 🍌 or chocolate 🍫? Your little one can wake up to the lovely smell ☕\n\nWhile it bakes, if you haven’t tried Premium 👑 yet, tap the button at the top of the home page and take 3 free days: all the games and stories with no ads, no card and nothing to pay.\n\nHappy baking, and a calm night to you 🤍",
@@ -107,14 +112,14 @@
     "t": "About Baby Menu updates 🤍",
     "b": "We hope the many updates haven’t bothered you. We’ve been doing our best to make the app as good as it can be, for you and for us, and we are still developing it.\nAfter today, we’ll keep updates to just one day a week.\nThank you for your patience and trust 🌷",
     "at": "2026-12-29T14:57:38.912Z"
-   },
-   {
-    "t": "Stepped on a toy block barefoot? 🧱😅",
-    "b": "You’ve picked up the toys ten times today, and there’s still a block waiting for you in the middle of the room 🤍\nA messy home isn’t a failing, Mama. It’s a home where a child is happily playing.\nLeave the toys for a while, sit down and put your feet up for two minutes. Wishing you rest and a home full of laughter 🌷",
-    "at": "2026-12-29T14:18:03.456Z"
    }
   ],
   "tr": [
+   {
+    "t": "Huzurlu ve keyifli bir sabah dilerim, anne ☕🌿",
+    "b": "Gün koşturmacası başlamadan kendine bir dakika ayır: pencereyi aç, derin bir nefes al ve sıcak içeceğini daha soğumadan iç 😌\nBebeğine küçük bir sarılma ve senden bir gülümseme… Gününüz en tatlı şekilde başladı bile 💛",
+    "at": "2026-12-31T07:33:16.384Z"
+   },
    {
     "t": "Bugünkü kahkahaları senin sayende anne 😊💛",
     "b": "Söylediğin şarkı, yaptığın komik surat, tam zamanında gelen o sarılma… bugün duyduğun her kahkahanın arkasında sen vardın 🌷 Bu akşam kendine sakin bir dakika ayır — bunu hak ediyorsun.",
@@ -162,16 +167,14 @@
     "t": "Bugün tek sohbetin “möö” ve “ce-ee” mi? 😄☎️",
     "b": "Sabahtan beri hayvan sesleri çıkarıp aynı şarkıyı söylüyorsun, bir yetişkinle iki çift laf edemedin 🤍\nKendini özlemen çok normal anneciğim, bu ondan bıktığın anlamına gelmez.\nSevdiğin birini beş dakika ara, biraz da kendinden bahset. Seni gönülden dinleyen birileri hep yanında olsun 🌷",
     "at": "2026-12-29T12:46:22.587Z"
-   },
-   {
-    "t": "Denemeyi kaçırdın mı, yoksa bitti mi? 👑💛",
-    "b": "🎁 Henüz denemedin mi? 3 gün Premium ücretsiz, hiçbir ödeme yok. Başlamak için ana sayfanın üstündeki Premium 👑 düğmesine dokun.\n\n👑 Denemen bitti mi? Baby Menu Premium’a abone ol, çocuğun tüm oyunlara ve masallara reklamsız devam etsin.\n\n💬 Abonelikte sorun mu yaşadın? Bize WhatsApp’tan ya da sayfamızdan yaz. İki düğme de abonelik sayfasında, adım adım yardımcı oluruz 🤍",
-    "at": "2026-12-29T10:17:07.559Z",
-    "r": "#/",
-    "c": 1
    }
   ],
   "de": [
+   {
+    "t": "Einen ruhigen, gemütlichen Morgen, Mama ☕🌿",
+    "b": "Bevor der Tag hektisch wird, nimm dir eine Minute für dich: Fenster auf, tief durchatmen und dein warmes Getränk genießen, solange es noch warm ist 😌\nEine kleine Umarmung für dein Baby und ein Lächeln von dir – schon beginnt euer Tag ganz wunderbar 💛",
+    "at": "2026-12-31T07:33:16.384Z"
+   },
    {
     "t": "Sein Lachen heute war wegen dir, Mama 😊💛",
     "b": "Das Lied, das du gesungen hast, die lustige Grimasse, die Umarmung genau im richtigen Moment… hinter jedem Lachen heute warst du 🌷 Gönn dir heute Abend eine ruhige Minute – du hast sie verdient.",
@@ -219,16 +222,14 @@
     "t": "Heute nur „Muh“ und „Kuckuck“ gesagt? 😄☎️",
     "b": "Seit dem Morgen machst du Tiergeräusche und singst dasselbe Lied, ohne ein richtiges Gespräch mit einem Erwachsenen 🤍\nDass du dich selbst ein bisschen vermisst, ist normal, Mama. Es heißt nicht, dass du dein Kind satt hast.\nRuf fünf Minuten jemanden an, den du magst, und erzähl auch von dir. Ich wünsche dir jemanden, der wirklich zuhört 🌷",
     "at": "2026-12-29T12:46:22.587Z"
-   },
-   {
-    "t": "Test verpasst oder schon vorbei? 👑💛",
-    "b": "🎁 Noch nicht ausprobiert? 3 Tage Premium kostenlos, ohne Zahlung. Tippe oben auf der Startseite auf Premium 👑 und starte.\n\n👑 Ist dein Test vorbei? Mit Baby Menu Premium behält dein Kind alle Spiele und Geschichten, ohne Werbung.\n\n💬 Probleme beim Abonnieren? Schreib uns auf WhatsApp oder über unsere Facebook-Seite. Beide Buttons findest du auf der Abo-Seite, wir helfen dir Schritt für Schritt 🤍",
-    "at": "2026-12-29T10:17:07.559Z",
-    "r": "#/",
-    "c": 1
    }
   ],
   "fr": [
+   {
+    "t": "Un matin doux et serein, maman ☕🌿",
+    "b": "Avant que la journée s’emballe, prenez une minute pour vous : ouvrez la fenêtre, respirez profondément et savourez votre boisson chaude tant qu’elle est encore chaude 😌\nUn petit câlin à bébé et un sourire de vous, et votre journée commence en douceur 💛",
+    "at": "2026-12-31T07:33:16.384Z"
+   },
    {
     "t": "Ses rires d’aujourd’hui, c’était grâce à toi, maman 😊💛",
     "b": "La chanson que tu as chantée, la grimace rigolote, le câlin arrivé au bon moment… derrière chaque rire d’aujourd’hui, il y avait toi 🌷 Prends une minute calme pour toi ce soir, tu la mérites.",
@@ -276,16 +277,14 @@
     "t": "Toute ta journée en « meuh » et « coucou » ? 😄☎️",
     "b": "Depuis ce matin, tu imites les animaux et tu chantes la même chanson, sans vraie discussion avec un adulte 🤍\nTe manquer un peu à toi-même, c’est normal, maman. Ça ne veut pas dire que tu en as assez de ton petit.\nAppelle cinq minutes quelqu’un que tu aimes, et parle aussi de toi. Je te souhaite quelqu’un qui t’écoute vraiment 🌷",
     "at": "2026-12-29T12:46:22.587Z"
-   },
-   {
-    "t": "Essai manqué ou déjà terminé ? 👑💛",
-    "b": "🎁 Pas encore essayé ? 3 jours de Premium offerts, sans rien payer. Touche le bouton Premium 👑 en haut de l’accueil pour commencer.\n\n👑 Ton essai est terminé ? Abonne-toi à Baby Menu Premium et garde tous les jeux et les histoires pour ton enfant, sans publicité.\n\n💬 Un souci pour t’abonner ? Écris-nous sur WhatsApp ou sur notre page. Les deux boutons sont sur la page d’abonnement, et on t’aide pas à pas 🤍",
-    "at": "2026-12-29T10:17:07.559Z",
-    "r": "#/",
-    "c": 1
    }
   ],
   "pt": [
+   {
+    "t": "Uma manhã calma e gostosa, mamãe ☕🌿",
+    "b": "Antes da correria do dia, tire um minutinho para você: abra a janela, respire fundo e tome sua bebida quentinha enquanto ainda está quente 😌\nUm abraço no seu bebê e um sorriso seu, e o dia de vocês já começa do jeito mais doce 💛",
+    "at": "2026-12-31T07:33:16.384Z"
+   },
    {
     "t": "As risadas de hoje foram por sua causa, mamãe 😊💛",
     "b": "A música que você cantou, a careta engraçada, o abraço que veio na hora certa… por trás de cada risada de hoje estava você 🌷 Tire um minutinho tranquilo para você esta noite, você merece.",
@@ -333,16 +332,14 @@
     "t": "Seu dia inteiro foi “muuu” e “achou”? 😄☎️",
     "b": "Desde cedo você imita bichinhos e canta a mesma música, sem uma conversa de verdade com outro adulto 🤍\nSentir saudade de si mesma é normal, mamãe. Não quer dizer que você cansou do seu pequeno.\nLigue cinco minutos para alguém querido e fale também de você. Que não falte quem escute o seu coração 🌷",
     "at": "2026-12-29T12:46:22.587Z"
-   },
-   {
-    "t": "Perdeu o teste grátis ou ele já acabou? 👑💛",
-    "b": "🎁 Ainda não testou? São 3 dias de Premium grátis, sem pagar nada. Toque no botão Premium 👑 no topo da tela inicial para começar.\n\n👑 Seu teste acabou? Assine o Baby Menu Premium e continue com todos os jogos e histórias para o seu filho, sem anúncios.\n\n💬 Algum problema para assinar? Fale com a gente no WhatsApp ou na nossa página. Os dois botões estão na página de assinatura, e ajudamos você passo a passo 🤍",
-    "at": "2026-12-29T10:17:07.559Z",
-    "r": "#/",
-    "c": 1
    }
   ],
   "zh": [
+   {
+    "t": "妈妈，早安，愿你有个安静舒心的早晨 ☕🌿",
+    "b": "在忙碌开始之前，给自己一分钟：打开窗户，深呼吸，趁热喝下你的热饮 😌\n给宝宝一个小小的拥抱，再给一个微笑，你们的一天就有了最美好的开始 💛",
+    "at": "2026-12-31T07:33:16.384Z"
+   },
    {
     "t": "妈妈，宝宝今天的笑声都是因为你 😊💛",
     "b": "你唱的儿歌，你做的鬼脸，恰好到来的拥抱……今天每一声笑的背后都是你 🌷 今晚给自己留一分钟安静的时间吧，你值得。",
@@ -390,16 +387,14 @@
     "t": "今天说的全是“哞哞”和“躲猫猫”？😄☎️",
     "b": "从早上开始学动物叫、唱同一首歌，还没和大人好好说上几句话 🤍\n妈妈，有点想念从前的自己很正常，这不代表你厌烦了宝宝。\n给喜欢的人打五分钟电话，也聊聊你自己。愿你身边总有人用心听你说话 🌷",
     "at": "2026-12-29T12:46:22.587Z"
-   },
-   {
-    "t": "错过了免费试用，还是已经结束了？👑💛",
-    "b": "🎁 还没试用？免费体验3天高级版，无需付款。点击首页顶部的高级版按钮 👑 即可开始。\n\n👑 试用已经结束？订阅宝宝菜单高级版，宝宝可以继续玩所有游戏、听所有故事，没有广告。\n\n💬 订阅遇到问题？通过 WhatsApp 或我们的主页给我们留言，两个按钮都在订阅页面，我们会一步一步帮你 🤍",
-    "at": "2026-12-29T10:17:07.559Z",
-    "r": "#/",
-    "c": 1
    }
   ],
   "nl": [
+   {
+    "t": "Een rustige, fijne ochtend, mama ☕🌿",
+    "b": "Neem voor de drukte van de dag een minuutje voor jezelf: zet het raam open, adem diep in en geniet van je warme drankje terwijl het nog warm is 😌\nEen kleine knuffel voor je kindje en een glimlach van jou, en jullie dag begint al op z’n mooist 💛",
+    "at": "2026-12-31T07:33:16.384Z"
+   },
    {
     "t": "Zijn lach vandaag was dankzij jou, mama 😊💛",
     "b": "Het liedje dat je zong, het gekke gezicht dat je trok, de knuffel precies op het goede moment… achter elke lach vandaag zat jij 🌷 Neem vanavond een rustige minuut voor jezelf – je verdient het.",
@@ -447,15 +442,8 @@
     "t": "Vandaag alleen “boe” en “kiekeboe” gezegd? 😄☎️",
     "b": "Sinds vanochtend doe je dierengeluiden na en zing je hetzelfde liedje, zonder echt gesprek met een volwassene 🤍\nJezelf een beetje missen is normaal, mama. Het betekent niet dat je genoeg hebt van je kleintje.\nBel vijf minuten iemand van wie je houdt, en vertel ook over jezelf. Ik wens je iemand die echt luistert 🌷",
     "at": "2026-12-29T12:46:22.587Z"
-   },
-   {
-    "t": "Proefperiode gemist of al voorbij? 👑💛",
-    "b": "🎁 Nog niet geprobeerd? 3 dagen Premium gratis, zonder te betalen. Tik bovenaan de startpagina op Premium 👑 om te beginnen.\n\n👑 Is je proefperiode voorbij? Neem Baby Menu Premium en houd alle spelletjes en verhaaltjes voor je kind, zonder reclame.\n\n💬 Lukt het abonneren niet? Stuur ons een bericht via WhatsApp of onze pagina. Beide knoppen staan op de abonnementspagina, en we helpen je stap voor stap 🤍",
-    "at": "2026-12-29T10:17:07.559Z",
-    "r": "#/",
-    "c": 1
    }
   ]
  },
- "updated": "2026-12-30T22:44:59.514Z"
+ "updated": "2026-12-31T07:33:16.384Z"
 }
