@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "كل يوم بتعملي حاجة كبيرة يا ماما ✨",
+    "b": "الكلمة اللي بتعيديها مية مرة، اللعبة اللي بتلعبيها وإنتي تعبانة، والحدوتة اللي بتحكيها تاني.. كل ده طفلك بيتعلم منه الحب والأمان. إحنا فخورين بيكي 💛",
+    "at": "2026-12-31T15:34:12.015Z"
+   },
+   {
     "t": "إنتي عاملة اللي عليكي وزيادة يا ماما 💪💛",
     "b": "حتى لو البيت مش مترتب، والغسيل مستني، وحاسة إنك ما لحقتيش تعملي كل حاجة.. إنتي النهارده أكّلتي وحضنتي وطبطبتي واستحملتي 🌸\nده كفاية جدًا، وإنتي أم رائعة. ارتاحي شوية، تستاهلي 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
@@ -47,17 +52,14 @@
     "t": "نام وهو ماسك صباعك؟ 🤏🌙",
     "b": "وقفتي جنب سريره من غير ما تتحركي، خايفة تسحبي إيدك يصحى 🤍\nالإيد الصغيرة دي ماسكة فيكي عشان انتي أمانه، حتى لو حاسة إنك ما عملتيش حاجة النهارده.\nاسحبي صباعك بالراحة، وروحي ارتاحي انتي كمان يا ماما. ربنا يخليكم لبعض، وينيّم قلبك مطمن 🌷",
     "at": "2026-12-29T20:36:24.951Z"
-   },
-   {
-    "t": "3 أيام بريميوم هدية ليكي يا ماما 🎁👑",
-    "b": "🎁 لسه ما جرّبتيش؟ دوسي زرار بريميوم 👑 فوق في الرئيسية وابدئي 3 أيام هدية، من غير بطاقة ومن غير ما تدفعي حاجة.\n\n👑 تجربتك خلصت وطفلك وحشته ألعاب بوبو وحكاياته؟ اشتركي وكمّلوا سوا من غير إعلانات.\n\n💬 الاشتراك مش راضي يكمل معاكي؟ افتحي الجرس 🔔 في التطبيق، هتلاقي زرار الواتساب ورسايل الصفحة تحت الرسالة دي، وهنساعدك 🤍",
-    "at": "2026-12-29T20:17:09.951Z",
-    "r": "#/",
-    "c": 1,
-    "k": 2
    }
   ],
   "en": [
+   {
+    "t": "Every day you do something big, mama ✨",
+    "b": "The word you repeat a hundred times, the game you play while tired, the story you tell once more.. this is how your child learns love and safety. We are proud of you 💛",
+    "at": "2026-12-31T15:34:12.015Z"
+   },
    {
     "t": "You’re doing more than enough, mama 💪💛",
     "b": "Even if the house is messy, the laundry is waiting, and you feel like you didn’t get to everything… today you fed, hugged, soothed and kept going 🌸\nThat is more than enough, and you’re a wonderful mom. Get some rest, you deserve it 😴💛",
@@ -104,17 +106,14 @@
     "t": "Asleep, still holding your finger? 🤏🌙",
     "b": "You stood by the crib without moving, afraid he’d wake if you pulled your hand away 🤍\nThat little hand holds on because you are where it feels safe, even on days when you feel you got nothing done.\nSlip your finger out gently, and go and rest too, Mama. Wishing you a peaceful heart tonight 🌷",
     "at": "2026-12-29T20:36:24.951Z"
-   },
-   {
-    "t": "3 days of Premium, our gift to you 🎁👑",
-    "b": "🎁 Haven’t tried it yet? Tap the Premium button 👑 at the top of the home page and start 3 free days, with no card and nothing to pay.\n\n👑 Trial over, and your child misses Bobo’s games and stories? Subscribe and carry on together, with no ads.\n\n💬 Trouble subscribing? Open the bell 🔔 in the app. The WhatsApp and page message buttons are under this message, and we’ll help you 🤍",
-    "at": "2026-12-29T20:17:09.951Z",
-    "r": "#/",
-    "c": 1,
-    "k": 2
    }
   ],
   "tr": [
+   {
+    "t": "Her gün büyük bir iş yapıyorsun anne ✨",
+    "b": "Yüz kez tekrarladığın kelime, yorgunken oynadığın oyun, bir kez daha anlattığın masal.. çocuğun sevgiyi ve güveni böyle öğreniyor. Seninle gurur duyuyoruz 💛",
+    "at": "2026-12-31T15:34:12.015Z"
+   },
    {
     "t": "Sen fazlasıyla yetiyorsun, anne 💪💛",
     "b": "Ev dağınık olsa da, çamaşırlar beklese de, her şeye yetişemediğini hissetsen de… bugün besledin, sarıldın, teselli ettin ve pes etmedin 🌸\nBu fazlasıyla yeterli, sen harika bir annesin. Biraz dinlen, bunu hak ediyorsun 😴💛",
@@ -162,14 +161,14 @@
     "t": "Baby Menu güncellemeleri hakkında 🤍",
     "b": "Umarız sık güncellemeler seni rahatsız etmemiştir. Uygulamayı hem senin hem bizim için en iyi hâline getirmeye çalışıyoruz ve hâlâ geliştirme aşamasındayız.\nBugünden sonra güncellemeleri haftada yalnızca bir güne indireceğiz.\nSabrın ve güvenin için teşekkür ederiz 🌷",
     "at": "2026-12-29T14:57:38.912Z"
-   },
-   {
-    "t": "Yalın ayak bir küpe mi bastın? 🧱😅",
-    "b": "Bugün oyuncakları on kez topladın, ama odanın ortasında seni bekleyen bir küp hâlâ var 🤍\nDağınık ev senin eksiğin değil anneciğim, içinde mutlu bir çocuğun oynadığı evdir.\nOyuncakları biraz bırak, otur ve iki dakika ayaklarını uzat. Bedenin dinlensin, evin kahkahayla dolsun 🌷",
-    "at": "2026-12-29T14:18:03.456Z"
    }
   ],
   "de": [
+   {
+    "t": "Jeden Tag leisten Sie Großes, Mama ✨",
+    "b": "Das Wort, das Sie hundertmal wiederholen, das Spiel, das Sie müde mitspielen, die Geschichte, die Sie noch einmal erzählen.. so lernt Ihr Kind Liebe und Geborgenheit. Wir sind stolz auf Sie 💛",
+    "at": "2026-12-31T15:34:12.015Z"
+   },
    {
     "t": "Du machst mehr als genug, Mama 💪💛",
     "b": "Auch wenn die Wohnung unordentlich ist, die Wäsche wartet und du das Gefühl hast, nicht alles geschafft zu haben… heute hast du gefüttert, gekuschelt, getröstet und durchgehalten 🌸\nDas ist mehr als genug, und du bist eine wunderbare Mama. Ruh dich ein bisschen aus, du hast es verdient 😴💛",
@@ -217,14 +216,14 @@
     "t": "Zu den Updates von Baby Menu 🤍",
     "b": "Wir hoffen, die vielen Updates haben dich nicht gestört. Wir geben unser Bestes, damit die App für dich und für uns so gut wie möglich wird, und entwickeln sie noch weiter.\nAb morgen gibt es Updates nur noch an einem Tag pro Woche.\nDanke für deine Geduld und dein Vertrauen 🌷",
     "at": "2026-12-29T14:57:38.912Z"
-   },
-   {
-    "t": "Barfuß auf einen Baustein getreten? 🧱😅",
-    "b": "Zehnmal hast du heute das Spielzeug aufgeräumt, und mitten im Zimmer wartet immer noch ein Baustein auf dich 🤍\nEin unordentliches Zuhause ist kein Versagen, Mama. Hier spielt einfach ein glückliches Kind.\nLass alles kurz liegen, setz dich hin und leg zwei Minuten die Füße hoch. Ich wünsche dir Ruhe und ein Haus voller Lachen 🌷",
-    "at": "2026-12-29T14:18:03.456Z"
    }
   ],
   "fr": [
+   {
+    "t": "Chaque jour, vous faites quelque chose de grand, maman ✨",
+    "b": "Le mot répété cent fois, le jeu joué malgré la fatigue, l’histoire racontée encore une fois.. c’est ainsi que votre enfant apprend l’amour et la sécurité. Nous sommes fiers de vous 💛",
+    "at": "2026-12-31T15:34:12.015Z"
+   },
    {
     "t": "Vous en faites largement assez, maman 💪💛",
     "b": "Même si la maison est en désordre, que le linge attend et que vous avez l’impression de ne pas avoir tout fait… aujourd’hui vous avez nourri, câliné, consolé et tenu bon 🌸\nC’est largement suffisant, et vous êtes une maman formidable. Reposez-vous un peu, vous le méritez 😴💛",
@@ -272,14 +271,14 @@
     "t": "À propos des mises à jour de Baby Menu 🤍",
     "b": "Nous espérons que les nombreuses mises à jour ne t’ont pas dérangée. Nous faisons de notre mieux pour que l’application soit la meilleure possible, pour toi comme pour nous, et elle est encore en développement.\nAprès aujourd’hui, les mises à jour se feront un seul jour par semaine.\nMerci pour ta patience et ta confiance 🌷",
     "at": "2026-12-29T14:57:38.912Z"
-   },
-   {
-    "t": "Tu as marché pieds nus sur un cube ? 🧱😅",
-    "b": "Tu as ramassé les jouets dix fois aujourd’hui, et un cube t’attend encore au milieu du salon 🤍\nUne maison en désordre n’est pas un échec, maman. C’est une maison où un enfant joue, heureux.\nLaisse les jouets un moment, assieds-toi et lève les pieds deux minutes. Je te souhaite du repos et une maison pleine de rires 🌷",
-    "at": "2026-12-29T14:18:03.456Z"
    }
   ],
   "pt": [
+   {
+    "t": "Todo dia você faz algo grandioso, mamãe ✨",
+    "b": "A palavra que você repete cem vezes, a brincadeira mesmo cansada, a história contada mais uma vez.. é assim que seu filho aprende amor e segurança. Temos orgulho de você 💛",
+    "at": "2026-12-31T15:34:12.015Z"
+   },
    {
     "t": "Você já faz mais do que o suficiente, mamãe 💪💛",
     "b": "Mesmo que a casa esteja bagunçada, a roupa esteja esperando e você sinta que não deu conta de tudo… hoje você alimentou, abraçou, acalmou e seguiu firme 🌸\nIsso é mais do que suficiente, e você é uma mãe maravilhosa. Descanse um pouco, você merece 😴💛",
@@ -327,14 +326,14 @@
     "t": "Sobre as atualizações do Baby Menu 🤍",
     "b": "Esperamos que tantas atualizações não tenham incomodado você. Estamos fazendo o possível para deixar o app o melhor que ele pode ser, para você e para nós, e ainda estamos em desenvolvimento.\nDepois de hoje, as atualizações serão em apenas um dia por semana.\nObrigada pela paciência e pela confiança 🌷",
     "at": "2026-12-29T14:57:38.912Z"
-   },
-   {
-    "t": "Pisou descalça em um bloquinho? 🧱😅",
-    "b": "Você já juntou os brinquedos dez vezes hoje, e ainda tem um bloquinho esperando no meio da sala 🤍\nCasa bagunçada não é falha sua, mamãe. É uma casa onde uma criança brinca feliz.\nDeixe os brinquedos um pouco, sente-se e coloque os pés para cima por dois minutos. Que não falte descanso, nem risada na sua casa 🌷",
-    "at": "2026-12-29T14:18:03.456Z"
    }
   ],
   "zh": [
+   {
+    "t": "妈妈，你每天都在做一件了不起的事 ✨",
+    "b": "重复一百遍的话语，累了还陪着玩的游戏，再讲一遍的故事……孩子就是这样学会爱与安全感的。我们为你骄傲 💛",
+    "at": "2026-12-31T15:34:12.015Z"
+   },
    {
     "t": "妈妈，你已经做得非常好了 💪💛",
     "b": "就算家里有点乱、衣服还没洗、觉得今天什么都没来得及做……今天你喂了宝宝、抱了宝宝、安抚了宝宝，一直坚持着 🌸\n这已经足够了，你是一位很棒的妈妈。好好休息一下吧，你值得 😴💛",
@@ -382,14 +381,14 @@
     "t": "关于 Baby Menu 的更新 🤍",
     "b": "希望频繁的更新没有打扰到你。我们一直在尽力把应用做到最好，让你满意，也让我们自己满意，目前仍在不断开发中。\n从明天起，更新将只安排在每周的一天。\n谢谢你的耐心和信任 🌷",
     "at": "2026-12-29T14:57:38.912Z"
-   },
-   {
-    "t": "光脚踩到积木了？🧱😅",
-    "b": "今天玩具已经收了十遍，客厅中间还是有一块积木在等你 🤍\n妈妈，家里乱不是你没做好，而是因为有个孩子在开心地玩。\n玩具先放一放，坐下来，把脚抬高两分钟。愿你好好休息，家里充满笑声 🌷",
-    "at": "2026-12-29T14:18:03.456Z"
    }
   ],
   "nl": [
+   {
+    "t": "Elke dag doe je iets groots, mama ✨",
+    "b": "Het woord dat je honderd keer herhaalt, het spelletje dat je speelt terwijl je moe bent, het verhaaltje dat je nog een keer vertelt.. zo leert je kind liefde en geborgenheid. We zijn trots op je 💛",
+    "at": "2026-12-31T15:34:12.015Z"
+   },
    {
     "t": "Je doet meer dan genoeg, mama 💪💛",
     "b": "Ook als het huis een rommeltje is, de was nog ligt te wachten en je het gevoel hebt dat je niet overal aan toe bent gekomen… vandaag heb je gevoed, geknuffeld, getroost en volgehouden 🌸\nDat is meer dan genoeg, en je bent een geweldige mama. Rust even uit, je verdient het 😴💛",
@@ -437,13 +436,8 @@
     "t": "Over de updates van Baby Menu 🤍",
     "b": "We hopen dat de vele updates je niet hebben gestoord. We doen ons best om de app zo goed mogelijk te maken, voor jou en voor ons, en we zijn nog volop aan het ontwikkelen.\nNa vandaag komen er nog maar op één dag per week updates.\nBedankt voor je geduld en vertrouwen 🌷",
     "at": "2026-12-29T14:57:38.912Z"
-   },
-   {
-    "t": "Op blote voeten op een blokje gestapt? 🧱😅",
-    "b": "Je hebt het speelgoed vandaag al tien keer opgeruimd, en midden in de kamer ligt nog steeds een blokje op je te wachten 🤍\nEen rommelig huis is geen falen, mama. Het is een huis waar een kind blij speelt.\nLaat het speelgoed even liggen, ga zitten en leg twee minuten je voeten omhoog. Ik wens je rust en een huis vol gelach 🌷",
-    "at": "2026-12-29T14:18:03.456Z"
    }
   ]
  },
- "updated": "2026-12-31T12:27:42.804Z"
+ "updated": "2026-12-31T15:35:30.952Z"
 }
