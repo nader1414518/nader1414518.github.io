@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "كل سنة وانتي طيبة يا ماما 🎆💛",
+    "b": "سنة 2027 سعيدة عليكي وعلى حبايبك 🤍\nشكرًا إنك معانا في بيبي منيو، وإن طفلك كبر قدامنا وجبة وضحكة وحكاية.\nربنا يجعلها سنة خير وصحة وراحة بال، ويفرّحك بيهم ويخلّيهملك 🌙\nمن بوبو وكل بيبي منيو: سنة سعيدة! 🧸🎉",
+    "at": "2026-12-31T22:02:14.956Z"
+   },
+   {
     "t": "الناس مستنية ١٢ وانتي مستنية ينام؟ 🎆😄",
     "b": "الدنيا سهرانة بتعدّ الدقايق، وانتي بتعدّي معاه الخرفان يا ماما 🤍\nلو السنة الجديدة دخلت وانتي بالبيجامة ونص نايمة، ماتزعليش. أحلى حاجة في السنة دي نايمة في سريرها الصغير.\nنامي بدري لو قدرتي، السنة هتستناكي للصبح.\nربنا يجعلها سنة هادية عليكي، مليانة ضحك وصحة وراحة بال 🌙",
     "at": "2026-12-31T21:01:36.396Z"
@@ -47,14 +52,14 @@
     "t": "عزم عليكي بلقمته المبلولة؟ 🍪😄",
     "b": "قاعد بيفطر، وفجأة مدّ إيده الصغيرة بحتة من أكله وقرّبها من بُقك يا ماما 🤍\nدي طريقته يقولك إنه بيحبك، وإن حنيتك عليه كل يوم وصلت له. ابدئي صباحك على مهلك، وخدي لقمة ليكي انتي كمان.\nربنا يحنّن قلبه عليكي ويفرّحك بيه ☀️",
     "at": "2026-12-30T08:00:10.322Z"
-   },
-   {
-    "t": "بتتهزّي وانتي واقفة لوحدك؟ 😄🌙",
-    "b": "نيّمتيه في سريره، ولسه جسمك بيتهزّ يمين وشمال كأنه في حضنك يا ماما.\nده مش تعب بس، ده حب بقى عادة. الليل طويل، وانتي عملتي فيه كتير ومحدش شاف. لو هو نايم دلوقتي، سيبي كل حاجة للصبح وارتاحي انتي كمان.\nربنا يهدّي ليله، ويرزقك نوم هادي، ويعوّض سهرك صحة وفرحة بيه 🤍",
-    "at": "2026-12-29T23:55:07.874Z"
    }
   ],
   "en": [
+   {
+    "t": "Happy New Year, Mama! 🎆💛",
+    "b": "A happy 2027 to you and your little ones 🤍\nThank you for being with us at Baby Menu, and for letting us share the meals, the giggles and the stories.\nMay it be a year of health, joy and peace of mind for your family 🌙\nFrom Bobo and all of Baby Menu: Happy New Year! 🧸🎉",
+    "at": "2026-12-31T22:02:14.956Z"
+   },
    {
     "t": "Everyone awaits midnight, you await sleep? 🎆😄",
     "b": "The world is counting down the minutes, and you are counting sheep with your little one, Mama 🤍\nIf the new year arrives while you are in pyjamas and half asleep, that is fine. The sweetest part of this year is asleep in the little bed nearby.\nSleep early if you can, the year will wait until morning.\nMay it be a gentle year for you, full of laughter, health and peace 🌙",
@@ -101,14 +106,14 @@
     "t": "Did they offer you a soggy bite? 🍪😄",
     "b": "Halfway through breakfast, a tiny hand reaches out with a squashed piece of food, just for you, Mama 🤍\nIt is their way of saying I love you, and a sign that your daily kindness has reached them. Start the morning slowly, and have a bite of your own too.\nMay today be gentle with you ☀️",
     "at": "2026-12-30T08:00:10.322Z"
-   },
-   {
-    "t": "Still swaying with no baby in your arms? 😄🌙",
-    "b": "You’ve laid him down in his bed, and you’re still rocking from side to side as if you were holding him, Mama.\nThat isn’t only tiredness, it’s love that became a habit. The night is long, and you did so much in it that nobody saw. If he’s asleep now, leave everything for the morning and rest too.\nWishing you a calm night, quiet sleep, and joy that makes up for every late hour 🤍",
-    "at": "2026-12-29T23:55:14.281Z"
    }
   ],
   "tr": [
+   {
+    "t": "Mutlu yıllar anneciğim! 🎆💛",
+    "b": "2027 sana ve miniklerine mutluluk getirsin 🤍\nBaby Menu'da bizimle olduğun, öğünleri, gülüşleri ve masalları bizimle paylaştığın için teşekkürler.\nAilen için sağlık, neşe ve huzur dolu bir yıl olsun 🌙\nBobo'dan ve tüm Baby Menu'dan: Mutlu yıllar! 🧸🎉",
+    "at": "2026-12-31T22:02:14.956Z"
+   },
    {
     "t": "Herkes gece yarısını, sen uykuyu mu bekliyorsun? 🎆😄",
     "b": "Herkes dakikaları sayıyor, sen miniğinle koyun sayıyorsun anneciğim 🤍\nYeni yıl sen pijamalı ve yarı uykuluyken gelirse üzülme. Bu yılın en güzel yanı yakındaki küçük yatakta uyuyor.\nYapabilirsen erken uyu, yıl sabaha kadar bekler.\nSenin için kahkaha, sağlık ve huzur dolu, sakin bir yıl olsun 🌙",
@@ -153,17 +158,14 @@
     "t": "Parmağını tutarak mı uyudu? 🤏🌙",
     "b": "Elini çekersen uyanır diye beşiğin yanında kıpırdamadan durdun 🤍\nO minik el sana tutunuyor, çünkü güvende hissettiği yer sensin. Bugün hiçbir şey yapamadım desen bile.\nParmağını yavaşça çek ve sen de dinlen anneciğim. Bu gece kalbin huzurla dolsun 🌷",
     "at": "2026-12-29T20:36:24.951Z"
-   },
-   {
-    "t": "3 gün Premium, sana hediyemiz 🎁👑",
-    "b": "🎁 Henüz denemedin mi? Ana sayfanın üstündeki Premium 👑 düğmesine dokun ve 3 günlük ücretsiz denemeni başlat. Kart yok, ödeme yok.\n\n👑 Denemen bitti ve çocuğun Bobo’nun oyunlarını, masallarını mı özledi? Abone ol, reklamsız devam edin.\n\n💬 Abonelik tamamlanmıyor mu? Uygulamadaki zili 🔔 aç. WhatsApp ve sayfa mesajı düğmeleri bu mesajın altında, sana yardımcı oluruz 🤍",
-    "at": "2026-12-29T20:17:09.951Z",
-    "r": "#/",
-    "c": 1,
-    "k": 2
    }
   ],
   "de": [
+   {
+    "t": "Frohes neues Jahr, Mama! 🎆💛",
+    "b": "Ein glückliches 2027 für dich und deine Kleinen 🤍\nDanke, dass du bei Baby Menu dabei bist und wir Mahlzeiten, Lachen und Geschichten mit euch teilen dürfen.\nMöge es ein Jahr voller Gesundheit, Freude und Ruhe für deine Familie werden 🌙\nVon Bobo und ganz Baby Menu: Frohes neues Jahr! 🧸🎉",
+    "at": "2026-12-31T22:02:14.956Z"
+   },
    {
     "t": "Alle warten auf Mitternacht, du auf Schlaf? 🎆😄",
     "b": "Alle zählen die Minuten, und du zählst mit deinem Kleinen Schäfchen, Mama 🤍\nWenn das neue Jahr kommt, während du im Schlafanzug halb schläfst, ist das völlig in Ordnung. Das Schönste an diesem Jahr schläft im kleinen Bett nebenan.\nSchlaf früh, wenn du kannst, das Jahr wartet bis morgen.\nMöge es ein sanftes Jahr für dich werden, voller Lachen, Gesundheit und Ruhe 🌙",
@@ -208,17 +210,14 @@
     "t": "Eingeschlafen, mit deinem Finger in der Hand? 🤏🌙",
     "b": "Du standest ganz still am Bettchen, aus Angst, dein Kind könnte aufwachen 🤍\nDie kleine Hand hält dich fest, weil sie sich bei dir sicher fühlt. Auch an Tagen, an denen du denkst, nichts geschafft zu haben.\nZieh den Finger sanft heraus und ruh dich auch aus, Mama. Ich wünsche dir eine friedliche Nacht 🌷",
     "at": "2026-12-29T20:36:24.951Z"
-   },
-   {
-    "t": "3 Tage Premium, unser Geschenk für dich 🎁👑",
-    "b": "🎁 Noch nicht ausprobiert? Tippe oben auf der Startseite auf Premium 👑 und starte 3 kostenlose Tage, ohne Karte und ohne Zahlung.\n\n👑 Test vorbei und dein Kind vermisst Bobos Spiele und Geschichten? Mit dem Abo geht es weiter, ohne Werbung.\n\n💬 Klappt das Abo nicht? Öffne die Glocke 🔔 in der App. Unter dieser Nachricht findest du die Buttons für WhatsApp und unsere Seite, wir helfen dir 🤍",
-    "at": "2026-12-29T20:17:09.951Z",
-    "r": "#/",
-    "c": 1,
-    "k": 2
    }
   ],
   "fr": [
+   {
+    "t": "Bonne année, maman ! 🎆💛",
+    "b": "Une belle année 2027 à toi et à tes petits 🤍\nMerci d'être avec nous sur Baby Menu et de partager avec nous les repas, les rires et les histoires.\nQu'elle soit pleine de santé, de joie et de sérénité pour ta famille 🌙\nDe la part de Bobo et de tout Baby Menu : bonne année ! 🧸🎉",
+    "at": "2026-12-31T22:02:14.956Z"
+   },
    {
     "t": "Tout le monde attend minuit, et toi le dodo ? 🎆😄",
     "b": "Le monde compte les minutes, et toi tu comptes les moutons avec ton petit, maman 🤍\nSi la nouvelle année arrive alors que tu es en pyjama, à moitié endormie, ce n'est pas grave. Le plus beau de cette année dort dans le petit lit d'à côté.\nDors tôt si tu peux, l'année attendra le matin.\nQu'elle te soit douce, pleine de rires, de santé et de paix 🌙",
@@ -263,17 +262,14 @@
     "t": "Endormi en tenant ton doigt ? 🤏🌙",
     "b": "Tu es restée près de son lit sans bouger, de peur de le réveiller en retirant ta main 🤍\nCette petite main te tient parce qu’avec toi, elle se sent en sécurité, même les jours où tu crois n’avoir rien fait.\nRetire ton doigt tout doucement et va te reposer aussi, maman. Je te souhaite une nuit paisible 🌷",
     "at": "2026-12-29T20:36:24.951Z"
-   },
-   {
-    "t": "3 jours de Premium, notre cadeau 🎁👑",
-    "b": "🎁 Pas encore essayé ? Touche le bouton Premium 👑 en haut de l’accueil et commence 3 jours gratuits, sans carte et sans rien payer.\n\n👑 Essai terminé et les jeux et histoires de Bobo manquent à ton enfant ? Abonne-toi et continuez ensemble, sans publicité.\n\n💬 L’abonnement ne passe pas ? Ouvre la cloche 🔔 dans l’application. Les boutons WhatsApp et messages de la page sont sous ce message, et on t’aidera 🤍",
-    "at": "2026-12-29T20:17:09.951Z",
-    "r": "#/",
-    "c": 1,
-    "k": 2
    }
   ],
   "pt": [
+   {
+    "t": "Feliz Ano Novo, mamã! 🎆💛",
+    "b": "Um feliz 2027 para ti e para os teus pequeninos 🤍\nObrigada por estares connosco no Baby Menu e por partilhares as refeições, os risos e as histórias.\nQue seja um ano de saúde, alegria e paz para a tua família 🌙\nDo Bobo e de todo o Baby Menu: Feliz Ano Novo! 🧸🎉",
+    "at": "2026-12-31T22:02:14.956Z"
+   },
    {
     "t": "Todos esperam a meia-noite, e tu o sono? 🎆😄",
     "b": "O mundo conta os minutos, e tu contas carneirinhos com o teu pequenino, mamã 🤍\nSe o ano novo chegar contigo de pijama e meio a dormir, não faz mal. O melhor deste ano dorme na caminha ao lado.\nDorme cedo se puderes, o ano espera até de manhã.\nQue seja um ano calmo para ti, cheio de risos, saúde e paz 🌙",
@@ -318,17 +314,14 @@
     "t": "Dormiu segurando o seu dedo? 🤏🌙",
     "b": "Você ficou parada ao lado do berço, com medo de acordar seu bebê ao tirar a mão 🤍\nAquela mãozinha segura você porque ali se sente segura, mesmo nos dias em que parece que você não fez nada.\nTire o dedo devagarinho e vá descansar também, mamãe. Que seu coração durma em paz 🌷",
     "at": "2026-12-29T20:36:24.951Z"
-   },
-   {
-    "t": "3 dias de Premium de presente para você 🎁👑",
-    "b": "🎁 Ainda não testou? Toque no botão Premium 👑 no topo da tela inicial e comece 3 dias grátis, sem cartão e sem pagar nada.\n\n👑 O teste acabou e seu filho sente falta dos jogos e histórias do Bobo? Assine e continuem juntos, sem anúncios.\n\n💬 Não conseguiu assinar? Abra o sininho 🔔 no app. Os botões do WhatsApp e das mensagens da página estão embaixo desta mensagem, e vamos ajudar 🤍",
-    "at": "2026-12-29T20:17:09.951Z",
-    "r": "#/",
-    "c": 1,
-    "k": 2
    }
   ],
   "zh": [
+   {
+    "t": "妈妈，新年快乐！🎆💛",
+    "b": "祝你和宝宝 2027 年幸福快乐 🤍\n感谢你和宝宝菜单在一起，让我们陪伴每一餐、每一次欢笑和每一个故事。\n愿新的一年你们全家健康、喜乐、平安 🌙\n波波和宝宝菜单全体祝你：新年快乐！🧸🎉",
+    "at": "2026-12-31T22:02:14.956Z"
+   },
    {
     "t": "大家在等零点，你在等宝宝睡着？🎆😄",
     "b": "全世界都在倒数，而你在陪宝宝数绵羊，妈妈 🤍\n如果新年到来时，你穿着睡衣半睡半醒，也没关系。这一年最美好的礼物，正睡在旁边的小床里。\n能早睡就早睡吧，新的一年会等你到天亮。\n愿这一年对你温柔，充满欢笑、健康和安心 🌙",
@@ -373,17 +366,14 @@
     "t": "睡着了还抓着你的手指？🤏🌙",
     "b": "你站在小床边一动不动，生怕把手抽出来会吵醒宝宝 🤍\n那只小手抓着你，因为在你身边最安心，哪怕你觉得今天什么都没做成。\n轻轻抽出手指，妈妈你也去休息吧。愿你今晚心里安稳，睡个好觉 🌷",
     "at": "2026-12-29T20:36:24.951Z"
-   },
-   {
-    "t": "送给你3天高级版 🎁👑",
-    "b": "🎁 还没试用？点击首页顶部的高级版按钮 👑，开始3天免费体验，不需要银行卡，也无需付款。\n\n👑 试用结束了，宝宝想念 Bobo 的游戏和故事？订阅后可以继续一起玩，没有广告。\n\n💬 订阅不成功？打开应用里的铃铛 🔔，WhatsApp 和主页留言按钮就在这条消息下面，我们会帮你 🤍",
-    "at": "2026-12-29T20:17:09.951Z",
-    "r": "#/",
-    "c": 1,
-    "k": 2
    }
   ],
   "nl": [
+   {
+    "t": "Gelukkig nieuwjaar, mama! 🎆💛",
+    "b": "Een gelukkig 2027 voor jou en je kleintjes 🤍\nDank je wel dat je bij Baby Menu bent en de maaltijden, het gelach en de verhalen met ons deelt.\nMoge het een jaar vol gezondheid, vreugde en rust voor je gezin zijn 🌙\nVan Bobo en heel Baby Menu: gelukkig nieuwjaar! 🧸🎉",
+    "at": "2026-12-31T22:02:14.956Z"
+   },
    {
     "t": "Iedereen wacht op middernacht, jij op slaap? 🎆😄",
     "b": "De wereld telt de minuten af, en jij telt schaapjes met je kleintje, mama 🤍\nAls het nieuwe jaar begint terwijl jij half slaapt in je pyjama, is dat helemaal goed. Het mooiste van dit jaar slaapt in het bedje vlakbij.\nGa vroeg slapen als het kan, het jaar wacht wel tot de ochtend.\nMoge het een zacht jaar voor je zijn, vol gelach, gezondheid en rust 🌙",
@@ -428,16 +418,8 @@
     "t": "In slaap gevallen met jouw vinger vast? 🤏🌙",
     "b": "Je stond doodstil naast het bedje, bang dat je kindje wakker werd als je je hand weghaalde 🤍\nDat kleine handje houdt je vast omdat het zich bij jou veilig voelt, ook op dagen dat je denkt dat je niets hebt gedaan.\nHaal je vinger er zachtjes uit en ga zelf ook rusten, mama. Ik wens je een vredige nacht 🌷",
     "at": "2026-12-29T20:36:24.951Z"
-   },
-   {
-    "t": "3 dagen Premium, ons cadeau voor jou 🎁👑",
-    "b": "🎁 Nog niet geprobeerd? Tik bovenaan de startpagina op Premium 👑 en start 3 gratis dagen, zonder kaart en zonder te betalen.\n\n👑 Proefperiode voorbij en mist je kind Bobo’s spelletjes en verhaaltjes? Neem een abonnement en ga samen verder, zonder reclame.\n\n💬 Lukt het abonneren niet? Open de bel 🔔 in de app. De knoppen voor WhatsApp en onze pagina staan onder dit bericht, en we helpen je 🤍",
-    "at": "2026-12-29T20:17:09.951Z",
-    "r": "#/",
-    "c": 1,
-    "k": 2
    }
   ]
  },
- "updated": "2026-12-31T21:01:36.396Z"
+ "updated": "2026-12-31T22:02:14.956Z"
 }
