@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "إنتي عاملة اللي عليكي وزيادة يا ماما 💪💛",
+    "b": "حتى لو البيت مش مترتب، والغسيل مستني، وحاسة إنك ما لحقتيش تعملي كل حاجة.. إنتي النهارده أكّلتي وحضنتي وطبطبتي واستحملتي 🌸\nده كفاية جدًا، وإنتي أم رائعة. ارتاحي شوية، تستاهلي 😴💛",
+    "at": "2026-12-31T12:27:42.804Z"
+   },
+   {
     "t": "صباحك هادي ورايق يا ماما ☕🌿",
     "b": "قبل زحمة اليوم، خدي لنفسك دقيقة: افتحي الشباك، خدي نفس عميق، واشربي مشروبك السخن وهو لسه سخن 😌\nحضن صغير لطفلك وابتسامة منك.. وكده يومكم بدأ أحلى بداية 💛",
     "at": "2026-12-31T07:33:16.384Z"
@@ -50,14 +55,14 @@
     "r": "#/",
     "c": 1,
     "k": 2
-   },
-   {
-    "t": "بخصوص تحديثات بيبي منيو 🤍",
-    "b": "نتمنى ما تكونوش انزعجتوا من كتر التحديثات. كنا بنحاول قدر الإمكان نوصل بالتطبيق لأفضل نتيجة ترضينا وترضيكم، وكنا ومازلنا في مرحلة التطوير.\nومن بعد النهارده، هنحدد يوم واحد بس في الأسبوع للتحديثات.\nشكرًا لصبركم وثقتكم فينا 🌷",
-    "at": "2026-12-29T14:57:38.912Z"
    }
   ],
   "en": [
+   {
+    "t": "You’re doing more than enough, mama 💪💛",
+    "b": "Even if the house is messy, the laundry is waiting, and you feel like you didn’t get to everything… today you fed, hugged, soothed and kept going 🌸\nThat is more than enough, and you’re a wonderful mom. Get some rest, you deserve it 😴💛",
+    "at": "2026-12-31T12:27:42.804Z"
+   },
    {
     "t": "A calm, cozy morning to you, mama ☕🌿",
     "b": "Before the day gets busy, take a minute for yourself: open the window, take a deep breath, and enjoy your warm drink while it’s still warm 😌\nA little hug for your baby and a smile from you, and your day is off to the sweetest start 💛",
@@ -107,14 +112,14 @@
     "r": "#/",
     "c": 1,
     "k": 2
-   },
-   {
-    "t": "About Baby Menu updates 🤍",
-    "b": "We hope the many updates haven’t bothered you. We’ve been doing our best to make the app as good as it can be, for you and for us, and we are still developing it.\nAfter today, we’ll keep updates to just one day a week.\nThank you for your patience and trust 🌷",
-    "at": "2026-12-29T14:57:38.912Z"
    }
   ],
   "tr": [
+   {
+    "t": "Sen fazlasıyla yetiyorsun, anne 💪💛",
+    "b": "Ev dağınık olsa da, çamaşırlar beklese de, her şeye yetişemediğini hissetsen de… bugün besledin, sarıldın, teselli ettin ve pes etmedin 🌸\nBu fazlasıyla yeterli, sen harika bir annesin. Biraz dinlen, bunu hak ediyorsun 😴💛",
+    "at": "2026-12-31T12:27:42.804Z"
+   },
    {
     "t": "Huzurlu ve keyifli bir sabah dilerim, anne ☕🌿",
     "b": "Gün koşturmacası başlamadan kendine bir dakika ayır: pencereyi aç, derin bir nefes al ve sıcak içeceğini daha soğumadan iç 😌\nBebeğine küçük bir sarılma ve senden bir gülümseme… Gününüz en tatlı şekilde başladı bile 💛",
@@ -162,14 +167,14 @@
     "t": "Yalın ayak bir küpe mi bastın? 🧱😅",
     "b": "Bugün oyuncakları on kez topladın, ama odanın ortasında seni bekleyen bir küp hâlâ var 🤍\nDağınık ev senin eksiğin değil anneciğim, içinde mutlu bir çocuğun oynadığı evdir.\nOyuncakları biraz bırak, otur ve iki dakika ayaklarını uzat. Bedenin dinlensin, evin kahkahayla dolsun 🌷",
     "at": "2026-12-29T14:18:03.456Z"
-   },
-   {
-    "t": "Bugün tek sohbetin “möö” ve “ce-ee” mi? 😄☎️",
-    "b": "Sabahtan beri hayvan sesleri çıkarıp aynı şarkıyı söylüyorsun, bir yetişkinle iki çift laf edemedin 🤍\nKendini özlemen çok normal anneciğim, bu ondan bıktığın anlamına gelmez.\nSevdiğin birini beş dakika ara, biraz da kendinden bahset. Seni gönülden dinleyen birileri hep yanında olsun 🌷",
-    "at": "2026-12-29T12:46:22.587Z"
    }
   ],
   "de": [
+   {
+    "t": "Du machst mehr als genug, Mama 💪💛",
+    "b": "Auch wenn die Wohnung unordentlich ist, die Wäsche wartet und du das Gefühl hast, nicht alles geschafft zu haben… heute hast du gefüttert, gekuschelt, getröstet und durchgehalten 🌸\nDas ist mehr als genug, und du bist eine wunderbare Mama. Ruh dich ein bisschen aus, du hast es verdient 😴💛",
+    "at": "2026-12-31T12:27:42.804Z"
+   },
    {
     "t": "Einen ruhigen, gemütlichen Morgen, Mama ☕🌿",
     "b": "Bevor der Tag hektisch wird, nimm dir eine Minute für dich: Fenster auf, tief durchatmen und dein warmes Getränk genießen, solange es noch warm ist 😌\nEine kleine Umarmung für dein Baby und ein Lächeln von dir – schon beginnt euer Tag ganz wunderbar 💛",
@@ -217,14 +222,14 @@
     "t": "Barfuß auf einen Baustein getreten? 🧱😅",
     "b": "Zehnmal hast du heute das Spielzeug aufgeräumt, und mitten im Zimmer wartet immer noch ein Baustein auf dich 🤍\nEin unordentliches Zuhause ist kein Versagen, Mama. Hier spielt einfach ein glückliches Kind.\nLass alles kurz liegen, setz dich hin und leg zwei Minuten die Füße hoch. Ich wünsche dir Ruhe und ein Haus voller Lachen 🌷",
     "at": "2026-12-29T14:18:03.456Z"
-   },
-   {
-    "t": "Heute nur „Muh“ und „Kuckuck“ gesagt? 😄☎️",
-    "b": "Seit dem Morgen machst du Tiergeräusche und singst dasselbe Lied, ohne ein richtiges Gespräch mit einem Erwachsenen 🤍\nDass du dich selbst ein bisschen vermisst, ist normal, Mama. Es heißt nicht, dass du dein Kind satt hast.\nRuf fünf Minuten jemanden an, den du magst, und erzähl auch von dir. Ich wünsche dir jemanden, der wirklich zuhört 🌷",
-    "at": "2026-12-29T12:46:22.587Z"
    }
   ],
   "fr": [
+   {
+    "t": "Vous en faites largement assez, maman 💪💛",
+    "b": "Même si la maison est en désordre, que le linge attend et que vous avez l’impression de ne pas avoir tout fait… aujourd’hui vous avez nourri, câliné, consolé et tenu bon 🌸\nC’est largement suffisant, et vous êtes une maman formidable. Reposez-vous un peu, vous le méritez 😴💛",
+    "at": "2026-12-31T12:27:42.804Z"
+   },
    {
     "t": "Un matin doux et serein, maman ☕🌿",
     "b": "Avant que la journée s’emballe, prenez une minute pour vous : ouvrez la fenêtre, respirez profondément et savourez votre boisson chaude tant qu’elle est encore chaude 😌\nUn petit câlin à bébé et un sourire de vous, et votre journée commence en douceur 💛",
@@ -272,14 +277,14 @@
     "t": "Tu as marché pieds nus sur un cube ? 🧱😅",
     "b": "Tu as ramassé les jouets dix fois aujourd’hui, et un cube t’attend encore au milieu du salon 🤍\nUne maison en désordre n’est pas un échec, maman. C’est une maison où un enfant joue, heureux.\nLaisse les jouets un moment, assieds-toi et lève les pieds deux minutes. Je te souhaite du repos et une maison pleine de rires 🌷",
     "at": "2026-12-29T14:18:03.456Z"
-   },
-   {
-    "t": "Toute ta journée en « meuh » et « coucou » ? 😄☎️",
-    "b": "Depuis ce matin, tu imites les animaux et tu chantes la même chanson, sans vraie discussion avec un adulte 🤍\nTe manquer un peu à toi-même, c’est normal, maman. Ça ne veut pas dire que tu en as assez de ton petit.\nAppelle cinq minutes quelqu’un que tu aimes, et parle aussi de toi. Je te souhaite quelqu’un qui t’écoute vraiment 🌷",
-    "at": "2026-12-29T12:46:22.587Z"
    }
   ],
   "pt": [
+   {
+    "t": "Você já faz mais do que o suficiente, mamãe 💪💛",
+    "b": "Mesmo que a casa esteja bagunçada, a roupa esteja esperando e você sinta que não deu conta de tudo… hoje você alimentou, abraçou, acalmou e seguiu firme 🌸\nIsso é mais do que suficiente, e você é uma mãe maravilhosa. Descanse um pouco, você merece 😴💛",
+    "at": "2026-12-31T12:27:42.804Z"
+   },
    {
     "t": "Uma manhã calma e gostosa, mamãe ☕🌿",
     "b": "Antes da correria do dia, tire um minutinho para você: abra a janela, respire fundo e tome sua bebida quentinha enquanto ainda está quente 😌\nUm abraço no seu bebê e um sorriso seu, e o dia de vocês já começa do jeito mais doce 💛",
@@ -327,14 +332,14 @@
     "t": "Pisou descalça em um bloquinho? 🧱😅",
     "b": "Você já juntou os brinquedos dez vezes hoje, e ainda tem um bloquinho esperando no meio da sala 🤍\nCasa bagunçada não é falha sua, mamãe. É uma casa onde uma criança brinca feliz.\nDeixe os brinquedos um pouco, sente-se e coloque os pés para cima por dois minutos. Que não falte descanso, nem risada na sua casa 🌷",
     "at": "2026-12-29T14:18:03.456Z"
-   },
-   {
-    "t": "Seu dia inteiro foi “muuu” e “achou”? 😄☎️",
-    "b": "Desde cedo você imita bichinhos e canta a mesma música, sem uma conversa de verdade com outro adulto 🤍\nSentir saudade de si mesma é normal, mamãe. Não quer dizer que você cansou do seu pequeno.\nLigue cinco minutos para alguém querido e fale também de você. Que não falte quem escute o seu coração 🌷",
-    "at": "2026-12-29T12:46:22.587Z"
    }
   ],
   "zh": [
+   {
+    "t": "妈妈，你已经做得非常好了 💪💛",
+    "b": "就算家里有点乱、衣服还没洗、觉得今天什么都没来得及做……今天你喂了宝宝、抱了宝宝、安抚了宝宝，一直坚持着 🌸\n这已经足够了，你是一位很棒的妈妈。好好休息一下吧，你值得 😴💛",
+    "at": "2026-12-31T12:27:42.804Z"
+   },
    {
     "t": "妈妈，早安，愿你有个安静舒心的早晨 ☕🌿",
     "b": "在忙碌开始之前，给自己一分钟：打开窗户，深呼吸，趁热喝下你的热饮 😌\n给宝宝一个小小的拥抱，再给一个微笑，你们的一天就有了最美好的开始 💛",
@@ -382,14 +387,14 @@
     "t": "光脚踩到积木了？🧱😅",
     "b": "今天玩具已经收了十遍，客厅中间还是有一块积木在等你 🤍\n妈妈，家里乱不是你没做好，而是因为有个孩子在开心地玩。\n玩具先放一放，坐下来，把脚抬高两分钟。愿你好好休息，家里充满笑声 🌷",
     "at": "2026-12-29T14:18:03.456Z"
-   },
-   {
-    "t": "今天说的全是“哞哞”和“躲猫猫”？😄☎️",
-    "b": "从早上开始学动物叫、唱同一首歌，还没和大人好好说上几句话 🤍\n妈妈，有点想念从前的自己很正常，这不代表你厌烦了宝宝。\n给喜欢的人打五分钟电话，也聊聊你自己。愿你身边总有人用心听你说话 🌷",
-    "at": "2026-12-29T12:46:22.587Z"
    }
   ],
   "nl": [
+   {
+    "t": "Je doet meer dan genoeg, mama 💪💛",
+    "b": "Ook als het huis een rommeltje is, de was nog ligt te wachten en je het gevoel hebt dat je niet overal aan toe bent gekomen… vandaag heb je gevoed, geknuffeld, getroost en volgehouden 🌸\nDat is meer dan genoeg, en je bent een geweldige mama. Rust even uit, je verdient het 😴💛",
+    "at": "2026-12-31T12:27:42.804Z"
+   },
    {
     "t": "Een rustige, fijne ochtend, mama ☕🌿",
     "b": "Neem voor de drukte van de dag een minuutje voor jezelf: zet het raam open, adem diep in en geniet van je warme drankje terwijl het nog warm is 😌\nEen kleine knuffel voor je kindje en een glimlach van jou, en jullie dag begint al op z’n mooist 💛",
@@ -437,13 +442,8 @@
     "t": "Op blote voeten op een blokje gestapt? 🧱😅",
     "b": "Je hebt het speelgoed vandaag al tien keer opgeruimd, en midden in de kamer ligt nog steeds een blokje op je te wachten 🤍\nEen rommelig huis is geen falen, mama. Het is een huis waar een kind blij speelt.\nLaat het speelgoed even liggen, ga zitten en leg twee minuten je voeten omhoog. Ik wens je rust en een huis vol gelach 🌷",
     "at": "2026-12-29T14:18:03.456Z"
-   },
-   {
-    "t": "Vandaag alleen “boe” en “kiekeboe” gezegd? 😄☎️",
-    "b": "Sinds vanochtend doe je dierengeluiden na en zing je hetzelfde liedje, zonder echt gesprek met een volwassene 🤍\nJezelf een beetje missen is normaal, mama. Het betekent niet dat je genoeg hebt van je kleintje.\nBel vijf minuten iemand van wie je houdt, en vertel ook over jezelf. Ik wens je iemand die echt luistert 🌷",
-    "at": "2026-12-29T12:46:22.587Z"
    }
   ]
  },
- "updated": "2026-12-31T07:33:16.384Z"
+ "updated": "2026-12-31T12:27:42.804Z"
 }
