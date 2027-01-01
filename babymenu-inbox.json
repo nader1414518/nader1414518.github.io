@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "خمس دقايق ليكي؟ تعالي شوفي الجديد ☕🌙",
+    "b": "افتحي بيبي منيو يا ماما 🤍 رتّبنا قسم «المرح» عشان توصلي لألعاب طفلك أسرع، وفوق هتلاقي زرار «رمضان 2027» فيه اللي بنحضّره ليكم.\nوبالمرة شوفي بكرة هياكل إيه، وارتاحي من التفكير الصبح 🥣\nلو الشكل الجديد مش ظاهر، اقفلي التطبيق وافتحيه تاني.\nربنا يبارك في وقتك وفي حبايبك 🤲",
+    "at": "2027-01-01T15:45:04.746Z"
+   },
+   {
     "t": "لقيتي الريموت في سلة الغسيل؟ 📺😄",
     "b": "قلبتي عليه البيت كله، وفي الآخر طلع مستخبي مع الهدوم، وجنبه معلقة وعربية صغيرة كمان 🤍\nهو بيشيل حاجاتك من مكانها عشان شايفها مهمة، ما هي بتاعة ماما!\nبكرة كل حاجة هترجع مكانها، وهتضحكي وانتي فاكرة الأيام دي.\nربنا يملا بيتك ضحك وبركة يا ماما 🤲",
     "at": "2027-01-01T12:23:04.548Z"
@@ -47,14 +52,14 @@
     "at": "2026-12-30T22:44:59.514Z",
     "r": "#/snacks",
     "c": 1
-   },
-   {
-    "t": "ضحكته النهارده كانت بسببك يا ماما 😊💛",
-    "b": "الغنوة اللي غنيتيها، الوش المضحك اللي عملتيه، والحضن اللي جه في وقته.. كل ضحكة طلعت منه النهارده كان وراها إنتي 🌷 خدي دقيقة هادية لنفسك الليلة، تستاهليها. ربنا يخليهولك ويملا بيتك ضحك وفرحة 🤲",
-    "at": "2026-12-30T18:23:47.617Z"
    }
   ],
   "en": [
+   {
+    "t": "Five minutes for you? Come see what's new ☕🌙",
+    "b": "Open Baby Menu, Mama 🤍 We tidied up the “Fun” tab so you reach your little one's games faster, and at the top you'll find “Ramadan 2027” with what we're preparing.\nWhile you're there, see what's on the menu tomorrow and save yourself the morning thinking 🥣\nIf you don't see the new look, close the app and open it again.",
+    "at": "2027-01-01T15:45:04.746Z"
+   },
    {
     "t": "Found the remote in the laundry basket? 📺😄",
     "b": "You searched the whole house, and there it was among the clothes, next to a spoon and a tiny car 🤍\nYour little one carries your things around because they matter: they belong to Mama!\nOne day everything will stay in its place, and you will smile remembering these days.\nMay your home be full of laughter and blessings, Mama 🤲",
@@ -101,14 +106,14 @@
     "at": "2026-12-30T22:44:59.514Z",
     "r": "#/snacks",
     "c": 1
-   },
-   {
-    "t": "Their laughs today were because of you, Mama 😊💛",
-    "b": "The song you sang, the silly face you made, the hug that came at just the right time… behind every laugh today was you 🌷 Take a quiet minute for yourself tonight — you deserve it.",
-    "at": "2026-12-30T18:23:47.617Z"
    }
   ],
   "tr": [
+   {
+    "t": "Beş dakikan var mı? Yeniliklere göz at ☕🌙",
+    "b": "Baby Menu'yü aç anneciğim 🤍 Çocuğunun oyunlarına daha hızlı ulaşman için “Eğlence” bölümünü düzenledik. En üstte de hazırladıklarımızla “Ramazan 2027” var.\nHazır girmişken yarın ne yiyeceğine bak, sabah düşünmek zorunda kalma 🥣\nYeni görünüm çıkmadıysa uygulamayı kapatıp tekrar aç.",
+    "at": "2027-01-01T15:45:04.746Z"
+   },
    {
     "t": "Kumanda çamaşır sepetinden mi çıktı? 📺😄",
     "b": "Bütün evi aradın, meğer çamaşırların arasındaymış, yanında da bir kaşık ve minik bir araba 🤍\nEşyalarını alıp götürüyor, çünkü onun gözünde çok değerliler: annesinin eşyaları!\nBir gün her şey yerli yerinde duracak ve sen bu günleri gülümseyerek hatırlayacaksın.\nAllah evini neşe ve bereketle doldursun anneciğim 🤲",
@@ -153,14 +158,14 @@
     "t": "Bugünkü kahkahaları senin sayende anne 😊💛",
     "b": "Söylediğin şarkı, yaptığın komik surat, tam zamanında gelen o sarılma… bugün duyduğun her kahkahanın arkasında sen vardın 🌷 Bu akşam kendine sakin bir dakika ayır — bunu hak ediyorsun.",
     "at": "2026-12-30T18:23:47.617Z"
-   },
-   {
-    "t": "Sen onun tüm dünyasısın 🌍💛",
-    "b": "Gözleri seni aradığında, kucağına gelince hemen sakinleştiğinde.. bu senin onun güvenli limanı olduğun içindir 🤍\nGünün ne kadar yorucu olursa olsun, sevgin ona verdiğin en güzel hediye 🌷",
-    "at": "2026-12-30T16:33:19.564Z"
    }
   ],
   "de": [
+   {
+    "t": "Fünf Minuten für dich? Schau, was neu ist ☕🌙",
+    "b": "Öffne Baby Menu, Mama 🤍 Wir haben den Bereich „Spaß“ aufgeräumt, damit du schneller zu den Spielen kommst. Ganz oben findest du „Ramadan 2027“ mit dem, was wir vorbereiten.\nSchau gleich noch, was es morgen zu essen gibt, dann musst du früh nicht überlegen 🥣\nDu siehst das neue Aussehen nicht? Schließe die App und öffne sie noch einmal.",
+    "at": "2027-01-01T15:45:04.746Z"
+   },
    {
     "t": "Die Fernbedienung lag im Wäschekorb? 📺😄",
     "b": "Du hast überall gesucht, und da lag sie zwischen den Kleidern, neben einem Löffel und einem kleinen Auto 🤍\nDein Kind trägt deine Sachen herum, weil sie wichtig sind: Sie gehören ja Mama!\nEines Tages bleibt alles an seinem Platz, und du wirst lächelnd an diese Zeit denken.\nWir wünschen dir ein Zuhause voller Lachen, Mama 🤍",
@@ -205,14 +210,14 @@
     "t": "Sein Lachen heute war wegen dir, Mama 😊💛",
     "b": "Das Lied, das du gesungen hast, die lustige Grimasse, die Umarmung genau im richtigen Moment… hinter jedem Lachen heute warst du 🌷 Gönn dir heute Abend eine ruhige Minute – du hast sie verdient.",
     "at": "2026-12-30T18:23:47.617Z"
-   },
-   {
-    "t": "Du bist seine ganze Welt 🌍💛",
-    "b": "Wenn seine Augen dich suchen und es sich in deinen Armen sofort beruhigt.. dann, weil du sein sicherer Ort bist 🤍\nWie anstrengend dein Tag auch ist, deine Liebe ist das schönste Geschenk für dein Kind 🌷",
-    "at": "2026-12-30T16:33:19.564Z"
    }
   ],
   "fr": [
+   {
+    "t": "Cinq minutes pour toi ? Viens voir les nouveautés ☕🌙",
+    "b": "Ouvre Baby Menu, maman 🤍 Nous avons rangé la partie « Loisirs » pour que tu trouves plus vite les jeux de ton petit. Tout en haut, « Ramadan 2027 » te montre ce que nous préparons.\nProfites-en pour voir le menu de demain, et tu auras l'esprit tranquille au réveil 🥣\nTu ne vois pas la nouvelle page ? Ferme l'application et rouvre-la.",
+    "at": "2027-01-01T15:45:04.746Z"
+   },
    {
     "t": "La télécommande était dans le panier à linge ? 📺😄",
     "b": "Tu as cherché partout, et elle était là, parmi les vêtements, à côté d'une cuillère et d'une petite voiture 🤍\nTon petit promène tes affaires parce qu'elles comptent pour lui : ce sont celles de maman !\nUn jour, tout restera à sa place, et tu souriras en repensant à ces moments.\nOn te souhaite une maison pleine de rires, maman 🤍",
@@ -257,14 +262,14 @@
     "t": "Ses rires d’aujourd’hui, c’était grâce à toi, maman 😊💛",
     "b": "La chanson que tu as chantée, la grimace rigolote, le câlin arrivé au bon moment… derrière chaque rire d’aujourd’hui, il y avait toi 🌷 Prends une minute calme pour toi ce soir, tu la mérites.",
     "at": "2026-12-30T18:23:47.617Z"
-   },
-   {
-    "t": "Vous êtes tout son monde 🌍💛",
-    "b": "Quand ses yeux vous cherchent et qu’il se calme dès qu’il est dans vos bras.. c’est parce que vous êtes son refuge 🤍\nMême après une journée fatigante, votre amour est le plus beau cadeau que vous lui faites 🌷",
-    "at": "2026-12-30T16:33:19.564Z"
    }
   ],
   "pt": [
+   {
+    "t": "Cinco minutinhos para você? Venha ver as novidades ☕🌙",
+    "b": "Abra o Baby Menu, mamãe 🤍 Organizamos a parte “Diversão” para você chegar mais rápido aos jogos do seu pequeno. Lá em cima está “Ramadã 2027”, com o que estamos preparando.\nAproveite e veja o que tem para comer amanhã, assim a manhã fica mais leve 🥣\nSe o novo visual não aparecer, feche o aplicativo e abra de novo.",
+    "at": "2027-01-01T15:45:04.746Z"
+   },
    {
     "t": "O controle remoto estava no cesto de roupa? 📺😄",
     "b": "Você procurou pela casa toda, e lá estava ele no meio das roupas, ao lado de uma colher e de um carrinho 🤍\nSeu pequeno leva suas coisas de um lado para o outro porque são importantes: são da mamãe!\nUm dia tudo vai ficar no lugar, e você vai sorrir ao lembrar desta fase.\nQue sua casa seja cheia de risadas e bênçãos, mamãe 🤍",
@@ -309,14 +314,14 @@
     "t": "As risadas de hoje foram por sua causa, mamãe 😊💛",
     "b": "A música que você cantou, a careta engraçada, o abraço que veio na hora certa… por trás de cada risada de hoje estava você 🌷 Tire um minutinho tranquilo para você esta noite, você merece.",
     "at": "2026-12-30T18:23:47.617Z"
-   },
-   {
-    "t": "Você é o mundo inteiro dele 🌍💛",
-    "b": "Quando os olhinhos procuram por você e ele se acalma no seu colo.. é porque você é o lugar seguro dele 🤍\nPor mais cansativo que seja o dia, o seu amor é o melhor presente que você dá a ele 🌷",
-    "at": "2026-12-30T16:33:19.564Z"
    }
   ],
   "zh": [
+   {
+    "t": "有五分钟吗？来看看新变化 ☕🌙",
+    "b": "妈妈，打开 Baby Menu 看看吧 🤍 我们重新整理了“玩乐”页面，找宝宝的游戏更快了。最上面还有“2027 斋月”，可以看到我们正在准备的内容。\n顺便看看宝宝明天吃什么，早上就不用再费心想了 🥣\n如果没看到新页面，请关闭应用再重新打开。",
+    "at": "2027-01-01T15:45:04.746Z"
+   },
    {
     "t": "遥控器竟然在洗衣篮里？📺😄",
     "b": "你找遍了整个家，原来它藏在衣服堆里，旁边还有一把勺子和一辆小汽车 🤍\n宝宝喜欢搬走你的东西，因为在宝宝眼里它们很珍贵：那是妈妈的呀！\n总有一天，东西都会乖乖待在原位，而你会笑着想起这段日子。\n愿你的家充满欢笑和幸福，妈妈 🤍",
@@ -361,14 +366,14 @@
     "t": "妈妈，宝宝今天的笑声都是因为你 😊💛",
     "b": "你唱的儿歌，你做的鬼脸，恰好到来的拥抱……今天每一声笑的背后都是你 🌷 今晚给自己留一分钟安静的时间吧，你值得。",
     "at": "2026-12-30T18:23:47.617Z"
-   },
-   {
-    "t": "你就是宝宝的全世界 🌍💛",
-    "b": "当宝宝用眼睛找你，一到你怀里就安静下来.. 那是因为你是他最安心的地方 🤍\n不管今天多累，你的爱就是给宝宝最好的礼物 🌷",
-    "at": "2026-12-30T16:33:19.564Z"
    }
   ],
   "nl": [
+   {
+    "t": "Vijf minuutjes voor jezelf? Kom kijken wat er nieuw is ☕🌙",
+    "b": "Open Baby Menu, mama 🤍 We hebben “Plezier” opgeruimd, zodat je sneller bij de spelletjes bent. Bovenaan vind je “Ramadan 2027” met wat we voor jullie voorbereiden.\nKijk meteen wat er morgen op het menu staat, dan hoef je daar 's ochtends niet over na te denken 🥣\nZie je de nieuwe pagina niet? Sluit de app en open hem opnieuw.",
+    "at": "2027-01-01T15:45:04.746Z"
+   },
    {
     "t": "Lag de afstandsbediening in de wasmand? 📺😄",
     "b": "Je zocht het hele huis door, en daar lag hij tussen de kleren, naast een lepel en een klein autootje 🤍\nJe kindje sleept jouw spullen mee omdat ze belangrijk zijn: ze zijn van mama!\nOp een dag blijft alles op zijn plek, en dan denk je met een glimlach terug aan deze tijd.\nWe wensen je een huis vol gelach, mama 🤍",
@@ -413,13 +418,8 @@
     "t": "Zijn lach vandaag was dankzij jou, mama 😊💛",
     "b": "Het liedje dat je zong, het gekke gezicht dat je trok, de knuffel precies op het goede moment… achter elke lach vandaag zat jij 🌷 Neem vanavond een rustige minuut voor jezelf – je verdient het.",
     "at": "2026-12-30T18:23:47.617Z"
-   },
-   {
-    "t": "Jij bent zijn hele wereld 🌍💛",
-    "b": "Als zijn oogjes jou zoeken en hij meteen rustig wordt in je armen.. dan is dat omdat jij zijn veilige plek bent 🤍\nHoe vermoeiend je dag ook is, jouw liefde is het mooiste cadeau dat je hem geeft 🌷",
-    "at": "2026-12-30T16:33:19.564Z"
    }
   ]
  },
- "updated": "2027-01-01T12:23:04.548Z"
+ "updated": "2027-01-01T15:45:04.746Z"
 }
