@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "لبس شبشبك ومشي بيه في البيت؟ 🩴😄",
+    "b": "رجل صغننة في شبشب كبير، خطوة ويقع، ويقوم يضحك ويكمّل 🤍\nهو مش بيلعب بالشبشب يا ماما، هو عايز يبقى زيك. من كل الناس اللي في الدنيا، اختار يقلّدك إنتي.\nربنا يبارك في خطوته، ويفرّحك بيه وهو بيكبر قدام عينيكي 🤲",
+    "at": "2027-01-01T07:33:27.939Z"
+   },
+   {
     "t": "كل سنة وانتي طيبة يا ماما 🎆💛",
     "b": "سنة 2027 سعيدة عليكي وعلى حبايبك 🤍\nشكرًا إنك معانا في بيبي منيو، وإن طفلك كبر قدامنا وجبة وضحكة وحكاية.\nربنا يجعلها سنة خير وصحة وراحة بال، ويفرّحك بيهم ويخلّيهملك 🌙\nمن بوبو وكل بيبي منيو: سنة سعيدة! 🧸🎉",
     "at": "2026-12-31T22:02:14.956Z"
@@ -47,14 +52,14 @@
     "t": "جابلك نفس اللعبة للمرة العشرين؟ 🚗😄",
     "b": "كل دقيقة ييجي يحط لعبته في إيدك، ويستنى يشوف وشك هتعملي إيه 🤍\nهو مش عايز اللعبة، هو عايز نظرة منك. و«الله! حلوة أوي!» بتكفّيه، حتى لو قلتيها وانتي تعبانة.\nومش لازم تلعبي معاه طول اليوم عشان تبقي أم حلوة. شوية وقت بقلبك بيفضلوا معاه.\nربنا يفرّح قلبك بيه ويقوّيكي يا ماما 🤍",
     "at": "2026-12-30T10:21:01.059Z"
-   },
-   {
-    "t": "عزم عليكي بلقمته المبلولة؟ 🍪😄",
-    "b": "قاعد بيفطر، وفجأة مدّ إيده الصغيرة بحتة من أكله وقرّبها من بُقك يا ماما 🤍\nدي طريقته يقولك إنه بيحبك، وإن حنيتك عليه كل يوم وصلت له. ابدئي صباحك على مهلك، وخدي لقمة ليكي انتي كمان.\nربنا يحنّن قلبه عليكي ويفرّحك بيه ☀️",
-    "at": "2026-12-30T08:00:10.322Z"
    }
   ],
   "en": [
+   {
+    "t": "Walking around in your slippers? 🩴😄",
+    "b": "Tiny feet in big slippers: one step, a tumble, a giggle, and off again 🤍\nIt isn't really about the slippers, Mama. Out of everyone in the world, your little one chose to be like you.\nMay every small step be blessed, and may you have the joy of watching them grow 🤲",
+    "at": "2027-01-01T07:33:27.939Z"
+   },
    {
     "t": "Happy New Year, Mama! 🎆💛",
     "b": "A happy 2027 to you and your little ones 🤍\nThank you for being with us at Baby Menu, and for letting us share the meals, the giggles and the stories.\nMay it be a year of health, joy and peace of mind for your family 🌙\nFrom Bobo and all of Baby Menu: Happy New Year! 🧸🎉",
@@ -101,14 +106,14 @@
     "t": "The same toy for the twentieth time? 🚗😄",
     "b": "Every minute he puts his toy in your hand, then waits to see your face 🤍\nIt isn’t really about the toy, it’s about a look from you. A little “Wow, how lovely!” is enough, even when you say it tired.\nYou don’t have to play all day to be a good mother. A little time with your whole heart stays with him.\nWishing you joy and strength, Mama 🤍",
     "at": "2026-12-30T10:21:05.419Z"
-   },
-   {
-    "t": "Did they offer you a soggy bite? 🍪😄",
-    "b": "Halfway through breakfast, a tiny hand reaches out with a squashed piece of food, just for you, Mama 🤍\nIt is their way of saying I love you, and a sign that your daily kindness has reached them. Start the morning slowly, and have a bite of your own too.\nMay today be gentle with you ☀️",
-    "at": "2026-12-30T08:00:10.322Z"
    }
   ],
   "tr": [
+   {
+    "t": "Terliklerinle evde mi geziyor? 🩴😄",
+    "b": "Kocaman terliklerin içinde minicik ayaklar: bir adım, bir düşüş, bir kahkaha ve yola devam 🤍\nMesele terlik değil anneciğim. Dünyadaki herkesin içinden sana benzemeyi seçti.\nAllah adımlarını bereketli kılsın, büyüdüğünü görmenin sevincini sana yaşatsın 🤲",
+    "at": "2027-01-01T07:33:27.939Z"
+   },
    {
     "t": "Mutlu yıllar anneciğim! 🎆💛",
     "b": "2027 sana ve miniklerine mutluluk getirsin 🤍\nBaby Menu'da bizimle olduğun, öğünleri, gülüşleri ve masalları bizimle paylaştığın için teşekkürler.\nAilen için sağlık, neşe ve huzur dolu bir yıl olsun 🌙\nBobo'dan ve tüm Baby Menu'dan: Mutlu yıllar! 🧸🎉",
@@ -153,14 +158,14 @@
     "t": "Sana ıslak lokmasını mı uzattı? 🍪😄",
     "b": "Kahvaltının ortasında minicik bir el, ezilmiş bir lokmayı sana uzatıyor anneciğim 🤍\nBu onun seni seviyorum deme şekli. Her gün verdiğin şefkat ona ulaşmış. Sabaha yavaş yavaş başla, kendin için de bir lokma al.\nBugün sana nazik davransın ☀️",
     "at": "2026-12-30T08:00:10.322Z"
-   },
-   {
-    "t": "Parmağını tutarak mı uyudu? 🤏🌙",
-    "b": "Elini çekersen uyanır diye beşiğin yanında kıpırdamadan durdun 🤍\nO minik el sana tutunuyor, çünkü güvende hissettiği yer sensin. Bugün hiçbir şey yapamadım desen bile.\nParmağını yavaşça çek ve sen de dinlen anneciğim. Bu gece kalbin huzurla dolsun 🌷",
-    "at": "2026-12-29T20:36:24.951Z"
    }
   ],
   "de": [
+   {
+    "t": "Läuft da jemand in deinen Hausschuhen? 🩴😄",
+    "b": "Winzige Füße in großen Hausschuhen: ein Schritt, ein Plumps, ein Kichern und weiter geht's 🤍\nEs geht gar nicht um die Hausschuhe, Mama. Von allen Menschen auf der Welt will dein Kind so sein wie du.\nMöge jeder kleine Schritt gesegnet sein und dir das Großwerden viel Freude schenken 🤲",
+    "at": "2027-01-01T07:33:27.939Z"
+   },
    {
     "t": "Frohes neues Jahr, Mama! 🎆💛",
     "b": "Ein glückliches 2027 für dich und deine Kleinen 🤍\nDanke, dass du bei Baby Menu dabei bist und wir Mahlzeiten, Lachen und Geschichten mit euch teilen dürfen.\nMöge es ein Jahr voller Gesundheit, Freude und Ruhe für deine Familie werden 🌙\nVon Bobo und ganz Baby Menu: Frohes neues Jahr! 🧸🎉",
@@ -205,14 +210,14 @@
     "t": "Ein matschiger Bissen nur für dich? 🍪😄",
     "b": "Mitten im Frühstück streckt sich eine kleine Hand aus und hält dir ein zerdrücktes Stück Essen hin, Mama 🤍\nSo sagt dein Kind: Ich hab dich lieb. Deine Fürsorge ist angekommen. Starte langsam in den Morgen und iss auch selbst einen Bissen.\nMöge der Tag sanft zu dir sein ☀️",
     "at": "2026-12-30T08:00:10.322Z"
-   },
-   {
-    "t": "Eingeschlafen, mit deinem Finger in der Hand? 🤏🌙",
-    "b": "Du standest ganz still am Bettchen, aus Angst, dein Kind könnte aufwachen 🤍\nDie kleine Hand hält dich fest, weil sie sich bei dir sicher fühlt. Auch an Tagen, an denen du denkst, nichts geschafft zu haben.\nZieh den Finger sanft heraus und ruh dich auch aus, Mama. Ich wünsche dir eine friedliche Nacht 🌷",
-    "at": "2026-12-29T20:36:24.951Z"
    }
   ],
   "fr": [
+   {
+    "t": "Il se promène dans tes chaussons ? 🩴😄",
+    "b": "Des petits pieds dans de grands chaussons : un pas, une chute, un éclat de rire, et ça repart 🤍\nCe n'est pas une histoire de chaussons, maman. Parmi tout le monde, c'est à toi que ton petit veut ressembler.\nQue chacun de ses pas soit béni, et que le voir grandir te remplisse de joie 🤲",
+    "at": "2027-01-01T07:33:27.939Z"
+   },
    {
     "t": "Bonne année, maman ! 🎆💛",
     "b": "Une belle année 2027 à toi et à tes petits 🤍\nMerci d'être avec nous sur Baby Menu et de partager avec nous les repas, les rires et les histoires.\nQu'elle soit pleine de santé, de joie et de sérénité pour ta famille 🌙\nDe la part de Bobo et de tout Baby Menu : bonne année ! 🧸🎉",
@@ -257,14 +262,14 @@
     "t": "Une bouchée toute mouillée pour toi ? 🍪😄",
     "b": "En plein petit-déjeuner, une petite main te tend un morceau tout écrasé, rien que pour toi, maman 🤍\nC'est sa façon de dire je t'aime. Ta tendresse de chaque jour est bien arrivée. Commence la matinée doucement, et prends une bouchée pour toi aussi.\nQue cette journée te soit douce ☀️",
     "at": "2026-12-30T08:00:10.322Z"
-   },
-   {
-    "t": "Endormi en tenant ton doigt ? 🤏🌙",
-    "b": "Tu es restée près de son lit sans bouger, de peur de le réveiller en retirant ta main 🤍\nCette petite main te tient parce qu’avec toi, elle se sent en sécurité, même les jours où tu crois n’avoir rien fait.\nRetire ton doigt tout doucement et va te reposer aussi, maman. Je te souhaite une nuit paisible 🌷",
-    "at": "2026-12-29T20:36:24.951Z"
    }
   ],
   "pt": [
+   {
+    "t": "Anda pela casa com os teus chinelos? 🩴😄",
+    "b": "Pezinhos pequeninos em chinelos enormes: um passo, um tombo, uma gargalhada e lá vai outra vez 🤍\nNão é pelos chinelos, mamã. Entre todas as pessoas do mundo, é contigo que quer ser parecido.\nQue cada passinho seja abençoado e que vê-lo crescer te encha de alegria 🤲",
+    "at": "2027-01-01T07:33:27.939Z"
+   },
    {
     "t": "Feliz Ano Novo, mamã! 🎆💛",
     "b": "Um feliz 2027 para ti e para os teus pequeninos 🤍\nObrigada por estares connosco no Baby Menu e por partilhares as refeições, os risos e as histórias.\nQue seja um ano de saúde, alegria e paz para a tua família 🌙\nDo Bobo e de todo o Baby Menu: Feliz Ano Novo! 🧸🎉",
@@ -309,14 +314,14 @@
     "t": "Um pedacinho babado só para você? 🍪😄",
     "b": "No meio do café da manhã, uma mãozinha se estica e oferece um pedaço amassado de comida, só para você, mamãe 🤍\nÉ o jeitinho de dizer eu te amo. O seu carinho de todo dia chegou lá. Comece a manhã com calma e coma um pedacinho também.\nQue o dia seja leve com você ☀️",
     "at": "2026-12-30T08:00:10.322Z"
-   },
-   {
-    "t": "Dormiu segurando o seu dedo? 🤏🌙",
-    "b": "Você ficou parada ao lado do berço, com medo de acordar seu bebê ao tirar a mão 🤍\nAquela mãozinha segura você porque ali se sente segura, mesmo nos dias em que parece que você não fez nada.\nTire o dedo devagarinho e vá descansar também, mamãe. Que seu coração durma em paz 🌷",
-    "at": "2026-12-29T20:36:24.951Z"
    }
   ],
   "zh": [
+   {
+    "t": "宝宝穿着你的拖鞋满屋走？🩴😄",
+    "b": "小小的脚，大大的拖鞋：走一步，摔一下，咯咯笑着又继续走 🤍\n妈妈，宝宝在意的不是拖鞋。世界上这么多人，宝宝最想像的人是你。\n愿宝宝的每一小步都蒙福，愿你满心欢喜地看着宝宝长大 🤲",
+    "at": "2027-01-01T07:33:27.939Z"
+   },
    {
     "t": "妈妈，新年快乐！🎆💛",
     "b": "祝你和宝宝 2027 年幸福快乐 🤍\n感谢你和宝宝菜单在一起，让我们陪伴每一餐、每一次欢笑和每一个故事。\n愿新的一年你们全家健康、喜乐、平安 🌙\n波波和宝宝菜单全体祝你：新年快乐！🧸🎉",
@@ -361,14 +366,14 @@
     "t": "宝宝把咬过的那口递给你了吗？🍪😄",
     "b": "早餐吃到一半，一只小手伸过来，把捏扁的一小块食物送到你嘴边，妈妈 🤍\n这是宝宝在说“我爱你”。你每天的温柔，宝宝都收到了。早晨慢慢来，也给自己吃上一口。\n愿今天温柔待你 ☀️",
     "at": "2026-12-30T08:00:10.322Z"
-   },
-   {
-    "t": "睡着了还抓着你的手指？🤏🌙",
-    "b": "你站在小床边一动不动，生怕把手抽出来会吵醒宝宝 🤍\n那只小手抓着你，因为在你身边最安心，哪怕你觉得今天什么都没做成。\n轻轻抽出手指，妈妈你也去休息吧。愿你今晚心里安稳，睡个好觉 🌷",
-    "at": "2026-12-29T20:36:24.951Z"
    }
   ],
   "nl": [
+   {
+    "t": "Loopt er iemand rond in jouw sloffen? 🩴😄",
+    "b": "Kleine voetjes in grote sloffen: een stap, een plof, een giechel en weer verder 🤍\nHet gaat niet om de sloffen, mama. Van alle mensen op de wereld wil jouw kleintje op jou lijken.\nMoge elk stapje gezegend zijn, en moge het je blij maken om je kindje te zien groeien 🤲",
+    "at": "2027-01-01T07:33:27.939Z"
+   },
    {
     "t": "Gelukkig nieuwjaar, mama! 🎆💛",
     "b": "Een gelukkig 2027 voor jou en je kleintjes 🤍\nDank je wel dat je bij Baby Menu bent en de maaltijden, het gelach en de verhalen met ons deelt.\nMoge het een jaar vol gezondheid, vreugde en rust voor je gezin zijn 🌙\nVan Bobo en heel Baby Menu: gelukkig nieuwjaar! 🧸🎉",
@@ -413,13 +418,8 @@
     "t": "Een kleffe hap, speciaal voor jou? 🍪😄",
     "b": "Midden in het ontbijt steekt een klein handje je een geplet stukje eten toe, speciaal voor jou, mama 🤍\nZo zegt je kindje: ik hou van je. Jouw zorg van elke dag is aangekomen. Begin de ochtend rustig en neem zelf ook een hapje.\nIk wens je een zachte dag ☀️",
     "at": "2026-12-30T08:00:10.322Z"
-   },
-   {
-    "t": "In slaap gevallen met jouw vinger vast? 🤏🌙",
-    "b": "Je stond doodstil naast het bedje, bang dat je kindje wakker werd als je je hand weghaalde 🤍\nDat kleine handje houdt je vast omdat het zich bij jou veilig voelt, ook op dagen dat je denkt dat je niets hebt gedaan.\nHaal je vinger er zachtjes uit en ga zelf ook rusten, mama. Ik wens je een vredige nacht 🌷",
-    "at": "2026-12-29T20:36:24.951Z"
    }
   ]
  },
- "updated": "2026-12-31T22:02:14.956Z"
+ "updated": "2027-01-01T07:33:27.939Z"
 }
