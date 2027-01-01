@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "نام أخيرًا وقاعدة تتفرجي على صوره؟ 📱🌙",
+    "b": "طول اليوم مستنية اللحظة اللي ينام فيها، وأول ما نام فتحتي الموبايل تقلّبي في صوره وتضحكي لوحدك 😄\nده مش تناقض يا ماما، ده قلب تعبان ومليان حب في نفس الوقت 🤍\nصورة كمان، وبعدها ارتاحي إنتي كمان.\nربنا يحفظهولك ويفرّحك بيه كل يوم يا رب 🤲",
+    "at": "2027-01-01T20:35:32.975Z"
+   },
+   {
     "t": "عاوزة تشتركي في بريميوم ومش عارفة؟ 👑💛",
     "b": "ابعتيلنا على الواتساب يا ماما، وهنساعدك خطوة بخطوة لحد ما الاشتراك يتفعّل 🤍\nدوسي هنا، وتحت الرسالة هتلاقي زرار الواتساب بيوديكي لينا على طول. ولو مافتحش معاكي، كلّمينا على رسايل الصفحة من الزرار اللي جنبه.",
     "at": "2027-01-01T16:17:37.323Z",
@@ -46,14 +51,14 @@
     "t": "إنتي عاملة اللي عليكي وزيادة يا ماما 💪💛",
     "b": "حتى لو البيت مش مترتب، والغسيل مستني، وحاسة إنك ما لحقتيش تعملي كل حاجة.. إنتي النهارده أكّلتي وحضنتي وطبطبتي واستحملتي 🌸\nده كفاية جدًا، وإنتي أم رائعة. ارتاحي شوية، تستاهلي 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
-   },
-   {
-    "t": "صباحك هادي ورايق يا ماما ☕🌿",
-    "b": "قبل زحمة اليوم، خدي لنفسك دقيقة: افتحي الشباك، خدي نفس عميق، واشربي مشروبك السخن وهو لسه سخن 😌\nحضن صغير لطفلك وابتسامة منك.. وكده يومكم بدأ أحلى بداية 💛",
-    "at": "2026-12-31T07:33:16.384Z"
    }
   ],
   "en": [
+   {
+    "t": "Finally asleep, and you’re looking at his photos? 📱🌙",
+    "b": "All day you waited for that quiet moment, and as soon as it came you opened your phone and smiled at your little one’s pictures 😄\nThat’s no contradiction, Mama. It’s a heart that is tired and full of love at the same time 🤍\nOne more photo, then rest too.\nMay your little one be safe and bring you joy every day 🤲",
+    "at": "2027-01-01T20:35:32.975Z"
+   },
    {
     "t": "Want Premium but not sure how to subscribe? 👑💛",
     "b": "Message us on WhatsApp, Mama, and we'll help you step by step until it's active 🤍\nTap here, and the WhatsApp button below the message brings you straight to us. If it doesn't open, write to our page with the button next to it.",
@@ -99,14 +104,14 @@
     "t": "You’re doing more than enough, mama 💪💛",
     "b": "Even if the house is messy, the laundry is waiting, and you feel like you didn’t get to everything… today you fed, hugged, soothed and kept going 🌸\nThat is more than enough, and you’re a wonderful mom. Get some rest, you deserve it 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
-   },
-   {
-    "t": "A calm, cozy morning to you, mama ☕🌿",
-    "b": "Before the day gets busy, take a minute for yourself: open the window, take a deep breath, and enjoy your warm drink while it’s still warm 😌\nA little hug for your baby and a smile from you, and your day is off to the sweetest start 💛",
-    "at": "2026-12-31T07:33:16.384Z"
    }
   ],
   "tr": [
+   {
+    "t": "Sonunda uyudu, sen de fotoğraflarına mı bakıyorsun? 📱🌙",
+    "b": "Bütün gün uyumasını bekledin, uyur uyumaz telefonu açıp fotoğraflarına gülümsedin 😄\nBu bir çelişki değil anneciğim, hem yorgun hem sevgi dolu bir kalp 🤍\nBir fotoğraf daha, sonra sen de dinlen.\nAllah yavrunu korusun, her gün yüzünü güldürsün 🤲",
+    "at": "2027-01-01T20:35:32.975Z"
+   },
    {
     "t": "Premium istiyorsun ama nasıl abone olacağını bilmiyor musun? 👑💛",
     "b": "Bize WhatsApp'tan yaz anneciğim, aboneliğin açılana kadar adım adım yardımcı olalım 🤍\nBuraya dokun, mesajın altındaki WhatsApp düğmesi seni doğrudan bize ulaştırır. Açılmazsa yanındaki düğmeyle sayfamıza yaz.",
@@ -152,14 +157,14 @@
     "t": "Sen fazlasıyla yetiyorsun, anne 💪💛",
     "b": "Ev dağınık olsa da, çamaşırlar beklese de, her şeye yetişemediğini hissetsen de… bugün besledin, sarıldın, teselli ettin ve pes etmedin 🌸\nBu fazlasıyla yeterli, sen harika bir annesin. Biraz dinlen, bunu hak ediyorsun 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
-   },
-   {
-    "t": "Huzurlu ve keyifli bir sabah dilerim, anne ☕🌿",
-    "b": "Gün koşturmacası başlamadan kendine bir dakika ayır: pencereyi aç, derin bir nefes al ve sıcak içeceğini daha soğumadan iç 😌\nBebeğine küçük bir sarılma ve senden bir gülümseme… Gününüz en tatlı şekilde başladı bile 💛",
-    "at": "2026-12-31T07:33:16.384Z"
    }
   ],
   "de": [
+   {
+    "t": "Endlich schläft dein Kind, und du schaust Fotos an? 📱🌙",
+    "b": "Den ganzen Tag hast du auf diesen ruhigen Moment gewartet, und kaum ist er da, lächelst du über die Fotos deines Kindes 😄\nDas ist kein Widerspruch, Mama. So ist ein Herz, das müde und voller Liebe zugleich ist 🤍\nNoch ein Foto, dann ruh dich auch aus.\nMöge dein Kind behütet sein und dir jeden Tag Freude bringen 🤲",
+    "at": "2027-01-01T20:35:32.975Z"
+   },
    {
     "t": "Du möchtest Premium, weißt aber nicht wie? 👑💛",
     "b": "Schreib uns auf WhatsApp, Mama. Wir helfen dir Schritt für Schritt, bis dein Abo aktiv ist 🤍\nTippe hier, der WhatsApp-Knopf unter der Nachricht bringt dich direkt zu uns. Falls er sich nicht öffnet, schreib unserer Seite über den Knopf daneben.",
@@ -205,14 +210,14 @@
     "t": "Du machst mehr als genug, Mama 💪💛",
     "b": "Auch wenn die Wohnung unordentlich ist, die Wäsche wartet und du das Gefühl hast, nicht alles geschafft zu haben… heute hast du gefüttert, gekuschelt, getröstet und durchgehalten 🌸\nDas ist mehr als genug, und du bist eine wunderbare Mama. Ruh dich ein bisschen aus, du hast es verdient 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
-   },
-   {
-    "t": "Einen ruhigen, gemütlichen Morgen, Mama ☕🌿",
-    "b": "Bevor der Tag hektisch wird, nimm dir eine Minute für dich: Fenster auf, tief durchatmen und dein warmes Getränk genießen, solange es noch warm ist 😌\nEine kleine Umarmung für dein Baby und ein Lächeln von dir – schon beginnt euer Tag ganz wunderbar 💛",
-    "at": "2026-12-31T07:33:16.384Z"
    }
   ],
   "fr": [
+   {
+    "t": "Enfin endormi, et tu regardes ses photos ? 📱🌙",
+    "b": "Toute la journée, tu as attendu ce moment de calme. Et à peine arrivé, te voilà à sourire devant les photos de ton petit 😄\nCe n’est pas une contradiction, maman. C’est un cœur fatigué et plein d’amour à la fois 🤍\nEncore une photo, puis repose-toi aussi.\nQue ton petit soit protégé et te donne de la joie chaque jour 🤲",
+    "at": "2027-01-01T20:35:32.975Z"
+   },
    {
     "t": "Tu veux Premium mais tu ne sais pas comment faire ? 👑💛",
     "b": "Écris-nous sur WhatsApp, maman, et nous t'aiderons pas à pas jusqu'à l'activation 🤍\nTouche ici : le bouton WhatsApp sous le message t'amène directement à nous. S'il ne s'ouvre pas, écris à notre page avec le bouton d'à côté.",
@@ -258,14 +263,14 @@
     "t": "Vous en faites largement assez, maman 💪💛",
     "b": "Même si la maison est en désordre, que le linge attend et que vous avez l’impression de ne pas avoir tout fait… aujourd’hui vous avez nourri, câliné, consolé et tenu bon 🌸\nC’est largement suffisant, et vous êtes une maman formidable. Reposez-vous un peu, vous le méritez 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
-   },
-   {
-    "t": "Un matin doux et serein, maman ☕🌿",
-    "b": "Avant que la journée s’emballe, prenez une minute pour vous : ouvrez la fenêtre, respirez profondément et savourez votre boisson chaude tant qu’elle est encore chaude 😌\nUn petit câlin à bébé et un sourire de vous, et votre journée commence en douceur 💛",
-    "at": "2026-12-31T07:33:16.384Z"
    }
   ],
   "pt": [
+   {
+    "t": "Dormiu, enfim, e você está vendo as fotos? 📱🌙",
+    "b": "O dia inteiro você esperou esse momento de calma, e assim que ele chegou abriu o celular e sorriu com as fotos do seu pequeno 😄\nNão é contradição, mamãe. É um coração cansado e cheio de amor ao mesmo tempo 🤍\nMais uma foto, e depois descanse também.\nQue seu pequeno esteja protegido e te dê alegria todos os dias 🤲",
+    "at": "2027-01-01T20:35:32.975Z"
+   },
    {
     "t": "Quer o Premium e não sabe como assinar? 👑💛",
     "b": "Fale com a gente no WhatsApp, mamãe, e ajudamos passo a passo até a assinatura ficar ativa 🤍\nToque aqui: o botão do WhatsApp abaixo da mensagem leva você direto até nós. Se não abrir, escreva para a nossa página pelo botão ao lado.",
@@ -311,14 +316,14 @@
     "t": "Você já faz mais do que o suficiente, mamãe 💪💛",
     "b": "Mesmo que a casa esteja bagunçada, a roupa esteja esperando e você sinta que não deu conta de tudo… hoje você alimentou, abraçou, acalmou e seguiu firme 🌸\nIsso é mais do que suficiente, e você é uma mãe maravilhosa. Descanse um pouco, você merece 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
-   },
-   {
-    "t": "Uma manhã calma e gostosa, mamãe ☕🌿",
-    "b": "Antes da correria do dia, tire um minutinho para você: abra a janela, respire fundo e tome sua bebida quentinha enquanto ainda está quente 😌\nUm abraço no seu bebê e um sorriso seu, e o dia de vocês já começa do jeito mais doce 💛",
-    "at": "2026-12-31T07:33:16.384Z"
    }
   ],
   "zh": [
+   {
+    "t": "宝宝终于睡了，你却在看宝宝的照片？📱🌙",
+    "b": "一整天都在等这个安静的时刻，可宝宝刚睡着，你就打开手机，看着照片偷偷笑 😄\n妈妈，这并不矛盾，这是一颗疲惫却装满爱的心 🤍\n再看一张，然后也好好休息吧。\n愿宝宝平平安安，每天都带给你快乐 🤲",
+    "at": "2027-01-01T20:35:32.975Z"
+   },
    {
     "t": "想订阅高级版却不知道怎么操作？👑💛",
     "b": "妈妈，在 WhatsApp 上联系我们吧，我们会一步一步帮您，直到订阅开通 🤍\n点这里，消息下方的 WhatsApp 按钮会直接带您联系我们。如果打不开，可以点旁边的按钮给我们的主页留言。",
@@ -364,14 +369,14 @@
     "t": "妈妈，你已经做得非常好了 💪💛",
     "b": "就算家里有点乱、衣服还没洗、觉得今天什么都没来得及做……今天你喂了宝宝、抱了宝宝、安抚了宝宝，一直坚持着 🌸\n这已经足够了，你是一位很棒的妈妈。好好休息一下吧，你值得 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
-   },
-   {
-    "t": "妈妈，早安，愿你有个安静舒心的早晨 ☕🌿",
-    "b": "在忙碌开始之前，给自己一分钟：打开窗户，深呼吸，趁热喝下你的热饮 😌\n给宝宝一个小小的拥抱，再给一个微笑，你们的一天就有了最美好的开始 💛",
-    "at": "2026-12-31T07:33:16.384Z"
    }
   ],
   "nl": [
+   {
+    "t": "Eindelijk in slaap, en jij kijkt naar de foto’s? 📱🌙",
+    "b": "De hele dag wachtte je op dit rustige moment, en zodra het er was, zat je te glimlachen om de foto’s van je kleintje 😄\nDat is geen tegenspraak, mama. Het is een hart dat moe is en vol liefde tegelijk 🤍\nNog één foto, en rust dan zelf ook uit.\nMoge je kleintje veilig zijn en je elke dag blij maken 🤲",
+    "at": "2027-01-01T20:35:32.975Z"
+   },
    {
     "t": "Wil je Premium maar weet je niet hoe? 👑💛",
     "b": "Stuur ons een berichtje op WhatsApp, mama. We helpen je stap voor stap tot je abonnement werkt 🤍\nTik hier: de WhatsApp-knop onder het bericht brengt je meteen bij ons. Gaat die niet open? Schrijf dan naar onze pagina met de knop ernaast.",
@@ -417,13 +422,8 @@
     "t": "Je doet meer dan genoeg, mama 💪💛",
     "b": "Ook als het huis een rommeltje is, de was nog ligt te wachten en je het gevoel hebt dat je niet overal aan toe bent gekomen… vandaag heb je gevoed, geknuffeld, getroost en volgehouden 🌸\nDat is meer dan genoeg, en je bent een geweldige mama. Rust even uit, je verdient het 😴💛",
     "at": "2026-12-31T12:27:42.804Z"
-   },
-   {
-    "t": "Een rustige, fijne ochtend, mama ☕🌿",
-    "b": "Neem voor de drukte van de dag een minuutje voor jezelf: zet het raam open, adem diep in en geniet van je warme drankje terwijl het nog warm is 😌\nEen kleine knuffel voor je kindje en een glimlach van jou, en jullie dag begint al op z’n mooist 💛",
-    "at": "2026-12-31T07:33:16.384Z"
    }
   ]
  },
- "updated": "2027-01-01T16:17:37.323Z"
+ "updated": "2027-01-01T20:35:32.975Z"
 }
