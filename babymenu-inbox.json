@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "قمتي من الدفا عشان تغطّيه؟ 🧣🌙",
+    "b": "الدنيا سقعة والبيت كله نايم، وانتي قمتي على طراطيف صوابعك تشوفيه متغطّي ولا لأ 🤍\nلمستي إيده الصغيرة، لقيتيها دافية، وقلبك انتي اللي دفي.\nهو مش هيفتكر الليلة دي يا ماما، بس هيكبر وهو حاسس إن في حد دايمًا بياخد باله منه.\nدلوقتي دورك: البسي شرابك، واشربي حاجة دافية، وارتاحي شوية.\nربنا يدفّي قلبك زي ما بتدفّيه، ويهوّن عليكي الليل 🤲",
+    "at": "2027-01-01T23:08:22.065Z"
+   },
+   {
     "t": "نام أخيرًا وقاعدة تتفرجي على صوره؟ 📱🌙",
     "b": "طول اليوم مستنية اللحظة اللي ينام فيها، وأول ما نام فتحتي الموبايل تقلّبي في صوره وتضحكي لوحدك 😄\nده مش تناقض يا ماما، ده قلب تعبان ومليان حب في نفس الوقت 🤍\nصورة كمان، وبعدها ارتاحي إنتي كمان.\nربنا يحفظهولك ويفرّحك بيه كل يوم يا رب 🤲",
     "at": "2027-01-01T20:35:32.975Z"
@@ -46,14 +51,14 @@
     "t": "كل يوم بتعملي حاجة كبيرة يا ماما ✨",
     "b": "الكلمة اللي بتعيديها مية مرة، اللعبة اللي بتلعبيها وإنتي تعبانة، والحدوتة اللي بتحكيها تاني.. كل ده طفلك بيتعلم منه الحب والأمان. إحنا فخورين بيكي 💛",
     "at": "2026-12-31T15:34:12.015Z"
-   },
-   {
-    "t": "إنتي عاملة اللي عليكي وزيادة يا ماما 💪💛",
-    "b": "حتى لو البيت مش مترتب، والغسيل مستني، وحاسة إنك ما لحقتيش تعملي كل حاجة.. إنتي النهارده أكّلتي وحضنتي وطبطبتي واستحملتي 🌸\nده كفاية جدًا، وإنتي أم رائعة. ارتاحي شوية، تستاهلي 😴💛",
-    "at": "2026-12-31T12:27:42.804Z"
    }
   ],
   "en": [
+   {
+    "t": "Left your warm bed to check on your little one? 🧣🌙",
+    "b": "It’s cold, the whole house is asleep, and you tiptoed over just to make sure everything was all right 🤍\nYou touched that tiny hand, found it warm, and your own heart warmed up too.\nYour little one won’t remember tonight, Mama, but will grow up feeling that someone was always there.\nNow it’s your turn: warm socks, a hot drink and a little rest.\nMay your heart stay warm and the night be gentle with you 🤲",
+    "at": "2027-01-01T23:08:22.065Z"
+   },
    {
     "t": "Finally asleep, and you’re looking at his photos? 📱🌙",
     "b": "All day you waited for that quiet moment, and as soon as it came you opened your phone and smiled at your little one’s pictures 😄\nThat’s no contradiction, Mama. It’s a heart that is tired and full of love at the same time 🤍\nOne more photo, then rest too.\nMay your little one be safe and bring you joy every day 🤲",
@@ -99,11 +104,6 @@
     "t": "Every day you do something big, mama ✨",
     "b": "The word you repeat a hundred times, the game you play while tired, the story you tell once more.. this is how your child learns love and safety. We are proud of you 💛",
     "at": "2026-12-31T15:34:12.015Z"
-   },
-   {
-    "t": "You’re doing more than enough, mama 💪💛",
-    "b": "Even if the house is messy, the laundry is waiting, and you feel like you didn’t get to everything… today you fed, hugged, soothed and kept going 🌸\nThat is more than enough, and you’re a wonderful mom. Get some rest, you deserve it 😴💛",
-    "at": "2026-12-31T12:27:42.804Z"
    }
   ],
   "tr": [
@@ -425,5 +425,5 @@
    }
   ]
  },
- "updated": "2027-01-01T20:35:32.975Z"
+ "updated": "2027-01-01T23:08:22.065Z"
 }
