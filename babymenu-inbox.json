@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "لقيتي الريموت في سلة الغسيل؟ 📺😄",
+    "b": "قلبتي عليه البيت كله، وفي الآخر طلع مستخبي مع الهدوم، وجنبه معلقة وعربية صغيرة كمان 🤍\nهو بيشيل حاجاتك من مكانها عشان شايفها مهمة، ما هي بتاعة ماما!\nبكرة كل حاجة هترجع مكانها، وهتضحكي وانتي فاكرة الأيام دي.\nربنا يملا بيتك ضحك وبركة يا ماما 🤲",
+    "at": "2027-01-01T12:23:04.548Z"
+   },
+   {
     "t": "جمعة مباركة يا ماما 🌿🤍",
     "b": "حتى يوم الإجازة صحّاكي من بدري؟ 😄 البيت كله عايز ينام شوية، وهو واقف فوق راسك بيضحك كأنه بيقولك: يلا، اليوم بدأ!\nهو مش عارف يعني إيه إجازة، بس عارف إن أحلى حاجة في يومه إنه يشوف وشك.\nلو حد جنبك ياخده شوية، ارتاحي من غير ما تحسّي بالذنب. إنتي كمان ليكي إجازة 🤍\nربنا يتقبّل دعاكي في اليوم المبارك ده، ويحفظلك حبايبك 🤲",
     "at": "2027-01-01T10:47:22.108Z"
@@ -47,14 +52,14 @@
     "t": "ضحكته النهارده كانت بسببك يا ماما 😊💛",
     "b": "الغنوة اللي غنيتيها، الوش المضحك اللي عملتيه، والحضن اللي جه في وقته.. كل ضحكة طلعت منه النهارده كان وراها إنتي 🌷 خدي دقيقة هادية لنفسك الليلة، تستاهليها. ربنا يخليهولك ويملا بيتك ضحك وفرحة 🤲",
     "at": "2026-12-30T18:23:47.617Z"
-   },
-   {
-    "t": "إنتي دنيته كلها 🌍💛",
-    "b": "لما بيدوّر عليكي بعينيه، ولما بيهدى أول ما ياخد حضنك.. ده لأنك أمانه 🤍\nمهما كان يومك متعب، حبك هو أحلى حاجة بتقدميهاله 🌷\nربنا يخليكي ليه ويخليه ليكي 🤲",
-    "at": "2026-12-30T16:33:19.564Z"
    }
   ],
   "en": [
+   {
+    "t": "Found the remote in the laundry basket? 📺😄",
+    "b": "You searched the whole house, and there it was among the clothes, next to a spoon and a tiny car 🤍\nYour little one carries your things around because they matter: they belong to Mama!\nOne day everything will stay in its place, and you will smile remembering these days.\nMay your home be full of laughter and blessings, Mama 🤲",
+    "at": "2027-01-01T12:23:04.548Z"
+   },
    {
     "t": "Happy Friday, Mama 🌿🤍",
     "b": "Up early even on a day off? 😄 Everyone wants a little more sleep, and there is your little one, smiling over you as if to say: come on, the day has started!\nLittle ones don't know what a day off is. They only know the best part of the day is seeing your face.\nIf someone can take over for a while, rest with an easy heart. You deserve a day off too 🤍\nMay your day be blessed and your loved ones kept safe 🤲",
@@ -101,14 +106,14 @@
     "t": "Their laughs today were because of you, Mama 😊💛",
     "b": "The song you sang, the silly face you made, the hug that came at just the right time… behind every laugh today was you 🌷 Take a quiet minute for yourself tonight — you deserve it.",
     "at": "2026-12-30T18:23:47.617Z"
-   },
-   {
-    "t": "You are their whole world 🌍💛",
-    "b": "When their eyes search for you, and they calm down the moment you hold them.. it’s because you are their safe place 🤍\nHowever tiring your day, your love is the best gift you give them 🌷",
-    "at": "2026-12-30T16:33:19.564Z"
    }
   ],
   "tr": [
+   {
+    "t": "Kumanda çamaşır sepetinden mi çıktı? 📺😄",
+    "b": "Bütün evi aradın, meğer çamaşırların arasındaymış, yanında da bir kaşık ve minik bir araba 🤍\nEşyalarını alıp götürüyor, çünkü onun gözünde çok değerliler: annesinin eşyaları!\nBir gün her şey yerli yerinde duracak ve sen bu günleri gülümseyerek hatırlayacaksın.\nAllah evini neşe ve bereketle doldursun anneciğim 🤲",
+    "at": "2027-01-01T12:23:04.548Z"
+   },
    {
     "t": "Hayırlı cumalar anneciğim 🌿🤍",
     "b": "Tatil gününde bile erkenden mi uyandırdı? 😄 Herkes biraz daha uyumak isterken o başucunda gülüyor, sanki “Hadi, gün başladı!” diyor.\nTatil nedir bilmiyor, ama gününün en güzel anının senin yüzünü görmek olduğunu biliyor.\nYanında ona bakacak biri varsa biraz gönül rahatlığıyla dinlen. Tatil senin de hakkın 🤍\nAllah bu mübarek günde dualarını kabul etsin, sevdiklerini korusun 🤲",
@@ -153,14 +158,14 @@
     "t": "Sen onun tüm dünyasısın 🌍💛",
     "b": "Gözleri seni aradığında, kucağına gelince hemen sakinleştiğinde.. bu senin onun güvenli limanı olduğun içindir 🤍\nGünün ne kadar yorucu olursa olsun, sevgin ona verdiğin en güzel hediye 🌷",
     "at": "2026-12-30T16:33:19.564Z"
-   },
-   {
-    "t": "Aynı oyuncağı yirminci kez mi getirdi? 🚗😄",
-    "b": "Her dakika oyuncağını eline bırakıyor, sonra yüzüne bakıp bekliyor 🤍\nAslında istediği oyuncak değil, senden bir bakış. Yorgunken söylesen bile “Aa, ne güzelmiş!” demen ona yeter.\nİyi bir anne olmak için bütün gün oynaman gerekmiyor. Gönülden verdiğin kısacık zaman onda kalır.\nAllah onunla yüzünü güldürsün, sana güç versin anneciğim 🤍",
-    "at": "2026-12-30T10:21:09.814Z"
    }
   ],
   "de": [
+   {
+    "t": "Die Fernbedienung lag im Wäschekorb? 📺😄",
+    "b": "Du hast überall gesucht, und da lag sie zwischen den Kleidern, neben einem Löffel und einem kleinen Auto 🤍\nDein Kind trägt deine Sachen herum, weil sie wichtig sind: Sie gehören ja Mama!\nEines Tages bleibt alles an seinem Platz, und du wirst lächelnd an diese Zeit denken.\nWir wünschen dir ein Zuhause voller Lachen, Mama 🤍",
+    "at": "2027-01-01T12:23:04.548Z"
+   },
    {
     "t": "Einen schönen Freitag, Mama 🌿🤍",
     "b": "Sogar am freien Tag früh geweckt? 😄 Alle möchten noch ein bisschen schlafen, und dein Kind strahlt dich an, als wollte es sagen: Los, der Tag hat angefangen!\nWas ein freier Tag ist, weiß es nicht. Aber es weiß, dass dein Gesicht das Schönste an seinem Tag ist.\nWenn jemand kurz übernehmen kann, ruh dich mit leichtem Herzen aus. Auch du hast frei verdient 🤍\nWir wünschen dir und deinen Lieben einen behüteten Tag",
@@ -205,14 +210,14 @@
     "t": "Du bist seine ganze Welt 🌍💛",
     "b": "Wenn seine Augen dich suchen und es sich in deinen Armen sofort beruhigt.. dann, weil du sein sicherer Ort bist 🤍\nWie anstrengend dein Tag auch ist, deine Liebe ist das schönste Geschenk für dein Kind 🌷",
     "at": "2026-12-30T16:33:19.564Z"
-   },
-   {
-    "t": "Dasselbe Spielzeug zum zwanzigsten Mal? 🚗😄",
-    "b": "Jede Minute legt dein Kind dir sein Spielzeug in die Hand und wartet auf dein Gesicht 🤍\nEs geht gar nicht um das Spielzeug, sondern um einen Blick von dir. Ein kleines „Oh, wie schön!“ reicht, auch wenn du müde bist.\nDu musst nicht den ganzen Tag spielen, um eine gute Mutter zu sein. Ein bisschen Zeit von Herzen bleibt.\nWir wünschen dir Freude und Kraft, Mama 🤍",
-    "at": "2026-12-30T10:21:14.870Z"
    }
   ],
   "fr": [
+   {
+    "t": "La télécommande était dans le panier à linge ? 📺😄",
+    "b": "Tu as cherché partout, et elle était là, parmi les vêtements, à côté d'une cuillère et d'une petite voiture 🤍\nTon petit promène tes affaires parce qu'elles comptent pour lui : ce sont celles de maman !\nUn jour, tout restera à sa place, et tu souriras en repensant à ces moments.\nOn te souhaite une maison pleine de rires, maman 🤍",
+    "at": "2027-01-01T12:23:04.548Z"
+   },
    {
     "t": "Bon vendredi, maman 🌿🤍",
     "b": "Réveillée tôt même un jour de repos ? 😄 Tout le monde voudrait dormir encore un peu, et ton petit est là, tout sourire, comme pour dire : allez, la journée commence !\nUn jour de repos, il ne sait pas ce que c'est. Mais il sait que le plus beau de sa journée, c'est ton visage.\nSi quelqu'un peut prendre le relais un moment, repose-toi le cœur léger. Toi aussi, tu as droit au repos 🤍\nOn te souhaite une douce journée, à toi et à ceux que tu aimes",
@@ -257,14 +262,14 @@
     "t": "Vous êtes tout son monde 🌍💛",
     "b": "Quand ses yeux vous cherchent et qu’il se calme dès qu’il est dans vos bras.. c’est parce que vous êtes son refuge 🤍\nMême après une journée fatigante, votre amour est le plus beau cadeau que vous lui faites 🌷",
     "at": "2026-12-30T16:33:19.564Z"
-   },
-   {
-    "t": "Le même jouet pour la vingtième fois ? 🚗😄",
-    "b": "Chaque minute, ton enfant pose son jouet dans ta main et attend de voir ton visage 🤍\nCe n’est pas vraiment le jouet, c’est ton regard qu’il cherche. Un petit « Oh, que c’est beau ! » suffit, même quand tu es fatiguée.\nPas besoin de jouer toute la journée pour être une bonne mère. Un peu de temps donné avec le cœur lui reste.\nOn te souhaite joie et force, maman 🤍",
-    "at": "2026-12-30T10:21:19.192Z"
    }
   ],
   "pt": [
+   {
+    "t": "O controle remoto estava no cesto de roupa? 📺😄",
+    "b": "Você procurou pela casa toda, e lá estava ele no meio das roupas, ao lado de uma colher e de um carrinho 🤍\nSeu pequeno leva suas coisas de um lado para o outro porque são importantes: são da mamãe!\nUm dia tudo vai ficar no lugar, e você vai sorrir ao lembrar desta fase.\nQue sua casa seja cheia de risadas e bênçãos, mamãe 🤍",
+    "at": "2027-01-01T12:23:04.548Z"
+   },
    {
     "t": "Feliz sexta-feira, mamãe 🌿🤍",
     "b": "Acordou cedo até no dia de folga? 😄 Todo mundo quer dormir mais um pouco, e lá está seu pequeno, sorrindo como quem diz: vamos, o dia começou!\nEle não sabe o que é folga. Mas sabe que a melhor parte do dia é ver o seu rosto.\nSe alguém puder ficar com ele um pouquinho, descanse de coração leve. Você também merece uma folga 🤍\nUm dia abençoado para você e para quem você ama",
@@ -309,14 +314,14 @@
     "t": "Você é o mundo inteiro dele 🌍💛",
     "b": "Quando os olhinhos procuram por você e ele se acalma no seu colo.. é porque você é o lugar seguro dele 🤍\nPor mais cansativo que seja o dia, o seu amor é o melhor presente que você dá a ele 🌷",
     "at": "2026-12-30T16:33:19.564Z"
-   },
-   {
-    "t": "O mesmo brinquedo pela vigésima vez? 🚗😄",
-    "b": "A cada minuto seu pequeno coloca o brinquedo na sua mão e espera para ver seu rosto 🤍\nNão é bem o brinquedo, é um olhar seu. Um “Nossa, que lindo!” já basta, mesmo dito com cansaço.\nVocê não precisa brincar o dia todo para ser uma boa mãe. Um pouquinho de tempo com o coração fica com ele.\nQue não faltem alegria e força, mamãe 🤍",
-    "at": "2026-12-30T10:21:23.522Z"
    }
   ],
   "zh": [
+   {
+    "t": "遥控器竟然在洗衣篮里？📺😄",
+    "b": "你找遍了整个家，原来它藏在衣服堆里，旁边还有一把勺子和一辆小汽车 🤍\n宝宝喜欢搬走你的东西，因为在宝宝眼里它们很珍贵：那是妈妈的呀！\n总有一天，东西都会乖乖待在原位，而你会笑着想起这段日子。\n愿你的家充满欢笑和幸福，妈妈 🤍",
+    "at": "2027-01-01T12:23:04.548Z"
+   },
    {
     "t": "妈妈，周五快乐 🌿🤍",
     "b": "休息日也一大早就被叫醒了？😄 全家都想再睡一会儿，宝宝却在你身边笑着，好像在说：快起来，新的一天开始啦！\n宝宝不懂什么是休息日，只知道一天里最美的事，就是看到你的脸。\n如果有人能帮忙带一会儿，就安心歇一歇吧。你也值得放个假 🤍\n愿你和你爱的人平安喜乐",
@@ -361,14 +366,14 @@
     "t": "你就是宝宝的全世界 🌍💛",
     "b": "当宝宝用眼睛找你，一到你怀里就安静下来.. 那是因为你是他最安心的地方 🤍\n不管今天多累，你的爱就是给宝宝最好的礼物 🌷",
     "at": "2026-12-30T16:33:19.564Z"
-   },
-   {
-    "t": "同一个玩具，第二十次递给你？🚗😄",
-    "b": "每隔一分钟，宝宝就把玩具放到你手里，然后等着看你的表情 🤍\n宝宝想要的其实不是玩具，而是你的目光。一句“哇，真好看！”就够了，哪怕你说的时候已经很累。\n不用整天陪玩，你也是好妈妈。用心陪伴的一小会儿，会留在宝宝心里。\n愿你开心、有力量，妈妈 🤍",
-    "at": "2026-12-30T10:21:27.970Z"
    }
   ],
   "nl": [
+   {
+    "t": "Lag de afstandsbediening in de wasmand? 📺😄",
+    "b": "Je zocht het hele huis door, en daar lag hij tussen de kleren, naast een lepel en een klein autootje 🤍\nJe kindje sleept jouw spullen mee omdat ze belangrijk zijn: ze zijn van mama!\nOp een dag blijft alles op zijn plek, en dan denk je met een glimlach terug aan deze tijd.\nWe wensen je een huis vol gelach, mama 🤍",
+    "at": "2027-01-01T12:23:04.548Z"
+   },
    {
     "t": "Fijne vrijdag, mama 🌿🤍",
     "b": "Zelfs op een vrije dag vroeg wakker gemaakt? 😄 Iedereen wil nog even slapen, en daar staat je kleintje te lachen, alsof het zegt: kom op, de dag is begonnen!\nWat een vrije dag is, weet je kindje niet. Wel dat jouw gezicht het mooiste van de dag is.\nKan iemand het even overnemen? Rust dan uit met een licht hart. Jij verdient ook vrij 🤍\nWe wensen jou en je dierbaren een mooie dag",
@@ -413,13 +418,8 @@
     "t": "Jij bent zijn hele wereld 🌍💛",
     "b": "Als zijn oogjes jou zoeken en hij meteen rustig wordt in je armen.. dan is dat omdat jij zijn veilige plek bent 🤍\nHoe vermoeiend je dag ook is, jouw liefde is het mooiste cadeau dat je hem geeft 🌷",
     "at": "2026-12-30T16:33:19.564Z"
-   },
-   {
-    "t": "Hetzelfde speeltje voor de twintigste keer? 🚗😄",
-    "b": "Elke minuut legt je kindje het speeltje in je hand en wacht op je gezicht 🤍\nHet gaat niet om het speeltje, maar om een blik van jou. Een klein ‘Oh, wat mooi!’ is genoeg, ook als je moe bent.\nJe hoeft niet de hele dag te spelen om een goede moeder te zijn. Een beetje tijd met heel je hart blijft bij je kindje.\nWe wensen je vreugde en kracht, mama 🤍",
-    "at": "2026-12-30T10:21:32.316Z"
    }
   ]
  },
- "updated": "2027-01-01T10:47:22.108Z"
+ "updated": "2027-01-01T12:23:04.548Z"
 }
