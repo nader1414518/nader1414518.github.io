@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "جمعة مباركة يا ماما 🌿🤍",
+    "b": "حتى يوم الإجازة صحّاكي من بدري؟ 😄 البيت كله عايز ينام شوية، وهو واقف فوق راسك بيضحك كأنه بيقولك: يلا، اليوم بدأ!\nهو مش عارف يعني إيه إجازة، بس عارف إن أحلى حاجة في يومه إنه يشوف وشك.\nلو حد جنبك ياخده شوية، ارتاحي من غير ما تحسّي بالذنب. إنتي كمان ليكي إجازة 🤍\nربنا يتقبّل دعاكي في اليوم المبارك ده، ويحفظلك حبايبك 🤲",
+    "at": "2027-01-01T10:47:22.108Z"
+   },
+   {
     "t": "لبس شبشبك ومشي بيه في البيت؟ 🩴😄",
     "b": "رجل صغننة في شبشب كبير، خطوة ويقع، ويقوم يضحك ويكمّل 🤍\nهو مش بيلعب بالشبشب يا ماما، هو عايز يبقى زيك. من كل الناس اللي في الدنيا، اختار يقلّدك إنتي.\nربنا يبارك في خطوته، ويفرّحك بيه وهو بيكبر قدام عينيكي 🤲",
     "at": "2027-01-01T07:33:27.939Z"
@@ -47,14 +52,14 @@
     "t": "إنتي دنيته كلها 🌍💛",
     "b": "لما بيدوّر عليكي بعينيه، ولما بيهدى أول ما ياخد حضنك.. ده لأنك أمانه 🤍\nمهما كان يومك متعب، حبك هو أحلى حاجة بتقدميهاله 🌷\nربنا يخليكي ليه ويخليه ليكي 🤲",
     "at": "2026-12-30T16:33:19.564Z"
-   },
-   {
-    "t": "جابلك نفس اللعبة للمرة العشرين؟ 🚗😄",
-    "b": "كل دقيقة ييجي يحط لعبته في إيدك، ويستنى يشوف وشك هتعملي إيه 🤍\nهو مش عايز اللعبة، هو عايز نظرة منك. و«الله! حلوة أوي!» بتكفّيه، حتى لو قلتيها وانتي تعبانة.\nومش لازم تلعبي معاه طول اليوم عشان تبقي أم حلوة. شوية وقت بقلبك بيفضلوا معاه.\nربنا يفرّح قلبك بيه ويقوّيكي يا ماما 🤍",
-    "at": "2026-12-30T10:21:01.059Z"
    }
   ],
   "en": [
+   {
+    "t": "Happy Friday, Mama 🌿🤍",
+    "b": "Up early even on a day off? 😄 Everyone wants a little more sleep, and there is your little one, smiling over you as if to say: come on, the day has started!\nLittle ones don't know what a day off is. They only know the best part of the day is seeing your face.\nIf someone can take over for a while, rest with an easy heart. You deserve a day off too 🤍\nMay your day be blessed and your loved ones kept safe 🤲",
+    "at": "2027-01-01T10:47:22.108Z"
+   },
    {
     "t": "Walking around in your slippers? 🩴😄",
     "b": "Tiny feet in big slippers: one step, a tumble, a giggle, and off again 🤍\nIt isn't really about the slippers, Mama. Out of everyone in the world, your little one chose to be like you.\nMay every small step be blessed, and may you have the joy of watching them grow 🤲",
@@ -101,14 +106,14 @@
     "t": "You are their whole world 🌍💛",
     "b": "When their eyes search for you, and they calm down the moment you hold them.. it’s because you are their safe place 🤍\nHowever tiring your day, your love is the best gift you give them 🌷",
     "at": "2026-12-30T16:33:19.564Z"
-   },
-   {
-    "t": "The same toy for the twentieth time? 🚗😄",
-    "b": "Every minute he puts his toy in your hand, then waits to see your face 🤍\nIt isn’t really about the toy, it’s about a look from you. A little “Wow, how lovely!” is enough, even when you say it tired.\nYou don’t have to play all day to be a good mother. A little time with your whole heart stays with him.\nWishing you joy and strength, Mama 🤍",
-    "at": "2026-12-30T10:21:05.419Z"
    }
   ],
   "tr": [
+   {
+    "t": "Hayırlı cumalar anneciğim 🌿🤍",
+    "b": "Tatil gününde bile erkenden mi uyandırdı? 😄 Herkes biraz daha uyumak isterken o başucunda gülüyor, sanki “Hadi, gün başladı!” diyor.\nTatil nedir bilmiyor, ama gününün en güzel anının senin yüzünü görmek olduğunu biliyor.\nYanında ona bakacak biri varsa biraz gönül rahatlığıyla dinlen. Tatil senin de hakkın 🤍\nAllah bu mübarek günde dualarını kabul etsin, sevdiklerini korusun 🤲",
+    "at": "2027-01-01T10:47:22.108Z"
+   },
    {
     "t": "Terliklerinle evde mi geziyor? 🩴😄",
     "b": "Kocaman terliklerin içinde minicik ayaklar: bir adım, bir düşüş, bir kahkaha ve yola devam 🤍\nMesele terlik değil anneciğim. Dünyadaki herkesin içinden sana benzemeyi seçti.\nAllah adımlarını bereketli kılsın, büyüdüğünü görmenin sevincini sana yaşatsın 🤲",
@@ -153,14 +158,14 @@
     "t": "Aynı oyuncağı yirminci kez mi getirdi? 🚗😄",
     "b": "Her dakika oyuncağını eline bırakıyor, sonra yüzüne bakıp bekliyor 🤍\nAslında istediği oyuncak değil, senden bir bakış. Yorgunken söylesen bile “Aa, ne güzelmiş!” demen ona yeter.\nİyi bir anne olmak için bütün gün oynaman gerekmiyor. Gönülden verdiğin kısacık zaman onda kalır.\nAllah onunla yüzünü güldürsün, sana güç versin anneciğim 🤍",
     "at": "2026-12-30T10:21:09.814Z"
-   },
-   {
-    "t": "Sana ıslak lokmasını mı uzattı? 🍪😄",
-    "b": "Kahvaltının ortasında minicik bir el, ezilmiş bir lokmayı sana uzatıyor anneciğim 🤍\nBu onun seni seviyorum deme şekli. Her gün verdiğin şefkat ona ulaşmış. Sabaha yavaş yavaş başla, kendin için de bir lokma al.\nBugün sana nazik davransın ☀️",
-    "at": "2026-12-30T08:00:10.322Z"
    }
   ],
   "de": [
+   {
+    "t": "Einen schönen Freitag, Mama 🌿🤍",
+    "b": "Sogar am freien Tag früh geweckt? 😄 Alle möchten noch ein bisschen schlafen, und dein Kind strahlt dich an, als wollte es sagen: Los, der Tag hat angefangen!\nWas ein freier Tag ist, weiß es nicht. Aber es weiß, dass dein Gesicht das Schönste an seinem Tag ist.\nWenn jemand kurz übernehmen kann, ruh dich mit leichtem Herzen aus. Auch du hast frei verdient 🤍\nWir wünschen dir und deinen Lieben einen behüteten Tag",
+    "at": "2027-01-01T10:47:22.108Z"
+   },
    {
     "t": "Läuft da jemand in deinen Hausschuhen? 🩴😄",
     "b": "Winzige Füße in großen Hausschuhen: ein Schritt, ein Plumps, ein Kichern und weiter geht's 🤍\nEs geht gar nicht um die Hausschuhe, Mama. Von allen Menschen auf der Welt will dein Kind so sein wie du.\nMöge jeder kleine Schritt gesegnet sein und dir das Großwerden viel Freude schenken 🤲",
@@ -205,14 +210,14 @@
     "t": "Dasselbe Spielzeug zum zwanzigsten Mal? 🚗😄",
     "b": "Jede Minute legt dein Kind dir sein Spielzeug in die Hand und wartet auf dein Gesicht 🤍\nEs geht gar nicht um das Spielzeug, sondern um einen Blick von dir. Ein kleines „Oh, wie schön!“ reicht, auch wenn du müde bist.\nDu musst nicht den ganzen Tag spielen, um eine gute Mutter zu sein. Ein bisschen Zeit von Herzen bleibt.\nWir wünschen dir Freude und Kraft, Mama 🤍",
     "at": "2026-12-30T10:21:14.870Z"
-   },
-   {
-    "t": "Ein matschiger Bissen nur für dich? 🍪😄",
-    "b": "Mitten im Frühstück streckt sich eine kleine Hand aus und hält dir ein zerdrücktes Stück Essen hin, Mama 🤍\nSo sagt dein Kind: Ich hab dich lieb. Deine Fürsorge ist angekommen. Starte langsam in den Morgen und iss auch selbst einen Bissen.\nMöge der Tag sanft zu dir sein ☀️",
-    "at": "2026-12-30T08:00:10.322Z"
    }
   ],
   "fr": [
+   {
+    "t": "Bon vendredi, maman 🌿🤍",
+    "b": "Réveillée tôt même un jour de repos ? 😄 Tout le monde voudrait dormir encore un peu, et ton petit est là, tout sourire, comme pour dire : allez, la journée commence !\nUn jour de repos, il ne sait pas ce que c'est. Mais il sait que le plus beau de sa journée, c'est ton visage.\nSi quelqu'un peut prendre le relais un moment, repose-toi le cœur léger. Toi aussi, tu as droit au repos 🤍\nOn te souhaite une douce journée, à toi et à ceux que tu aimes",
+    "at": "2027-01-01T10:47:22.108Z"
+   },
    {
     "t": "Il se promène dans tes chaussons ? 🩴😄",
     "b": "Des petits pieds dans de grands chaussons : un pas, une chute, un éclat de rire, et ça repart 🤍\nCe n'est pas une histoire de chaussons, maman. Parmi tout le monde, c'est à toi que ton petit veut ressembler.\nQue chacun de ses pas soit béni, et que le voir grandir te remplisse de joie 🤲",
@@ -257,14 +262,14 @@
     "t": "Le même jouet pour la vingtième fois ? 🚗😄",
     "b": "Chaque minute, ton enfant pose son jouet dans ta main et attend de voir ton visage 🤍\nCe n’est pas vraiment le jouet, c’est ton regard qu’il cherche. Un petit « Oh, que c’est beau ! » suffit, même quand tu es fatiguée.\nPas besoin de jouer toute la journée pour être une bonne mère. Un peu de temps donné avec le cœur lui reste.\nOn te souhaite joie et force, maman 🤍",
     "at": "2026-12-30T10:21:19.192Z"
-   },
-   {
-    "t": "Une bouchée toute mouillée pour toi ? 🍪😄",
-    "b": "En plein petit-déjeuner, une petite main te tend un morceau tout écrasé, rien que pour toi, maman 🤍\nC'est sa façon de dire je t'aime. Ta tendresse de chaque jour est bien arrivée. Commence la matinée doucement, et prends une bouchée pour toi aussi.\nQue cette journée te soit douce ☀️",
-    "at": "2026-12-30T08:00:10.322Z"
    }
   ],
   "pt": [
+   {
+    "t": "Feliz sexta-feira, mamãe 🌿🤍",
+    "b": "Acordou cedo até no dia de folga? 😄 Todo mundo quer dormir mais um pouco, e lá está seu pequeno, sorrindo como quem diz: vamos, o dia começou!\nEle não sabe o que é folga. Mas sabe que a melhor parte do dia é ver o seu rosto.\nSe alguém puder ficar com ele um pouquinho, descanse de coração leve. Você também merece uma folga 🤍\nUm dia abençoado para você e para quem você ama",
+    "at": "2027-01-01T10:47:22.108Z"
+   },
    {
     "t": "Anda pela casa com os teus chinelos? 🩴😄",
     "b": "Pezinhos pequeninos em chinelos enormes: um passo, um tombo, uma gargalhada e lá vai outra vez 🤍\nNão é pelos chinelos, mamã. Entre todas as pessoas do mundo, é contigo que quer ser parecido.\nQue cada passinho seja abençoado e que vê-lo crescer te encha de alegria 🤲",
@@ -309,14 +314,14 @@
     "t": "O mesmo brinquedo pela vigésima vez? 🚗😄",
     "b": "A cada minuto seu pequeno coloca o brinquedo na sua mão e espera para ver seu rosto 🤍\nNão é bem o brinquedo, é um olhar seu. Um “Nossa, que lindo!” já basta, mesmo dito com cansaço.\nVocê não precisa brincar o dia todo para ser uma boa mãe. Um pouquinho de tempo com o coração fica com ele.\nQue não faltem alegria e força, mamãe 🤍",
     "at": "2026-12-30T10:21:23.522Z"
-   },
-   {
-    "t": "Um pedacinho babado só para você? 🍪😄",
-    "b": "No meio do café da manhã, uma mãozinha se estica e oferece um pedaço amassado de comida, só para você, mamãe 🤍\nÉ o jeitinho de dizer eu te amo. O seu carinho de todo dia chegou lá. Comece a manhã com calma e coma um pedacinho também.\nQue o dia seja leve com você ☀️",
-    "at": "2026-12-30T08:00:10.322Z"
    }
   ],
   "zh": [
+   {
+    "t": "妈妈，周五快乐 🌿🤍",
+    "b": "休息日也一大早就被叫醒了？😄 全家都想再睡一会儿，宝宝却在你身边笑着，好像在说：快起来，新的一天开始啦！\n宝宝不懂什么是休息日，只知道一天里最美的事，就是看到你的脸。\n如果有人能帮忙带一会儿，就安心歇一歇吧。你也值得放个假 🤍\n愿你和你爱的人平安喜乐",
+    "at": "2027-01-01T10:47:22.108Z"
+   },
    {
     "t": "宝宝穿着你的拖鞋满屋走？🩴😄",
     "b": "小小的脚，大大的拖鞋：走一步，摔一下，咯咯笑着又继续走 🤍\n妈妈，宝宝在意的不是拖鞋。世界上这么多人，宝宝最想像的人是你。\n愿宝宝的每一小步都蒙福，愿你满心欢喜地看着宝宝长大 🤲",
@@ -361,14 +366,14 @@
     "t": "同一个玩具，第二十次递给你？🚗😄",
     "b": "每隔一分钟，宝宝就把玩具放到你手里，然后等着看你的表情 🤍\n宝宝想要的其实不是玩具，而是你的目光。一句“哇，真好看！”就够了，哪怕你说的时候已经很累。\n不用整天陪玩，你也是好妈妈。用心陪伴的一小会儿，会留在宝宝心里。\n愿你开心、有力量，妈妈 🤍",
     "at": "2026-12-30T10:21:27.970Z"
-   },
-   {
-    "t": "宝宝把咬过的那口递给你了吗？🍪😄",
-    "b": "早餐吃到一半，一只小手伸过来，把捏扁的一小块食物送到你嘴边，妈妈 🤍\n这是宝宝在说“我爱你”。你每天的温柔，宝宝都收到了。早晨慢慢来，也给自己吃上一口。\n愿今天温柔待你 ☀️",
-    "at": "2026-12-30T08:00:10.322Z"
    }
   ],
   "nl": [
+   {
+    "t": "Fijne vrijdag, mama 🌿🤍",
+    "b": "Zelfs op een vrije dag vroeg wakker gemaakt? 😄 Iedereen wil nog even slapen, en daar staat je kleintje te lachen, alsof het zegt: kom op, de dag is begonnen!\nWat een vrije dag is, weet je kindje niet. Wel dat jouw gezicht het mooiste van de dag is.\nKan iemand het even overnemen? Rust dan uit met een licht hart. Jij verdient ook vrij 🤍\nWe wensen jou en je dierbaren een mooie dag",
+    "at": "2027-01-01T10:47:22.108Z"
+   },
    {
     "t": "Loopt er iemand rond in jouw sloffen? 🩴😄",
     "b": "Kleine voetjes in grote sloffen: een stap, een plof, een giechel en weer verder 🤍\nHet gaat niet om de sloffen, mama. Van alle mensen op de wereld wil jouw kleintje op jou lijken.\nMoge elk stapje gezegend zijn, en moge het je blij maken om je kindje te zien groeien 🤲",
@@ -413,13 +418,8 @@
     "t": "Hetzelfde speeltje voor de twintigste keer? 🚗😄",
     "b": "Elke minuut legt je kindje het speeltje in je hand en wacht op je gezicht 🤍\nHet gaat niet om het speeltje, maar om een blik van jou. Een klein ‘Oh, wat mooi!’ is genoeg, ook als je moe bent.\nJe hoeft niet de hele dag te spelen om een goede moeder te zijn. Een beetje tijd met heel je hart blijft bij je kindje.\nWe wensen je vreugde en kracht, mama 🤍",
     "at": "2026-12-30T10:21:32.316Z"
-   },
-   {
-    "t": "Een kleffe hap, speciaal voor jou? 🍪😄",
-    "b": "Midden in het ontbijt steekt een klein handje je een geplet stukje eten toe, speciaal voor jou, mama 🤍\nZo zegt je kindje: ik hou van je. Jouw zorg van elke dag is aangekomen. Begin de ochtend rustig en neem zelf ook een hapje.\nIk wens je een zachte dag ☀️",
-    "at": "2026-12-30T08:00:10.322Z"
    }
   ]
  },
- "updated": "2027-01-01T07:33:27.939Z"
+ "updated": "2027-01-01T10:47:22.108Z"
 }
