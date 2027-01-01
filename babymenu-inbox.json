@@ -2,6 +2,12 @@
  "msgs": {
   "ar": [
    {
+    "t": "عاوزة تشتركي في بريميوم ومش عارفة؟ 👑💛",
+    "b": "ابعتيلنا على الواتساب يا ماما، وهنساعدك خطوة بخطوة لحد ما الاشتراك يتفعّل 🤍\nدوسي هنا، وتحت الرسالة هتلاقي زرار الواتساب بيوديكي لينا على طول. ولو مافتحش معاكي، كلّمينا على رسايل الصفحة من الزرار اللي جنبه.",
+    "at": "2027-01-01T16:17:37.323Z",
+    "c": 1
+   },
+   {
     "t": "خمس دقايق ليكي؟ تعالي شوفي الجديد ☕🌙",
     "b": "افتحي بيبي منيو يا ماما 🤍 رتّبنا قسم «المرح» عشان توصلي لألعاب طفلك أسرع، وفوق هتلاقي زرار «رمضان 2027» فيه اللي بنحضّره ليكم.\nوبالمرة شوفي بكرة هياكل إيه، وارتاحي من التفكير الصبح 🥣\nلو الشكل الجديد مش ظاهر، اقفلي التطبيق وافتحيه تاني.\nربنا يبارك في وقتك وفي حبايبك 🤲",
     "at": "2027-01-01T15:45:04.746Z"
@@ -45,16 +51,15 @@
     "t": "صباحك هادي ورايق يا ماما ☕🌿",
     "b": "قبل زحمة اليوم، خدي لنفسك دقيقة: افتحي الشباك، خدي نفس عميق، واشربي مشروبك السخن وهو لسه سخن 😌\nحضن صغير لطفلك وابتسامة منك.. وكده يومكم بدأ أحلى بداية 💛",
     "at": "2026-12-31T07:33:16.384Z"
-   },
-   {
-    "t": "سهرانة والبيت هادي؟ تيجي نعمل كيكة؟ 🍰🌙",
-    "b": "البيت ساكت والمطبخ ليكي لوحدك 😄 افتحي السناكس في بيبي منيو واختاري كيكة سهلة: برتقال 🍊 ولا موز 🍌 ولا شوكولاتة 🍫؟ يصحى حبيبك الصبح على ريحتها ☕\n\nوانتي مستنياها تستوي، لو لسه ما جرّبتيش بريميوم 👑 دوسي الزرار فوق في الرئيسية وخدي 3 أيام هدية: كل الألعاب والحكايات من غير إعلانات، ومن غير بطاقة ولا هتدفعي حاجة.\n\nوصفة هنية، وليلة هادية عليكي 🤍",
-    "at": "2026-12-30T22:44:59.514Z",
-    "r": "#/snacks",
-    "c": 1
    }
   ],
   "en": [
+   {
+    "t": "Want Premium but not sure how to subscribe? 👑💛",
+    "b": "Message us on WhatsApp, Mama, and we'll help you step by step until it's active 🤍\nTap here, and the WhatsApp button below the message brings you straight to us. If it doesn't open, write to our page with the button next to it.",
+    "at": "2027-01-01T16:17:37.323Z",
+    "c": 1
+   },
    {
     "t": "Five minutes for you? Come see what's new ☕🌙",
     "b": "Open Baby Menu, Mama 🤍 We tidied up the “Fun” tab so you reach your little one's games faster, and at the top you'll find “Ramadan 2027” with what we're preparing.\nWhile you're there, see what's on the menu tomorrow and save yourself the morning thinking 🥣\nIf you don't see the new look, close the app and open it again.",
@@ -99,16 +104,15 @@
     "t": "A calm, cozy morning to you, mama ☕🌿",
     "b": "Before the day gets busy, take a minute for yourself: open the window, take a deep breath, and enjoy your warm drink while it’s still warm 😌\nA little hug for your baby and a smile from you, and your day is off to the sweetest start 💛",
     "at": "2026-12-31T07:33:16.384Z"
-   },
-   {
-    "t": "Still up and the house is quiet? Let’s bake a cake 🍰🌙",
-    "b": "The kitchen is all yours 😄 Open the snacks in Baby Menu and pick an easy cake: orange 🍊, banana 🍌 or chocolate 🍫? Your little one can wake up to the lovely smell ☕\n\nWhile it bakes, if you haven’t tried Premium 👑 yet, tap the button at the top of the home page and take 3 free days: all the games and stories with no ads, no card and nothing to pay.\n\nHappy baking, and a calm night to you 🤍",
-    "at": "2026-12-30T22:44:59.514Z",
-    "r": "#/snacks",
-    "c": 1
    }
   ],
   "tr": [
+   {
+    "t": "Premium istiyorsun ama nasıl abone olacağını bilmiyor musun? 👑💛",
+    "b": "Bize WhatsApp'tan yaz anneciğim, aboneliğin açılana kadar adım adım yardımcı olalım 🤍\nBuraya dokun, mesajın altındaki WhatsApp düğmesi seni doğrudan bize ulaştırır. Açılmazsa yanındaki düğmeyle sayfamıza yaz.",
+    "at": "2027-01-01T16:17:37.323Z",
+    "c": 1
+   },
    {
     "t": "Beş dakikan var mı? Yeniliklere göz at ☕🌙",
     "b": "Baby Menu'yü aç anneciğim 🤍 Çocuğunun oyunlarına daha hızlı ulaşman için “Eğlence” bölümünü düzenledik. En üstte de hazırladıklarımızla “Ramazan 2027” var.\nHazır girmişken yarın ne yiyeceğine bak, sabah düşünmek zorunda kalma 🥣\nYeni görünüm çıkmadıysa uygulamayı kapatıp tekrar aç.",
@@ -153,14 +157,15 @@
     "t": "Huzurlu ve keyifli bir sabah dilerim, anne ☕🌿",
     "b": "Gün koşturmacası başlamadan kendine bir dakika ayır: pencereyi aç, derin bir nefes al ve sıcak içeceğini daha soğumadan iç 😌\nBebeğine küçük bir sarılma ve senden bir gülümseme… Gününüz en tatlı şekilde başladı bile 💛",
     "at": "2026-12-31T07:33:16.384Z"
-   },
-   {
-    "t": "Bugünkü kahkahaları senin sayende anne 😊💛",
-    "b": "Söylediğin şarkı, yaptığın komik surat, tam zamanında gelen o sarılma… bugün duyduğun her kahkahanın arkasında sen vardın 🌷 Bu akşam kendine sakin bir dakika ayır — bunu hak ediyorsun.",
-    "at": "2026-12-30T18:23:47.617Z"
    }
   ],
   "de": [
+   {
+    "t": "Du möchtest Premium, weißt aber nicht wie? 👑💛",
+    "b": "Schreib uns auf WhatsApp, Mama. Wir helfen dir Schritt für Schritt, bis dein Abo aktiv ist 🤍\nTippe hier, der WhatsApp-Knopf unter der Nachricht bringt dich direkt zu uns. Falls er sich nicht öffnet, schreib unserer Seite über den Knopf daneben.",
+    "at": "2027-01-01T16:17:37.323Z",
+    "c": 1
+   },
    {
     "t": "Fünf Minuten für dich? Schau, was neu ist ☕🌙",
     "b": "Öffne Baby Menu, Mama 🤍 Wir haben den Bereich „Spaß“ aufgeräumt, damit du schneller zu den Spielen kommst. Ganz oben findest du „Ramadan 2027“ mit dem, was wir vorbereiten.\nSchau gleich noch, was es morgen zu essen gibt, dann musst du früh nicht überlegen 🥣\nDu siehst das neue Aussehen nicht? Schließe die App und öffne sie noch einmal.",
@@ -205,14 +210,15 @@
     "t": "Einen ruhigen, gemütlichen Morgen, Mama ☕🌿",
     "b": "Bevor der Tag hektisch wird, nimm dir eine Minute für dich: Fenster auf, tief durchatmen und dein warmes Getränk genießen, solange es noch warm ist 😌\nEine kleine Umarmung für dein Baby und ein Lächeln von dir – schon beginnt euer Tag ganz wunderbar 💛",
     "at": "2026-12-31T07:33:16.384Z"
-   },
-   {
-    "t": "Sein Lachen heute war wegen dir, Mama 😊💛",
-    "b": "Das Lied, das du gesungen hast, die lustige Grimasse, die Umarmung genau im richtigen Moment… hinter jedem Lachen heute warst du 🌷 Gönn dir heute Abend eine ruhige Minute – du hast sie verdient.",
-    "at": "2026-12-30T18:23:47.617Z"
    }
   ],
   "fr": [
+   {
+    "t": "Tu veux Premium mais tu ne sais pas comment faire ? 👑💛",
+    "b": "Écris-nous sur WhatsApp, maman, et nous t'aiderons pas à pas jusqu'à l'activation 🤍\nTouche ici : le bouton WhatsApp sous le message t'amène directement à nous. S'il ne s'ouvre pas, écris à notre page avec le bouton d'à côté.",
+    "at": "2027-01-01T16:17:37.323Z",
+    "c": 1
+   },
    {
     "t": "Cinq minutes pour toi ? Viens voir les nouveautés ☕🌙",
     "b": "Ouvre Baby Menu, maman 🤍 Nous avons rangé la partie « Loisirs » pour que tu trouves plus vite les jeux de ton petit. Tout en haut, « Ramadan 2027 » te montre ce que nous préparons.\nProfites-en pour voir le menu de demain, et tu auras l'esprit tranquille au réveil 🥣\nTu ne vois pas la nouvelle page ? Ferme l'application et rouvre-la.",
@@ -257,14 +263,15 @@
     "t": "Un matin doux et serein, maman ☕🌿",
     "b": "Avant que la journée s’emballe, prenez une minute pour vous : ouvrez la fenêtre, respirez profondément et savourez votre boisson chaude tant qu’elle est encore chaude 😌\nUn petit câlin à bébé et un sourire de vous, et votre journée commence en douceur 💛",
     "at": "2026-12-31T07:33:16.384Z"
-   },
-   {
-    "t": "Ses rires d’aujourd’hui, c’était grâce à toi, maman 😊💛",
-    "b": "La chanson que tu as chantée, la grimace rigolote, le câlin arrivé au bon moment… derrière chaque rire d’aujourd’hui, il y avait toi 🌷 Prends une minute calme pour toi ce soir, tu la mérites.",
-    "at": "2026-12-30T18:23:47.617Z"
    }
   ],
   "pt": [
+   {
+    "t": "Quer o Premium e não sabe como assinar? 👑💛",
+    "b": "Fale com a gente no WhatsApp, mamãe, e ajudamos passo a passo até a assinatura ficar ativa 🤍\nToque aqui: o botão do WhatsApp abaixo da mensagem leva você direto até nós. Se não abrir, escreva para a nossa página pelo botão ao lado.",
+    "at": "2027-01-01T16:17:37.323Z",
+    "c": 1
+   },
    {
     "t": "Cinco minutinhos para você? Venha ver as novidades ☕🌙",
     "b": "Abra o Baby Menu, mamãe 🤍 Organizamos a parte “Diversão” para você chegar mais rápido aos jogos do seu pequeno. Lá em cima está “Ramadã 2027”, com o que estamos preparando.\nAproveite e veja o que tem para comer amanhã, assim a manhã fica mais leve 🥣\nSe o novo visual não aparecer, feche o aplicativo e abra de novo.",
@@ -309,14 +316,15 @@
     "t": "Uma manhã calma e gostosa, mamãe ☕🌿",
     "b": "Antes da correria do dia, tire um minutinho para você: abra a janela, respire fundo e tome sua bebida quentinha enquanto ainda está quente 😌\nUm abraço no seu bebê e um sorriso seu, e o dia de vocês já começa do jeito mais doce 💛",
     "at": "2026-12-31T07:33:16.384Z"
-   },
-   {
-    "t": "As risadas de hoje foram por sua causa, mamãe 😊💛",
-    "b": "A música que você cantou, a careta engraçada, o abraço que veio na hora certa… por trás de cada risada de hoje estava você 🌷 Tire um minutinho tranquilo para você esta noite, você merece.",
-    "at": "2026-12-30T18:23:47.617Z"
    }
   ],
   "zh": [
+   {
+    "t": "想订阅高级版却不知道怎么操作？👑💛",
+    "b": "妈妈，在 WhatsApp 上联系我们吧，我们会一步一步帮您，直到订阅开通 🤍\n点这里，消息下方的 WhatsApp 按钮会直接带您联系我们。如果打不开，可以点旁边的按钮给我们的主页留言。",
+    "at": "2027-01-01T16:17:37.323Z",
+    "c": 1
+   },
    {
     "t": "有五分钟吗？来看看新变化 ☕🌙",
     "b": "妈妈，打开 Baby Menu 看看吧 🤍 我们重新整理了“玩乐”页面，找宝宝的游戏更快了。最上面还有“2027 斋月”，可以看到我们正在准备的内容。\n顺便看看宝宝明天吃什么，早上就不用再费心想了 🥣\n如果没看到新页面，请关闭应用再重新打开。",
@@ -361,14 +369,15 @@
     "t": "妈妈，早安，愿你有个安静舒心的早晨 ☕🌿",
     "b": "在忙碌开始之前，给自己一分钟：打开窗户，深呼吸，趁热喝下你的热饮 😌\n给宝宝一个小小的拥抱，再给一个微笑，你们的一天就有了最美好的开始 💛",
     "at": "2026-12-31T07:33:16.384Z"
-   },
-   {
-    "t": "妈妈，宝宝今天的笑声都是因为你 😊💛",
-    "b": "你唱的儿歌，你做的鬼脸，恰好到来的拥抱……今天每一声笑的背后都是你 🌷 今晚给自己留一分钟安静的时间吧，你值得。",
-    "at": "2026-12-30T18:23:47.617Z"
    }
   ],
   "nl": [
+   {
+    "t": "Wil je Premium maar weet je niet hoe? 👑💛",
+    "b": "Stuur ons een berichtje op WhatsApp, mama. We helpen je stap voor stap tot je abonnement werkt 🤍\nTik hier: de WhatsApp-knop onder het bericht brengt je meteen bij ons. Gaat die niet open? Schrijf dan naar onze pagina met de knop ernaast.",
+    "at": "2027-01-01T16:17:37.323Z",
+    "c": 1
+   },
    {
     "t": "Vijf minuutjes voor jezelf? Kom kijken wat er nieuw is ☕🌙",
     "b": "Open Baby Menu, mama 🤍 We hebben “Plezier” opgeruimd, zodat je sneller bij de spelletjes bent. Bovenaan vind je “Ramadan 2027” met wat we voor jullie voorbereiden.\nKijk meteen wat er morgen op het menu staat, dan hoef je daar 's ochtends niet over na te denken 🥣\nZie je de nieuwe pagina niet? Sluit de app en open hem opnieuw.",
@@ -413,13 +422,8 @@
     "t": "Een rustige, fijne ochtend, mama ☕🌿",
     "b": "Neem voor de drukte van de dag een minuutje voor jezelf: zet het raam open, adem diep in en geniet van je warme drankje terwijl het nog warm is 😌\nEen kleine knuffel voor je kindje en een glimlach van jou, en jullie dag begint al op z’n mooist 💛",
     "at": "2026-12-31T07:33:16.384Z"
-   },
-   {
-    "t": "Zijn lach vandaag was dankzij jou, mama 😊💛",
-    "b": "Het liedje dat je zong, het gekke gezicht dat je trok, de knuffel precies op het goede moment… achter elke lach vandaag zat jij 🌷 Neem vanavond een rustige minuut voor jezelf – je verdient het.",
-    "at": "2026-12-30T18:23:47.617Z"
    }
   ]
  },
- "updated": "2027-01-01T15:45:04.746Z"
+ "updated": "2027-01-01T16:17:37.323Z"
 }
