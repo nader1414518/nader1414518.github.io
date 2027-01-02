@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "بتشتغلي برّه ولا في البيت؟ إنتي بطلة 💪💛",
+    "b": "واحدة بتجري تلحق شغلها وقلبها في البيت، وواحدة يومها كله في البيت ومابيخلصش 🤍\nمفيش واحدة تعبها أقل من التانية. كل أم بتدّي اللي تقدر عليه وزيادة.\nربنا يعينكم ويفرّحكم بولادكم.",
+    "at": "2027-01-02T15:55:45.325Z"
+   },
+   {
     "t": "سخّنتي الشاي للمرة التالتة؟ ☕😄",
     "b": "كل ما تيجي تشربيه، حد صغير يندهلك، وترجعي تلاقيه برد تاني 🤍\nالكوباية دي شاهدة إنك طول اليوم بتختاريه هو الأول يا ماما.\nبس إنتي كمان ليكي نصيب من الدفا. اقعدي خمس دقايق واشربيه سخن، والباقي يستنى شوية.\nربنا يدفّي قلبك ويبارك لك في حبايبك 💛",
     "at": "2027-01-02T15:19:30.333Z"
@@ -47,14 +52,14 @@
     "t": "جمعة مباركة يا ماما 🌿🤍",
     "b": "حتى يوم الإجازة صحّاكي من بدري؟ 😄 البيت كله عايز ينام شوية، وهو واقف فوق راسك بيضحك كأنه بيقولك: يلا، اليوم بدأ!\nهو مش عارف يعني إيه إجازة، بس عارف إن أحلى حاجة في يومه إنه يشوف وشك.\nلو حد جنبك ياخده شوية، ارتاحي من غير ما تحسّي بالذنب. إنتي كمان ليكي إجازة 🤍\nربنا يتقبّل دعاكي في اليوم المبارك ده، ويحفظلك حبايبك 🤲",
     "at": "2027-01-01T10:47:22.108Z"
-   },
-   {
-    "t": "لبس شبشبك ومشي بيه في البيت؟ 🩴😄",
-    "b": "رجل صغننة في شبشب كبير، خطوة ويقع، ويقوم يضحك ويكمّل 🤍\nهو مش بيلعب بالشبشب يا ماما، هو عايز يبقى زيك. من كل الناس اللي في الدنيا، اختار يقلّدك إنتي.\nربنا يبارك في خطوته، ويفرّحك بيه وهو بيكبر قدام عينيكي 🤲",
-    "at": "2027-01-01T07:33:27.939Z"
    }
   ],
   "en": [
+   {
+    "t": "Working outside or at home? You’re a hero 💪💛",
+    "b": "One mama rushes to work with her heart still at home, and another has a day at home that never ends 🤍\nNeither one works less than the other. Every mother gives all she can, and more.\nMay you always have strength, and joy in your children.",
+    "at": "2027-01-02T15:55:45.325Z"
+   },
    {
     "t": "Warmed up your tea for the third time? ☕😄",
     "b": "Every time you sit down to drink it, a little voice calls you, and you come back to find it cold again 🤍\nThat cup knows how often you put your little one first today, Mama.\nBut you deserve some warmth too. Sit for five minutes and drink it hot. The rest can wait.\nMay your heart stay warm and your little ones be blessed 💛",
@@ -101,14 +106,14 @@
     "t": "Happy Friday, Mama 🌿🤍",
     "b": "Up early even on a day off? 😄 Everyone wants a little more sleep, and there is your little one, smiling over you as if to say: come on, the day has started!\nLittle ones don't know what a day off is. They only know the best part of the day is seeing your face.\nIf someone can take over for a while, rest with an easy heart. You deserve a day off too 🤍\nMay your day be blessed and your loved ones kept safe 🤲",
     "at": "2027-01-01T10:47:22.108Z"
-   },
-   {
-    "t": "Walking around in your slippers? 🩴😄",
-    "b": "Tiny feet in big slippers: one step, a tumble, a giggle, and off again 🤍\nIt isn't really about the slippers, Mama. Out of everyone in the world, your little one chose to be like you.\nMay every small step be blessed, and may you have the joy of watching them grow 🤲",
-    "at": "2027-01-01T07:33:27.939Z"
    }
   ],
   "tr": [
+   {
+    "t": "Dışarıda mı çalışıyorsun, evde mi? Sen bir kahramansın 💪💛",
+    "b": "Bir anne aklı evde, işine yetişmeye çalışıyor; bir diğerinin evdeki günü hiç bitmiyor 🤍\nHiçbirinin emeği diğerinden az değil. Her anne elinden geleni, hatta fazlasını veriyor.\nAllah gücünüzü artırsın, yavrularınızla yüzünüzü güldürsün.",
+    "at": "2027-01-02T15:55:45.325Z"
+   },
    {
     "t": "Çayını üçüncü kez mi ısıttın? ☕😄",
     "b": "Tam içecekken minik bir ses seni çağırıyor, döndüğünde çay yine soğumuş 🤍\nO bardak, bugün kaç kez önce onu düşündüğünü biliyor anneciğim.\nAma biraz sıcaklık senin de hakkın. Beş dakika otur, çayını sıcak iç. Gerisi biraz beklesin.\nKalbin hep sıcak, yavruların hep sağlıklı olsun 💛",
@@ -155,14 +160,14 @@
     "t": "Terliklerinle evde mi geziyor? 🩴😄",
     "b": "Kocaman terliklerin içinde minicik ayaklar: bir adım, bir düşüş, bir kahkaha ve yola devam 🤍\nMesele terlik değil anneciğim. Dünyadaki herkesin içinden sana benzemeyi seçti.\nAllah adımlarını bereketli kılsın, büyüdüğünü görmenin sevincini sana yaşatsın 🤲",
     "at": "2027-01-01T07:33:27.939Z"
-   },
-   {
-    "t": "Mutlu yıllar anneciğim! 🎆💛",
-    "b": "2027 sana ve miniklerine mutluluk getirsin 🤍\nBaby Menu'da bizimle olduğun, öğünleri, gülüşleri ve masalları bizimle paylaştığın için teşekkürler.\nAilen için sağlık, neşe ve huzur dolu bir yıl olsun 🌙\nBobo'dan ve tüm Baby Menu'dan: Mutlu yıllar! 🧸🎉",
-    "at": "2026-12-31T22:02:14.956Z"
    }
   ],
   "de": [
+   {
+    "t": "Im Beruf oder zu Hause? Du bist eine Heldin 💪💛",
+    "b": "Die eine Mama eilt zur Arbeit und ist mit dem Herzen zu Hause, bei der anderen hört der Tag zu Hause nie auf 🤍\nKeine von beiden leistet weniger. Jede Mutter gibt, was sie kann, und noch mehr.\nViel Kraft euch allen und viel Freude mit euren Kindern.",
+    "at": "2027-01-02T15:55:45.325Z"
+   },
    {
     "t": "Den Tee zum dritten Mal aufgewärmt? ☕😄",
     "b": "Immer wenn du ihn trinken willst, ruft eine kleine Stimme, und dann ist er wieder kalt 🤍\nDiese Tasse weiß, wie oft du heute zuerst an dein Kind gedacht hast, Mama.\nAber auch du hast etwas Wärme verdient. Setz dich fünf Minuten hin und trink ihn heiß. Der Rest kann warten.\nAlles Liebe für dich und deine Kleinen 💛",
@@ -209,14 +214,14 @@
     "t": "Läuft da jemand in deinen Hausschuhen? 🩴😄",
     "b": "Winzige Füße in großen Hausschuhen: ein Schritt, ein Plumps, ein Kichern und weiter geht's 🤍\nEs geht gar nicht um die Hausschuhe, Mama. Von allen Menschen auf der Welt will dein Kind so sein wie du.\nMöge jeder kleine Schritt gesegnet sein und dir das Großwerden viel Freude schenken 🤲",
     "at": "2027-01-01T07:33:27.939Z"
-   },
-   {
-    "t": "Frohes neues Jahr, Mama! 🎆💛",
-    "b": "Ein glückliches 2027 für dich und deine Kleinen 🤍\nDanke, dass du bei Baby Menu dabei bist und wir Mahlzeiten, Lachen und Geschichten mit euch teilen dürfen.\nMöge es ein Jahr voller Gesundheit, Freude und Ruhe für deine Familie werden 🌙\nVon Bobo und ganz Baby Menu: Frohes neues Jahr! 🧸🎉",
-    "at": "2026-12-31T22:02:14.956Z"
    }
   ],
   "fr": [
+   {
+    "t": "Au travail ou à la maison ? Tu es une héroïne 💪💛",
+    "b": "L’une court au travail, le cœur resté à la maison. L’autre passe à la maison une journée qui ne finit jamais 🤍\nAucune ne se fatigue moins que l’autre. Chaque maman donne tout ce qu’elle peut, et même plus.\nBeaucoup de force à vous toutes, et de la joie avec vos enfants.",
+    "at": "2027-01-02T15:55:45.325Z"
+   },
    {
     "t": "Ton thé réchauffé pour la troisième fois ? ☕😄",
     "b": "Dès que tu veux le boire, une petite voix t'appelle, et tu le retrouves froid 🤍\nCette tasse sait combien de fois tu as pensé à ton enfant d'abord aujourd'hui, maman.\nMais toi aussi, tu mérites un peu de chaleur. Assieds-toi cinq minutes et bois-le bien chaud. Le reste peut attendre.\nPlein de douceur pour toi et tes petits 💛",
@@ -263,14 +268,14 @@
     "t": "Il se promène dans tes chaussons ? 🩴😄",
     "b": "Des petits pieds dans de grands chaussons : un pas, une chute, un éclat de rire, et ça repart 🤍\nCe n'est pas une histoire de chaussons, maman. Parmi tout le monde, c'est à toi que ton petit veut ressembler.\nQue chacun de ses pas soit béni, et que le voir grandir te remplisse de joie 🤲",
     "at": "2027-01-01T07:33:27.939Z"
-   },
-   {
-    "t": "Bonne année, maman ! 🎆💛",
-    "b": "Une belle année 2027 à toi et à tes petits 🤍\nMerci d'être avec nous sur Baby Menu et de partager avec nous les repas, les rires et les histoires.\nQu'elle soit pleine de santé, de joie et de sérénité pour ta famille 🌙\nDe la part de Bobo et de tout Baby Menu : bonne année ! 🧸🎉",
-    "at": "2026-12-31T22:02:14.956Z"
    }
   ],
   "pt": [
+   {
+    "t": "Trabalha fora ou em casa? Você é uma heroína 💪💛",
+    "b": "Uma mamãe corre para o trabalho com o coração em casa, e outra tem em casa um dia que nunca acaba 🤍\nNenhuma se cansa menos que a outra. Cada mãe dá tudo o que pode, e mais um pouco.\nMuita força para vocês, e muita alegria com seus filhos.",
+    "at": "2027-01-02T15:55:45.325Z"
+   },
    {
     "t": "Aqueceste o chá pela terceira vez? ☕😄",
     "b": "Sempre que o vais beber, uma vozinha chama por ti, e quando voltas já está frio 🤍\nEssa chávena sabe quantas vezes hoje pensaste primeiro no teu filhote, mamã.\nMas tu também mereces um pouco de calor. Senta-te cinco minutos e bebe-o quentinho. O resto pode esperar.\nMuito carinho para ti e para os teus pequeninos 💛",
@@ -317,14 +322,14 @@
     "t": "Anda pela casa com os teus chinelos? 🩴😄",
     "b": "Pezinhos pequeninos em chinelos enormes: um passo, um tombo, uma gargalhada e lá vai outra vez 🤍\nNão é pelos chinelos, mamã. Entre todas as pessoas do mundo, é contigo que quer ser parecido.\nQue cada passinho seja abençoado e que vê-lo crescer te encha de alegria 🤲",
     "at": "2027-01-01T07:33:27.939Z"
-   },
-   {
-    "t": "Feliz Ano Novo, mamã! 🎆💛",
-    "b": "Um feliz 2027 para ti e para os teus pequeninos 🤍\nObrigada por estares connosco no Baby Menu e por partilhares as refeições, os risos e as histórias.\nQue seja um ano de saúde, alegria e paz para a tua família 🌙\nDo Bobo e de todo o Baby Menu: Feliz Ano Novo! 🧸🎉",
-    "at": "2026-12-31T22:02:14.956Z"
    }
   ],
   "zh": [
+   {
+    "t": "在外上班还是在家带娃？您都是英雄 💪💛",
+    "b": "有的妈妈赶着去上班，心却留在家里；有的妈妈整天在家，忙也忙不完 🤍\n谁的辛苦都不比谁少。每位妈妈都尽了全力，甚至更多。\n愿你们充满力量，也愿孩子带给你们满满的快乐。",
+    "at": "2027-01-02T15:55:45.325Z"
+   },
    {
     "t": "茶又热了第三遍？☕😄",
     "b": "每次刚要喝，就有个小小的声音在叫你，回来时茶又凉了 🤍\n这杯茶知道，今天你有多少次把宝宝放在第一位，妈妈。\n可是你也值得拥有一份温暖。坐下来五分钟，趁热喝完，其他的事可以等一等。\n愿你心里暖暖的，宝贝们平安健康 💛",
@@ -371,14 +376,14 @@
     "t": "宝宝穿着你的拖鞋满屋走？🩴😄",
     "b": "小小的脚，大大的拖鞋：走一步，摔一下，咯咯笑着又继续走 🤍\n妈妈，宝宝在意的不是拖鞋。世界上这么多人，宝宝最想像的人是你。\n愿宝宝的每一小步都蒙福，愿你满心欢喜地看着宝宝长大 🤲",
     "at": "2027-01-01T07:33:27.939Z"
-   },
-   {
-    "t": "妈妈，新年快乐！🎆💛",
-    "b": "祝你和宝宝 2027 年幸福快乐 🤍\n感谢你和宝宝菜单在一起，让我们陪伴每一餐、每一次欢笑和每一个故事。\n愿新的一年你们全家健康、喜乐、平安 🌙\n波波和宝宝菜单全体祝你：新年快乐！🧸🎉",
-    "at": "2026-12-31T22:02:14.956Z"
    }
   ],
   "nl": [
+   {
+    "t": "Werk je buitenshuis of thuis? Je bent een held 💪💛",
+    "b": "De ene mama haast zich naar haar werk met haar hart nog thuis, de andere heeft thuis een dag die nooit ophoudt 🤍\nGeen van beiden doet minder dan de ander. Elke moeder geeft wat ze kan, en meer.\nVeel kracht voor jullie allemaal, en veel plezier met je kinderen.",
+    "at": "2027-01-02T15:55:45.325Z"
+   },
    {
     "t": "Je thee voor de derde keer opgewarmd? ☕😄",
     "b": "Elke keer als je wilt drinken, roept een klein stemmetje je, en dan is hij weer koud 🤍\nDat kopje weet hoe vaak je vandaag eerst aan je kleintje dacht, mama.\nMaar jij verdient ook wat warmte. Ga vijf minuten zitten en drink hem lekker warm. De rest kan wachten.\nVeel liefs voor jou en je kleintjes 💛",
@@ -425,13 +430,8 @@
     "t": "Loopt er iemand rond in jouw sloffen? 🩴😄",
     "b": "Kleine voetjes in grote sloffen: een stap, een plof, een giechel en weer verder 🤍\nHet gaat niet om de sloffen, mama. Van alle mensen op de wereld wil jouw kleintje op jou lijken.\nMoge elk stapje gezegend zijn, en moge het je blij maken om je kindje te zien groeien 🤲",
     "at": "2027-01-01T07:33:27.939Z"
-   },
-   {
-    "t": "Gelukkig nieuwjaar, mama! 🎆💛",
-    "b": "Een gelukkig 2027 voor jou en je kleintjes 🤍\nDank je wel dat je bij Baby Menu bent en de maaltijden, het gelach en de verhalen met ons deelt.\nMoge het een jaar vol gezondheid, vreugde en rust voor je gezin zijn 🌙\nVan Bobo en heel Baby Menu: gelukkig nieuwjaar! 🧸🎉",
-    "at": "2026-12-31T22:02:14.956Z"
    }
   ]
  },
- "updated": "2027-01-02T15:19:30.333Z"
+ "updated": "2027-01-02T15:55:45.325Z"
 }
