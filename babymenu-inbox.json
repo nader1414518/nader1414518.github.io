@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "طبّقتي الغسيل وهو فرده كله؟ 👕😄",
+    "b": "كومة مترتبة خدت منك نص ساعة، وهو نط في وسطها وحط بنطلون بابا على راسه وضحك 🤍\nالغسيل هيتطبق تاني يا ماما، بس الضحكة دي بتيجي مرة واحدة. اضحكي معاه دقيقة، والباقي يستنى.\nربنا يملى بيتك ضحك وراحة بال 🤲",
+    "at": "2027-01-02T11:18:16.068Z"
+   },
+   {
     "t": "قمتي من الدفا عشان تغطّيه؟ 🧣🌙",
     "b": "الدنيا سقعة والبيت كله نايم، وانتي قمتي على طراطيف صوابعك تشوفيه متغطّي ولا لأ 🤍\nلمستي إيده الصغيرة، لقيتيها دافية، وقلبك انتي اللي دفي.\nهو مش هيفتكر الليلة دي يا ماما، بس هيكبر وهو حاسس إن في حد دايمًا بياخد باله منه.\nدلوقتي دورك: البسي شرابك، واشربي حاجة دافية، وارتاحي شوية.\nربنا يدفّي قلبك زي ما بتدفّيه، ويهوّن عليكي الليل 🤲",
     "at": "2027-01-01T23:08:22.065Z"
@@ -46,14 +51,14 @@
     "t": "الناس مستنية ١٢ وانتي مستنية ينام؟ 🎆😄",
     "b": "الدنيا سهرانة بتعدّ الدقايق، وانتي بتعدّي معاه الخرفان يا ماما 🤍\nلو السنة الجديدة دخلت وانتي بالبيجامة ونص نايمة، ماتزعليش. أحلى حاجة في السنة دي نايمة في سريرها الصغير.\nنامي بدري لو قدرتي، السنة هتستناكي للصبح.\nربنا يجعلها سنة هادية عليكي، مليانة ضحك وصحة وراحة بال 🌙",
     "at": "2026-12-31T21:01:36.396Z"
-   },
-   {
-    "t": "كل يوم بتعملي حاجة كبيرة يا ماما ✨",
-    "b": "الكلمة اللي بتعيديها مية مرة، اللعبة اللي بتلعبيها وإنتي تعبانة، والحدوتة اللي بتحكيها تاني.. كل ده طفلك بيتعلم منه الحب والأمان. إحنا فخورين بيكي 💛",
-    "at": "2026-12-31T15:34:12.015Z"
    }
   ],
   "en": [
+   {
+    "t": "Folded the laundry and he undid it all? 👕😄",
+    "b": "Half an hour of neat piles, then he jumped right in, put Daddy's trousers on his head and laughed 🤍\nThe laundry can be folded again, Mama, but this laugh comes only once. Laugh with him for a minute; the rest can wait.\nMay your home be full of laughter and peace 🤲",
+    "at": "2027-01-02T11:18:16.068Z"
+   },
    {
     "t": "Left your warm bed to check on your little one? 🧣🌙",
     "b": "It’s cold, the whole house is asleep, and you tiptoed over just to make sure everything was all right 🤍\nYou touched that tiny hand, found it warm, and your own heart warmed up too.\nYour little one won’t remember tonight, Mama, but will grow up feeling that someone was always there.\nNow it’s your turn: warm socks, a hot drink and a little rest.\nMay your heart stay warm and the night be gentle with you 🤲",
@@ -99,14 +104,14 @@
     "t": "Everyone awaits midnight, you await sleep? 🎆😄",
     "b": "The world is counting down the minutes, and you are counting sheep with your little one, Mama 🤍\nIf the new year arrives while you are in pyjamas and half asleep, that is fine. The sweetest part of this year is asleep in the little bed nearby.\nSleep early if you can, the year will wait until morning.\nMay it be a gentle year for you, full of laughter, health and peace 🌙",
     "at": "2026-12-31T21:01:36.396Z"
-   },
-   {
-    "t": "Every day you do something big, mama ✨",
-    "b": "The word you repeat a hundred times, the game you play while tired, the story you tell once more.. this is how your child learns love and safety. We are proud of you 💛",
-    "at": "2026-12-31T15:34:12.015Z"
    }
   ],
   "tr": [
+   {
+    "t": "Çamaşırları katladın, o hepsini dağıttı mı? 👕😄",
+    "b": "Yarım saatte dizdiğin yığının ortasına atladı, babasının pantolonunu başına geçirip güldü 🤍\nÇamaşır yine katlanır anneciğim, ama bu gülüş bir kez gelir. Bir dakika onunla gül, gerisi beklesin.\nEvin hep neşe ve huzurla dolsun 🤲",
+    "at": "2027-01-02T11:18:16.068Z"
+   },
    {
     "t": "Sonunda uyudu, sen de fotoğraflarına mı bakıyorsun? 📱🌙",
     "b": "Bütün gün uyumasını bekledin, uyur uyumaz telefonu açıp fotoğraflarına gülümsedin 😄\nBu bir çelişki değil anneciğim, hem yorgun hem sevgi dolu bir kalp 🤍\nBir fotoğraf daha, sonra sen de dinlen.\nAllah yavrunu korusun, her gün yüzünü güldürsün 🤲",
@@ -152,14 +157,14 @@
     "t": "Her gün büyük bir iş yapıyorsun anne ✨",
     "b": "Yüz kez tekrarladığın kelime, yorgunken oynadığın oyun, bir kez daha anlattığın masal.. çocuğun sevgiyi ve güveni böyle öğreniyor. Seninle gurur duyuyoruz 💛",
     "at": "2026-12-31T15:34:12.015Z"
-   },
-   {
-    "t": "Sen fazlasıyla yetiyorsun, anne 💪💛",
-    "b": "Ev dağınık olsa da, çamaşırlar beklese de, her şeye yetişemediğini hissetsen de… bugün besledin, sarıldın, teselli ettin ve pes etmedin 🌸\nBu fazlasıyla yeterli, sen harika bir annesin. Biraz dinlen, bunu hak ediyorsun 😴💛",
-    "at": "2026-12-31T12:27:42.804Z"
    }
   ],
   "de": [
+   {
+    "t": "Wäsche gefaltet und alles wieder zerwühlt? 👕😄",
+    "b": "Eine halbe Stunde ordentliche Stapel, dann ein Sprung mitten hinein, Papas Hose auf dem Kopf und lautes Lachen 🤍\nWäsche kann man noch mal falten, Mama, aber dieses Lachen gibt es nur einmal. Lach eine Minute mit, der Rest kann warten.\nMöge dein Zuhause voller Lachen und Ruhe sein 🤲",
+    "at": "2027-01-02T11:18:16.068Z"
+   },
    {
     "t": "Endlich schläft dein Kind, und du schaust Fotos an? 📱🌙",
     "b": "Den ganzen Tag hast du auf diesen ruhigen Moment gewartet, und kaum ist er da, lächelst du über die Fotos deines Kindes 😄\nDas ist kein Widerspruch, Mama. So ist ein Herz, das müde und voller Liebe zugleich ist 🤍\nNoch ein Foto, dann ruh dich auch aus.\nMöge dein Kind behütet sein und dir jeden Tag Freude bringen 🤲",
@@ -205,14 +210,14 @@
     "t": "Jeden Tag leisten Sie Großes, Mama ✨",
     "b": "Das Wort, das Sie hundertmal wiederholen, das Spiel, das Sie müde mitspielen, die Geschichte, die Sie noch einmal erzählen.. so lernt Ihr Kind Liebe und Geborgenheit. Wir sind stolz auf Sie 💛",
     "at": "2026-12-31T15:34:12.015Z"
-   },
-   {
-    "t": "Du machst mehr als genug, Mama 💪💛",
-    "b": "Auch wenn die Wohnung unordentlich ist, die Wäsche wartet und du das Gefühl hast, nicht alles geschafft zu haben… heute hast du gefüttert, gekuschelt, getröstet und durchgehalten 🌸\nDas ist mehr als genug, und du bist eine wunderbare Mama. Ruh dich ein bisschen aus, du hast es verdient 😴💛",
-    "at": "2026-12-31T12:27:42.804Z"
    }
   ],
   "fr": [
+   {
+    "t": "Linge plié, et tout est déjà défait ? 👕😄",
+    "b": "Une demi-heure de piles bien rangées, puis un saut en plein milieu, le pantalon de papa sur la tête et un grand rire 🤍\nLe linge se repliera, maman, mais ce rire-là n'arrive qu'une fois. Ris une minute avec ton petit, le reste attendra.\nQue ta maison soit pleine de rires et de paix 🤲",
+    "at": "2027-01-02T11:18:16.068Z"
+   },
    {
     "t": "Enfin endormi, et tu regardes ses photos ? 📱🌙",
     "b": "Toute la journée, tu as attendu ce moment de calme. Et à peine arrivé, te voilà à sourire devant les photos de ton petit 😄\nCe n’est pas une contradiction, maman. C’est un cœur fatigué et plein d’amour à la fois 🤍\nEncore une photo, puis repose-toi aussi.\nQue ton petit soit protégé et te donne de la joie chaque jour 🤲",
@@ -258,14 +263,14 @@
     "t": "Chaque jour, vous faites quelque chose de grand, maman ✨",
     "b": "Le mot répété cent fois, le jeu joué malgré la fatigue, l’histoire racontée encore une fois.. c’est ainsi que votre enfant apprend l’amour et la sécurité. Nous sommes fiers de vous 💛",
     "at": "2026-12-31T15:34:12.015Z"
-   },
-   {
-    "t": "Vous en faites largement assez, maman 💪💛",
-    "b": "Même si la maison est en désordre, que le linge attend et que vous avez l’impression de ne pas avoir tout fait… aujourd’hui vous avez nourri, câliné, consolé et tenu bon 🌸\nC’est largement suffisant, et vous êtes une maman formidable. Reposez-vous un peu, vous le méritez 😴💛",
-    "at": "2026-12-31T12:27:42.804Z"
    }
   ],
   "pt": [
+   {
+    "t": "Dobrou a roupa e já está tudo espalhado? 👕😄",
+    "b": "Meia hora de pilhas arrumadas, e de repente um pulo bem no meio, a calça do papai na cabeça e uma gargalhada 🤍\nA roupa se dobra de novo, mamãe, mas essa risada só vem uma vez. Ria um minutinho junto, o resto espera.\nQue a sua casa seja cheia de risos e paz 🤲",
+    "at": "2027-01-02T11:18:16.068Z"
+   },
    {
     "t": "Dormiu, enfim, e você está vendo as fotos? 📱🌙",
     "b": "O dia inteiro você esperou esse momento de calma, e assim que ele chegou abriu o celular e sorriu com as fotos do seu pequeno 😄\nNão é contradição, mamãe. É um coração cansado e cheio de amor ao mesmo tempo 🤍\nMais uma foto, e depois descanse também.\nQue seu pequeno esteja protegido e te dê alegria todos os dias 🤲",
@@ -311,14 +316,14 @@
     "t": "Todo dia você faz algo grandioso, mamãe ✨",
     "b": "A palavra que você repete cem vezes, a brincadeira mesmo cansada, a história contada mais uma vez.. é assim que seu filho aprende amor e segurança. Temos orgulho de você 💛",
     "at": "2026-12-31T15:34:12.015Z"
-   },
-   {
-    "t": "Você já faz mais do que o suficiente, mamãe 💪💛",
-    "b": "Mesmo que a casa esteja bagunçada, a roupa esteja esperando e você sinta que não deu conta de tudo… hoje você alimentou, abraçou, acalmou e seguiu firme 🌸\nIsso é mais do que suficiente, e você é uma mãe maravilhosa. Descanse um pouco, você merece 😴💛",
-    "at": "2026-12-31T12:27:42.804Z"
    }
   ],
   "zh": [
+   {
+    "t": "刚叠好的衣服，又被宝宝弄乱了？👕😄",
+    "b": "花了半小时叠得整整齐齐，宝宝一下跳进去，把爸爸的裤子顶在头上哈哈大笑 🤍\n妈妈，衣服可以再叠，这样的笑声却只有一次。先陪宝宝笑一分钟，其他的可以等等。\n愿你的家充满欢笑与安宁 🤲",
+    "at": "2027-01-02T11:18:16.068Z"
+   },
    {
     "t": "宝宝终于睡了，你却在看宝宝的照片？📱🌙",
     "b": "一整天都在等这个安静的时刻，可宝宝刚睡着，你就打开手机，看着照片偷偷笑 😄\n妈妈，这并不矛盾，这是一颗疲惫却装满爱的心 🤍\n再看一张，然后也好好休息吧。\n愿宝宝平平安安，每天都带给你快乐 🤲",
@@ -364,14 +369,14 @@
     "t": "妈妈，你每天都在做一件了不起的事 ✨",
     "b": "重复一百遍的话语，累了还陪着玩的游戏，再讲一遍的故事……孩子就是这样学会爱与安全感的。我们为你骄傲 💛",
     "at": "2026-12-31T15:34:12.015Z"
-   },
-   {
-    "t": "妈妈，你已经做得非常好了 💪💛",
-    "b": "就算家里有点乱、衣服还没洗、觉得今天什么都没来得及做……今天你喂了宝宝、抱了宝宝、安抚了宝宝，一直坚持着 🌸\n这已经足够了，你是一位很棒的妈妈。好好休息一下吧，你值得 😴💛",
-    "at": "2026-12-31T12:27:42.804Z"
    }
   ],
   "nl": [
+   {
+    "t": "Was gevouwen en alles ligt weer door elkaar? 👕😄",
+    "b": "Een half uur nette stapels, en dan een sprong er middenin, papa's broek op het hoofd en een schaterlach 🤍\nDe was vouw je wel weer, mama, maar deze lach komt maar één keer. Lach een minuutje mee, de rest kan wachten.\nMoge je huis vol vrolijkheid en rust zijn 🤲",
+    "at": "2027-01-02T11:18:16.068Z"
+   },
    {
     "t": "Eindelijk in slaap, en jij kijkt naar de foto’s? 📱🌙",
     "b": "De hele dag wachtte je op dit rustige moment, en zodra het er was, zat je te glimlachen om de foto’s van je kleintje 😄\nDat is geen tegenspraak, mama. Het is een hart dat moe is en vol liefde tegelijk 🤍\nNog één foto, en rust dan zelf ook uit.\nMoge je kleintje veilig zijn en je elke dag blij maken 🤲",
@@ -417,13 +422,8 @@
     "t": "Elke dag doe je iets groots, mama ✨",
     "b": "Het woord dat je honderd keer herhaalt, het spelletje dat je speelt terwijl je moe bent, het verhaaltje dat je nog een keer vertelt.. zo leert je kind liefde en geborgenheid. We zijn trots op je 💛",
     "at": "2026-12-31T15:34:12.015Z"
-   },
-   {
-    "t": "Je doet meer dan genoeg, mama 💪💛",
-    "b": "Ook als het huis een rommeltje is, de was nog ligt te wachten en je het gevoel hebt dat je niet overal aan toe bent gekomen… vandaag heb je gevoed, geknuffeld, getroost en volgehouden 🌸\nDat is meer dan genoeg, en je bent een geweldige mama. Rust even uit, je verdient het 😴💛",
-    "at": "2026-12-31T12:27:42.804Z"
    }
   ]
  },
- "updated": "2027-01-01T23:08:22.065Z"
+ "updated": "2027-01-02T11:18:16.068Z"
 }
