@@ -2,6 +2,11 @@
  "msgs": {
   "ar": [
    {
+    "t": "بيجامته قصرت عليه من غير ما تاخدي بالك؟ 👖🌙",
+    "b": "لبّستيهاله الليلة، لقيتي رجله باينة منها، وهي كانت واسعة عليه من كام شهر بس 😄\nالأيام شبه بعضها يا ماما، فمش بتحسي إنك بتعملي حاجة. بس السنتي ده طلع من تعبك إنتي 🤍\nنامي وإنتي مطمّنة. ربنا يكبّره قدام عينيكي في صحة وفرحة 🤲",
+    "at": "2027-01-02T20:42:03.671Z"
+   },
+   {
     "t": "الرسالة دي لبابا المرة دي 👶💙",
     "b": "للأب اللي بيغيّر ويأكّل، ويقول «سيبيه معايا وارتاحي إنتي» 🤍\nيمكن محدش بيقولهالك كتير: تعبك باين، وحضنك أمان لطفلك، واللي بتعمله معاه هيفضل فاكره.\nربنا يباركلك فيهم ويخليكم لبعض 🤲\nولو انتي اللي فتحتيها يا ماما، وريهاله 😄",
     "at": "2027-01-02T17:37:13.278Z"
@@ -47,14 +52,14 @@
     "t": "خمس دقايق ليكي؟ تعالي شوفي الجديد ☕🌙",
     "b": "افتحي بيبي منيو يا ماما 🤍 رتّبنا قسم «المرح» عشان توصلي لألعاب طفلك أسرع، وفوق هتلاقي زرار «رمضان 2027» فيه اللي بنحضّره ليكم.\nوبالمرة شوفي بكرة هياكل إيه، وارتاحي من التفكير الصبح 🥣\nلو الشكل الجديد مش ظاهر، اقفلي التطبيق وافتحيه تاني.\nربنا يبارك في وقتك وفي حبايبك 🤲",
     "at": "2027-01-01T15:45:04.746Z"
-   },
-   {
-    "t": "لقيتي الريموت في سلة الغسيل؟ 📺😄",
-    "b": "قلبتي عليه البيت كله، وفي الآخر طلع مستخبي مع الهدوم، وجنبه معلقة وعربية صغيرة كمان 🤍\nهو بيشيل حاجاتك من مكانها عشان شايفها مهمة، ما هي بتاعة ماما!\nبكرة كل حاجة هترجع مكانها، وهتضحكي وانتي فاكرة الأيام دي.\nربنا يملا بيتك ضحك وبركة يا ماما 🤲",
-    "at": "2027-01-01T12:23:04.548Z"
    }
   ],
   "en": [
+   {
+    "t": "When did those pyjamas get so short? 👖🌙",
+    "b": "You put them on tonight and there were two little ankles peeking out. A few months ago they were far too big 😄\nThe days look alike, Mama, so it can feel like nothing is happening. But every bit of that growing has your care in it 🤍\nSleep with a calm heart. May you watch your little one grow in health and joy.",
+    "at": "2027-01-02T20:42:03.671Z"
+   },
    {
     "t": "This one is for Dad 👶💙",
     "b": "For the dad who changes, feeds, and says “leave the little one with me, you rest” 🤍\nMaybe nobody tells you often enough: your effort shows, your arms are a safe place, and these moments will stay with your child.\nMay your family always have each other.\nAnd if you’re the one reading this, Mama, show it to him 😄",
@@ -101,14 +106,14 @@
     "t": "Five minutes for you? Come see what's new ☕🌙",
     "b": "Open Baby Menu, Mama 🤍 We tidied up the “Fun” tab so you reach your little one's games faster, and at the top you'll find “Ramadan 2027” with what we're preparing.\nWhile you're there, see what's on the menu tomorrow and save yourself the morning thinking 🥣\nIf you don't see the new look, close the app and open it again.",
     "at": "2027-01-01T15:45:04.746Z"
-   },
-   {
-    "t": "Found the remote in the laundry basket? 📺😄",
-    "b": "You searched the whole house, and there it was among the clothes, next to a spoon and a tiny car 🤍\nYour little one carries your things around because they matter: they belong to Mama!\nOne day everything will stay in its place, and you will smile remembering these days.\nMay your home be full of laughter and blessings, Mama 🤲",
-    "at": "2027-01-01T12:23:04.548Z"
    }
   ],
   "tr": [
+   {
+    "t": "Pijaması ne ara kısaldı? 👖🌙",
+    "b": "Bu gece giydirdin, minik bilekleri dışarıda kaldı. Oysa birkaç ay önce üstüne bol geliyordu 😄\nGünler birbirine benziyor anneciğim, bu yüzden hiçbir şey olmuyor gibi gelebilir. Ama o uzayan her santimde senin emeğin var 🤍\nİçin rahat uyu. Allah sana onun sağlıkla, neşeyle büyüdüğünü göstersin 🤲",
+    "at": "2027-01-02T20:42:03.671Z"
+   },
    {
     "t": "Bu mesaj babaya 👶💙",
     "b": "Altını değiştiren, yemeğini yediren ve “Bana bırak, sen dinlen” diyen babaya 🤍\nBelki sana pek söylenmiyor: Emeğin görülüyor, kucağın çocuğun için güvenli bir yer ve bu anlar onda hep kalacak.\nAllah sizi birbirinize bağışlasın 🤲\nBunu okuyan sensen anneciğim, ona da göster 😄",
@@ -155,14 +160,14 @@
     "t": "Kumanda çamaşır sepetinden mi çıktı? 📺😄",
     "b": "Bütün evi aradın, meğer çamaşırların arasındaymış, yanında da bir kaşık ve minik bir araba 🤍\nEşyalarını alıp götürüyor, çünkü onun gözünde çok değerliler: annesinin eşyaları!\nBir gün her şey yerli yerinde duracak ve sen bu günleri gülümseyerek hatırlayacaksın.\nAllah evini neşe ve bereketle doldursun anneciğim 🤲",
     "at": "2027-01-01T12:23:04.548Z"
-   },
-   {
-    "t": "Hayırlı cumalar anneciğim 🌿🤍",
-    "b": "Tatil gününde bile erkenden mi uyandırdı? 😄 Herkes biraz daha uyumak isterken o başucunda gülüyor, sanki “Hadi, gün başladı!” diyor.\nTatil nedir bilmiyor, ama gününün en güzel anının senin yüzünü görmek olduğunu biliyor.\nYanında ona bakacak biri varsa biraz gönül rahatlığıyla dinlen. Tatil senin de hakkın 🤍\nAllah bu mübarek günde dualarını kabul etsin, sevdiklerini korusun 🤲",
-    "at": "2027-01-01T10:47:22.108Z"
    }
   ],
   "de": [
+   {
+    "t": "Seit wann ist der Schlafanzug so kurz? 👖🌙",
+    "b": "Heute Abend angezogen, und unten schauen zwei kleine Knöchel heraus. Vor ein paar Monaten war er noch viel zu groß 😄\nDie Tage ähneln sich, Mama, da fühlt es sich an, als würde nichts passieren. Aber in jedem Zentimeter steckt deine Fürsorge 🤍\nSchlaf mit ruhigem Herzen. Mögest du dein Kind gesund und fröhlich wachsen sehen.",
+    "at": "2027-01-02T20:42:03.671Z"
+   },
    {
     "t": "Diese Nachricht ist für Papa 👶💙",
     "b": "Für den Papa, der wickelt, füttert und sagt: „Ich nehme das Kleine, ruh du dich aus“ 🤍\nVielleicht hörst du es zu selten: Man sieht, was du tust. Deine Arme sind ein sicherer Ort, und diese Momente bleiben deinem Kind.\nMögt ihr immer füreinander da sein.\nUnd wenn du das gerade liest, Mama: Zeig es ihm 😄",
@@ -209,14 +214,14 @@
     "t": "Die Fernbedienung lag im Wäschekorb? 📺😄",
     "b": "Du hast überall gesucht, und da lag sie zwischen den Kleidern, neben einem Löffel und einem kleinen Auto 🤍\nDein Kind trägt deine Sachen herum, weil sie wichtig sind: Sie gehören ja Mama!\nEines Tages bleibt alles an seinem Platz, und du wirst lächelnd an diese Zeit denken.\nWir wünschen dir ein Zuhause voller Lachen, Mama 🤍",
     "at": "2027-01-01T12:23:04.548Z"
-   },
-   {
-    "t": "Einen schönen Freitag, Mama 🌿🤍",
-    "b": "Sogar am freien Tag früh geweckt? 😄 Alle möchten noch ein bisschen schlafen, und dein Kind strahlt dich an, als wollte es sagen: Los, der Tag hat angefangen!\nWas ein freier Tag ist, weiß es nicht. Aber es weiß, dass dein Gesicht das Schönste an seinem Tag ist.\nWenn jemand kurz übernehmen kann, ruh dich mit leichtem Herzen aus. Auch du hast frei verdient 🤍\nWir wünschen dir und deinen Lieben einen behüteten Tag",
-    "at": "2027-01-01T10:47:22.108Z"
    }
   ],
   "fr": [
+   {
+    "t": "Depuis quand ce pyjama est-il si court ? 👖🌙",
+    "b": "Tu l’as enfilé ce soir et deux petites chevilles dépassaient. Il y a quelques mois, il était bien trop grand 😄\nLes jours se ressemblent, maman, alors on croit que rien ne se passe. Mais dans chaque centimètre, il y a tes soins 🤍\nDors le cœur tranquille. Puisses-tu voir ton enfant grandir en bonne santé et dans la joie.",
+    "at": "2027-01-02T20:42:03.671Z"
+   },
    {
     "t": "Ce message est pour papa 👶💙",
     "b": "Pour le papa qui change, qui donne à manger et qui dit « laisse-le-moi, repose-toi » 🤍\nOn ne te le dit peut-être pas assez : tes efforts se voient, tes bras rassurent ton enfant, et ces moments resteront en lui.\nQue votre famille reste toujours unie.\nEt si c’est toi qui lis, maman, montre-lui 😄",
@@ -263,14 +268,14 @@
     "t": "La télécommande était dans le panier à linge ? 📺😄",
     "b": "Tu as cherché partout, et elle était là, parmi les vêtements, à côté d'une cuillère et d'une petite voiture 🤍\nTon petit promène tes affaires parce qu'elles comptent pour lui : ce sont celles de maman !\nUn jour, tout restera à sa place, et tu souriras en repensant à ces moments.\nOn te souhaite une maison pleine de rires, maman 🤍",
     "at": "2027-01-01T12:23:04.548Z"
-   },
-   {
-    "t": "Bon vendredi, maman 🌿🤍",
-    "b": "Réveillée tôt même un jour de repos ? 😄 Tout le monde voudrait dormir encore un peu, et ton petit est là, tout sourire, comme pour dire : allez, la journée commence !\nUn jour de repos, il ne sait pas ce que c'est. Mais il sait que le plus beau de sa journée, c'est ton visage.\nSi quelqu'un peut prendre le relais un moment, repose-toi le cœur léger. Toi aussi, tu as droit au repos 🤍\nOn te souhaite une douce journée, à toi et à ceux que tu aimes",
-    "at": "2027-01-01T10:47:22.108Z"
    }
   ],
   "pt": [
+   {
+    "t": "Quando foi que esse pijama ficou curto? 👖🌙",
+    "b": "Você vestiu hoje à noite e apareceram dois tornozelinhos. Há poucos meses, ele ainda estava enorme 😄\nOs dias são parecidos, mamãe, e às vezes parece que nada acontece. Mas em cada centímetro tem o seu cuidado 🤍\nDurma com o coração tranquilo. Que você veja seu filho crescer com saúde e alegria.",
+    "at": "2027-01-02T20:42:03.671Z"
+   },
    {
     "t": "Esta mensagem é para o papai 👶💙",
     "b": "Para o papai que troca fralda, dá comida e diz “deixa comigo, vai descansar” 🤍\nTalvez ninguém diga isso o bastante: o seu esforço aparece, o seu colo é um lugar seguro, e esses momentos vão ficar com o seu filho.\nQue vocês sempre tenham uns aos outros.\nE se é você que está lendo, mamãe, mostre para ele 😄",
@@ -317,14 +322,14 @@
     "t": "O controle remoto estava no cesto de roupa? 📺😄",
     "b": "Você procurou pela casa toda, e lá estava ele no meio das roupas, ao lado de uma colher e de um carrinho 🤍\nSeu pequeno leva suas coisas de um lado para o outro porque são importantes: são da mamãe!\nUm dia tudo vai ficar no lugar, e você vai sorrir ao lembrar desta fase.\nQue sua casa seja cheia de risadas e bênçãos, mamãe 🤍",
     "at": "2027-01-01T12:23:04.548Z"
-   },
-   {
-    "t": "Feliz sexta-feira, mamãe 🌿🤍",
-    "b": "Acordou cedo até no dia de folga? 😄 Todo mundo quer dormir mais um pouco, e lá está seu pequeno, sorrindo como quem diz: vamos, o dia começou!\nEle não sabe o que é folga. Mas sabe que a melhor parte do dia é ver o seu rosto.\nSe alguém puder ficar com ele um pouquinho, descanse de coração leve. Você também merece uma folga 🤍\nUm dia abençoado para você e para quem você ama",
-    "at": "2027-01-01T10:47:22.108Z"
    }
   ],
   "zh": [
+   {
+    "t": "睡衣什么时候变短了？👖🌙",
+    "b": "今晚给宝宝穿上，才发现露出了两只小脚踝。几个月前，这套睡衣还大得很呢 😄\n妈妈，每天看起来都差不多，好像什么都没发生。可是长高的每一厘米里，都有你的照顾 🤍\n安心睡吧。愿你看着孩子健康快乐地长大。",
+    "at": "2027-01-02T20:42:03.671Z"
+   },
    {
     "t": "这条消息送给爸爸 👶💙",
     "b": "送给会换尿布、会喂饭，还会说“孩子交给我，你去休息”的爸爸 🤍\n也许很少有人对你说：你的付出大家都看得见，你的怀抱让孩子安心，这些时光会一直留在孩子心里。\n愿你们一家人一直相伴。\n如果正在看的是妈妈，就拿给他看看吧 😄",
@@ -371,14 +376,14 @@
     "t": "遥控器竟然在洗衣篮里？📺😄",
     "b": "你找遍了整个家，原来它藏在衣服堆里，旁边还有一把勺子和一辆小汽车 🤍\n宝宝喜欢搬走你的东西，因为在宝宝眼里它们很珍贵：那是妈妈的呀！\n总有一天，东西都会乖乖待在原位，而你会笑着想起这段日子。\n愿你的家充满欢笑和幸福，妈妈 🤍",
     "at": "2027-01-01T12:23:04.548Z"
-   },
-   {
-    "t": "妈妈，周五快乐 🌿🤍",
-    "b": "休息日也一大早就被叫醒了？😄 全家都想再睡一会儿，宝宝却在你身边笑着，好像在说：快起来，新的一天开始啦！\n宝宝不懂什么是休息日，只知道一天里最美的事，就是看到你的脸。\n如果有人能帮忙带一会儿，就安心歇一歇吧。你也值得放个假 🤍\n愿你和你爱的人平安喜乐",
-    "at": "2027-01-01T10:47:22.108Z"
    }
   ],
   "nl": [
+   {
+    "t": "Sinds wanneer is die pyjama zo kort? 👖🌙",
+    "b": "Je trok hem vanavond aan en er staken twee kleine enkels uit. Een paar maanden geleden was hij nog veel te groot 😄\nDe dagen lijken op elkaar, mama, dus het voelt soms alsof er niets gebeurt. Maar in elke centimeter zit jouw zorg 🤍\nSlaap met een gerust hart. Dat je je kindje gezond en blij mag zien opgroeien.",
+    "at": "2027-01-02T20:42:03.671Z"
+   },
    {
     "t": "Dit bericht is voor papa 👶💙",
     "b": "Voor de papa die verschoont, eten geeft en zegt: “Laat de kleine maar bij mij, rust jij maar uit” 🤍\nMisschien hoor je het te weinig: wat je doet wordt gezien, jouw armen zijn een veilige plek, en deze momenten blijven je kind bij.\nDat jullie er altijd voor elkaar mogen zijn.\nEn lees jij dit, mama? Laat het hem zien 😄",
@@ -425,13 +430,8 @@
     "t": "Lag de afstandsbediening in de wasmand? 📺😄",
     "b": "Je zocht het hele huis door, en daar lag hij tussen de kleren, naast een lepel en een klein autootje 🤍\nJe kindje sleept jouw spullen mee omdat ze belangrijk zijn: ze zijn van mama!\nOp een dag blijft alles op zijn plek, en dan denk je met een glimlach terug aan deze tijd.\nWe wensen je een huis vol gelach, mama 🤍",
     "at": "2027-01-01T12:23:04.548Z"
-   },
-   {
-    "t": "Fijne vrijdag, mama 🌿🤍",
-    "b": "Zelfs op een vrije dag vroeg wakker gemaakt? 😄 Iedereen wil nog even slapen, en daar staat je kleintje te lachen, alsof het zegt: kom op, de dag is begonnen!\nWat een vrije dag is, weet je kindje niet. Wel dat jouw gezicht het mooiste van de dag is.\nKan iemand het even overnemen? Rust dan uit met een licht hart. Jij verdient ook vrij 🤍\nWe wensen jou en je dierbaren een mooie dag",
-    "at": "2027-01-01T10:47:22.108Z"
    }
   ]
  },
- "updated": "2027-01-02T17:37:13.278Z"
+ "updated": "2027-01-02T20:42:03.671Z"
 }
